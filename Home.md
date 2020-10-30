@@ -1,1 +1,1 @@
-## Welcome to the TINF19C-Team-4-Service-Registry wiki!
+![](https://www.dropbox.com/s/g85e7v6gp6f4jgo/Logo_Projekt4.png?dl=0)
