@@ -9,6 +9,7 @@
 
 # 4. Functional Requirements
 ## 4.1 /F10/ User Documentation
+The Project should contain extensive Documentation for all parts of it.
 ## 4.2 /F20/ Running in Docker
 The Application has to be able to run in the context of a Docker Container. The instructions to build and configure such a container shall be included in the User Documentation.
 ## 4.3 /F30/ Listening to DNS-SD Entries
