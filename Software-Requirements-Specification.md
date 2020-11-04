@@ -19,5 +19,6 @@ The Data that is collected from the DNS-SD entries should be taken and published
 Published Messages have to fulfill the Specifications put up by the OI4-Alliance.
 ## 4.4 /F40/ Exemplary Docker Test-Applications
 The Project should contain simple Docker Applications, which use and test the basic functionalities of the system.
-
+## 4.5 /F50/ Listening to Services registered at the OI4-Service-Registry
+The Main Docker application shall listen to any changes in the Services registered at the OI4-Service-Registry. When there are new Services registered it shall announce them to the network via DNS-SD.
 # 5. References
