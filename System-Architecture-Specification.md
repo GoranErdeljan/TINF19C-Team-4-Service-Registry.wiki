@@ -1,5 +1,5 @@
 # 1. Introduction
-The goal of the project is to add service discovery functionalities to the existing Oi4-Service-Registry, developed by the OI4-Alliance. To be added features are the registration of devices, which are announced via DNS-SD but also to take the services, which are already registered at the OI4-Service-Registry and announce them to the network using the DNS-SD mechanism. These features shall be implemented in an application running in a Docker-Container.
+The goal of the project is to add service discovery functionalities to the existing Oi4-Service-Registry, developed by the OI4-Alliance. To be added features are the registration of devices, which are announced via DNS-SD but also to take the services, which are already registered at the OI4-Service-Registry and announce them to the network using the DNS-SD mechanism. These features shall be implemented in an application running in a Docker-Container. The project shall also contain a Docker-Application for testing the functionalities of the system.
 
 # 2. System Overview
 ## 2.1 System Environment
@@ -22,6 +22,9 @@ The system will work in real-time. Therefore it doesn't require persisting data 
 Utilising the Containering provided by Docker shall make the system easily portable to any computer capable of running Docker-Containers.
 
 # 3. Architectural Concept
+The project consists of two main parts: the Docker-Container connecting the DNS-SD mechanism with the OI4-Service-Registry and the Docker-Container, which tests and showcases the functionalities of the system.
+ 
+## 3.1 Architectural Model
 
 ## 3.2. System Design
 
