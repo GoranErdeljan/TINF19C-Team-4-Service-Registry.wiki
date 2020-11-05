@@ -35,4 +35,14 @@ The project consists of two main parts: the Docker-Container connecting the DNS-
 
 # 5. Technical Concepts
 
+## 5.1 Communication with other IT-Systems
+## 5.2 Deployment
+## 5.3 Data Validation
+## 5.4 Exception Handling
+## 5.5 Logging
+## 5.6 Configurability
+## 5.7 Internationalisation
+## 5.8 Testability
+## 5.9 Availability
+
 # 6. References
