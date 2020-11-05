@@ -29,9 +29,9 @@ The project consists of two main parts: the Docker-Container connecting the DNS-
 ## 3.2. System Design
 
 # 4. Subsystem Specifications
-## 4.2 /MOD10/ 
- 
-## 4.3 /MOD20/ 
+## 4.2 /MOD10/ DNS-SD to OI4-Service-Registry Interface
+|/MOD10/|DNS-SD to OI4-Service-Registry Interface|
+## 4.3 /MOD20/ Test Application
 
 # 5. Technical Concepts
 
