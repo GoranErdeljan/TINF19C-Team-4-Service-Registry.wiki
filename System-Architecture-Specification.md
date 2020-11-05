@@ -3,10 +3,13 @@ The goal of the project is to add service discovery functionalities to the exist
 
 # 2. System Overview
 ## 2.1 System Environment
-The Project shall be run
+The Project shall be run on any server or computer in a Industry 4.0 environment. In this environment there may be any number of devices, which offer services over a network. These services shall either announce themselves using the DNS-SD mechanism or be directly connected to the OI4-MessageBus running on the MQTT-Broker. 
 
 ## 2.2 Software Environment
-All parts of the project shall run in Docker-Containers. The software will be implemented using NodeJS. Therefore the Docker-Containers will be based on the 'node'-Docker-Image. It is also required that the OI4-Service-Registry is running in the same Network. To communicate with the registry the network shall also contain a MQTT-Broker like 'Mosquitto'. 
+All parts of the project shall run in Docker-Containers. The software will be implemented using NodeJS. Therefore the Docker-Containers will be based on the 'node'-Docker-Image. It is also required that the OI4-Service-Registry is running on the same Network. To communicate with the registry the network shall also contain a MQTT-Broker like 'Mosquitto'. 
+
+## 2.3 Hardware Environment
+The Project shall be run on any server or computer running docker. Preferably the system shall run a distribution of Linux.
 
 # 3. Architectural Concept
 
