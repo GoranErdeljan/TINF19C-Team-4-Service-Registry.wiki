@@ -12,12 +12,13 @@ All parts of the project shall run in Docker-Containers. The software will be im
 The Project shall be run on any server or computer running docker. Preferably the system shall run a distribution of Linux.
 
 ## 2.4 Quality Goals
-### 2.4.1 Usability
-### 2.4.2 Maintainability
-### 2.4.3 Efficiency
-The system will work in real-time. Therefore it doesn't require persisting data between sessions. This opens up the possibility of a very lightweight approach. 
+### 2.4.1 Maintainability
+As the system is split into multiple Docker-Container each one of them can be easily replaced. The application shall be highly configurable and be documented in an extensive user guide, making it easy to adapt and maintain.
 
-### 2.4.4 Portability
+### 2.4.2 Efficiency
+The system will work in real-time. Therefore it doesn't require persisting data between sessions. This opens up the possibility of a very lightweight approach and allows the system to work without any dedicated storage, except for the program itself.  
+
+### 2.4.3 Portability
 Utilising the Containering provided by Docker shall make the system easily portable to any computer capable of running Docker-Containers.
 
 # 3. Architectural Concept
