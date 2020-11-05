@@ -33,9 +33,23 @@ The project consists of two main parts: the Docker-Container connecting the DNS-
 
 | /MOD10/ | DNS-SD to OI4-Service-Registry Interface |
 | ----------- | ----------- |
-| System requirements covered | asfd |
+| System requirements covered | LF10, LF20, LF40  |
+| Service | Connects the Service-Discovery mechanism of DNS-SD with the OI4-Service-Registry  |
+| Interfaces | DNS-SD, OI4-MessageBus |
+| External Data | - |
+| Storage Location | - |
+| Open points | - |
 
 ## 4.3 /MOD20/ Test Application
+
+| /MOD20/ | Test Application |
+| ----------- | ----------- |
+| System requirements covered | LF30  |
+| Service | Tests and showcases the functionalities provided by the system  |
+| Interfaces | DNS-SD, Web-User-Interface |
+| External Data | - |
+| Storage Location | - |
+| Open points | - |
 
 # 5. Technical Concepts
 
