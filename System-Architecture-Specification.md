@@ -36,10 +36,21 @@ The project consists of two main parts: the Docker-Container connecting the DNS-
 # 5. Technical Concepts
 
 ## 5.1 Communication with other IT-Systems
+The main Docker-Container shall communicate with the OI4-Service-Registry and use DNS-SD to receive information about previously unknown services. It shall also use DNS-SD to announce services, that are registered at the OI4-Service-Registry, to the network.
+The Docker-Container for testing purposes shall use DNS-SD to announce itself to the system and use DNS-SD to list all available services in the network.
+
 ## 5.2 Deployment
+The Docker-Images used to create the Docker-Containers can be built from the source-code or downloaded via the 'docker-hub'.
+
 ## 5.3 Data Validation
+The system shall validate whether the data it receives is conform with the specifications published by the OI4-Alliance and only use valid data.
+
 ## 5.4 Exception Handling
+Exceptions shall be logged to the console. If the Exceptions are fatal, the system shall restart to maximize availability.
+
 ## 5.5 Logging
+All main events shall be logged to the console. The output on the console could be directed to a file.
+
 ## 5.6 Configurability
 ## 5.7 Internationalisation
 ## 5.8 Testability
