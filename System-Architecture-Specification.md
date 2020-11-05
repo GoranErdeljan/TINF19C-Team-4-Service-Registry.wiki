@@ -52,8 +52,15 @@ Exceptions shall be logged to the console. If the Exceptions are fatal, the syst
 All main events shall be logged to the console. The output on the console could be directed to a file.
 
 ## 5.6 Configurability
-## 5.7 Internationalisation
+Both Docker-Containers shall be able to be configured using environment-variables, these are easily set when starting a Docker-Container or when inside a 'docker-compose' file.
+
+## 5.7 Internationalization
+All documentation and commenting in the source-code shall be done in English, ensuring maximum internationalization.
+
 ## 5.8 Testability
+The system will be tested in different environments covering a number of scenarios.
+
 ## 5.9 Availability
+Running in a Docker-Container ensures that the application can be restarted instantly if it stops running. All other forms of unavailability will probably arise because of problems in other parts of the environment.
 
 # 6. References
