@@ -2,7 +2,23 @@
 The goal of the project is to add service discovery functionalities to the existing Oi4-Service-Registry, developed by the OI4-Alliance. To be added features are the registration of devices, which are announced via DNS-SD but also to take the services, which are already registered at the OI4-Service-Registry and announce them to the network using the DNS-SD mechanism. These features shall be implemented in an application running in a Docker-Container. The project shall also contain a Docker-Application for testing the functionalities of the system
 
 # 2. Use Cases
+## 2.1 UA-001 Registering Services, that are found using DNS-SD 
+| Related Business Process: | UA-001 | 
+| Use Cases Objective: | Registering all available services at the OI4-Service-Registry |
+| System Boundary: | OI4-Service-Registry, Services, which announce themselves using DNS-SD, Docker-Application |
+| Precondition: | The to be registered services must use TXT-records conform with the specification published by the OI4-Alliance |
+| Postcondition on success: | The services will be registered at the OI4-Service-Registry |
+| Beteiligte Nutzer: | - | 
+| Triggering Event: | Any new DNS-SD entries on the network. |
 
+## 2.2 UA-002 Registering Services, that are found using DNS-SD 
+| Related Business Process: | UA-001 |
+| Use Cases Objective: | Announcing registered Services on the network |
+| System Boundary: | OI4-Service-Registry, Services registered at the OI4-Service-Registry, Docker-Application |
+| Precondition: | The services have to be registered at the OI4-Service-Registry |
+| Postcondition on success: | The services will be announced to the network using the DNS-SD mechanism. |
+| Beteiligte Nutzer: | - |
+| Triggering Event: | Any new service registered at the OI4-Service-Registry |
 
 # 3. Non-Functional Requirements
 ## 3.1 /NF10/ User Documentation
