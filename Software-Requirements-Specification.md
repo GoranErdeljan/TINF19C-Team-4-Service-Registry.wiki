@@ -4,6 +4,7 @@ The goal of the project is to add service discovery functionalities to the exist
 # 2. Use Cases
 ## 2.1 UA-001 Registering Services, that are found using DNS-SD 
 | Related Business Process: | UA-001 | 
+| ---------- | ----------- |
 | Use Cases Objective: | Registering all available services at the OI4-Service-Registry |
 | System Boundary: | OI4-Service-Registry, Services, which announce themselves using DNS-SD, Docker-Application |
 | Precondition: | The to be registered services must use TXT-records conform with the specification published by the OI4-Alliance |
