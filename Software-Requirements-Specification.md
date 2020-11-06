@@ -26,6 +26,8 @@ The goal of the project is to add service discovery functionalities to the exist
 ## 3.1 /NF10/ User Documentation
 The Project should contain extensive Documentation for all parts of it. Using this Documentation a user should be able to install and use all components and features, the application provides.
 
+## 3.2 /NF20/ Easy Deployment
+A easy deployment shall be targeted, as the system is based on Docker-Containers. 
 
 # 4. Functional Requirements
 
