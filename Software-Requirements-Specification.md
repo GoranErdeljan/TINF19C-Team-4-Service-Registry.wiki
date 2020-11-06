@@ -9,7 +9,7 @@ The goal of the project is to add service discovery functionalities to the exist
 | System Boundary: | OI4-Service-Registry, Services, which announce themselves using DNS-SD, Docker-Application |
 | Precondition: | The to be registered services must use TXT-records conform with the specification published by the OI4-Alliance |
 | Postcondition on success: | The services will be registered at the OI4-Service-Registry |
-| Beteiligte Nutzer: | - | 
+| Users: | - | 
 | Triggering Event: | Any new DNS-SD entries on the network. |
 
 ## 2.2 UA-002 Registering Services, that are found using DNS-SD 
@@ -19,7 +19,7 @@ The goal of the project is to add service discovery functionalities to the exist
 | System Boundary: | OI4-Service-Registry, Services registered at the OI4-Service-Registry, Docker-Application |
 | Precondition: | The services have to be registered at the OI4-Service-Registry |
 | Postcondition on success: | The services will be announced to the network using the DNS-SD mechanism. |
-| Beteiligte Nutzer: | - |
+| Users: | - |
 | Triggering Event: | Any new service registered at the OI4-Service-Registry |
 
 # 3. Non-Functional Requirements
