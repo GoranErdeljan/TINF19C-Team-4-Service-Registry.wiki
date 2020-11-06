@@ -14,6 +14,7 @@ The goal of the project is to add service discovery functionalities to the exist
 
 ## 2.2 UA-002 Registering Services, that are found using DNS-SD 
 | Related Business Process: | UA-001 |
+| ---------- | ----------- |
 | Use Cases Objective: | Announcing registered Services on the network |
 | System Boundary: | OI4-Service-Registry, Services registered at the OI4-Service-Registry, Docker-Application |
 | Precondition: | The services have to be registered at the OI4-Service-Registry |
