@@ -100,6 +100,16 @@ The Test-Application will also be implemented in NodeJS. It will have somewhat o
 | Storage Location | - |
 | Open points | - |
 
+### 4.3.4 /MOD24/ DNS-SD listener
+| /MOD24/ | DNS-SD listener |
+| ----------- | ----------- |
+| System requirements covered | LF50  |
+| Service | Listen to DNS-SD entries on the network and syve them to the data-layer |
+| Interfaces | Data-Layer, DNS-SD |
+| External Data | - |
+| Storage Location | - |
+| Open points | - |
+
 # 5. Technical Concepts
 
 ## 5.1 Communication with other IT-Systems
