@@ -3,7 +3,7 @@ The goal of the project is to add service discovery functionalities to the exist
 
 # 2. Use Cases
 ## 2.1 UA-001 Registering Services, that are found using DNS-SD 
-| Related Business Process: | UA-001 | 
+| Related Business Process: | BP-001 | 
 | ---------- | ----------- |
 | Use Cases Objective: | Registering all available services at the OI4-Service-Registry |
 | System Boundary: | OI4-Service-Registry, Services, which announce themselves using DNS-SD, Docker-Application |
@@ -12,8 +12,8 @@ The goal of the project is to add service discovery functionalities to the exist
 | Users: | - | 
 | Triggering Event: | Any new DNS-SD entries on the network. |
 
-## 2.2 UA-002 Registering Services, that are found using DNS-SD 
-| Related Business Process: | UA-001 |
+## 2.2 UA-002 Announcing registered Services on the network
+| Related Business Process: | BP-001 |
 | ---------- | ----------- |
 | Use Cases Objective: | Announcing registered Services on the network |
 | System Boundary: | OI4-Service-Registry, Services registered at the OI4-Service-Registry, Docker-Application |
@@ -24,10 +24,10 @@ The goal of the project is to add service discovery functionalities to the exist
 
 # 3. Non-Functional Requirements
 ## 3.1 /NF10/ User Documentation
-The Project should contain extensive Documentation for all parts of it. Using this Documentation a user should be able to install and use all components and features, the application provides.
+The Project should contain extensive Documentation for all parts of it. Using this Documentation a user should be able to install and use all components and features, the application provides. The documentation shall be distributed using a PDF file contained in the GitHub-Repository.
 
 ## 3.2 /NF20/ Easy Deployment
-An easy deployment shall be targeted, as the system is based on Docker-Containers. 
+An easy deployment shall be targeted, as the system is based on Docker-Containers. The Docker-Images needed to start the Docker Container from shall either be built from the source-code that is contained in the GitHub-Repository or be downloadable from the 'docker-hub'.
 
 # 4. Functional Requirements
 
