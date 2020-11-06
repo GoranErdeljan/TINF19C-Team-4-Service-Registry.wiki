@@ -70,12 +70,32 @@ The Test-Application will also be implemented in NodeJS. It will have somewhat o
 
 
 ## 4.3 /MOD20/ Test Application
+### 4.3.1 /MOD21/ Web-Interface
+| /MOD21/ | Web-Interface |
+| ----------- | ----------- |
+| System requirements covered | LF50  |
+| Service | Show all services discovered using DNS-SD  |
+| Interfaces | Data-Layer, Web-Interface |
+| External Data | - |
+| Storage Location | - |
+| Open points | - |
 
-| /MOD20/ | Test Application |
+### 4.3.2 /MOD22/ Announce Service via DNS-SD
+| /MOD22/ | Announce Service via DNS-SD |
 | ----------- | ----------- |
 | System requirements covered | LF30  |
-| Service | Tests and showcases the functionalities provided by the system  |
-| Interfaces | DNS-SD, Web-User-Interface |
+| Service | Announce itself to the network using DNS-SD  |
+| Interfaces | DNS-SD |
+| External Data | - |
+| Storage Location | - |
+| Open points | - |
+
+### 4.3.3 /MOD23/ Register itself at the OI4-Service-Registry
+| /MOD23/ | Register itself at the OI4-Service-Registry |
+| ----------- | ----------- |
+| System requirements covered | LF40  |
+| Service | Register the Test-Application at the OI4-Service-Registry |
+| Interfaces | OI4-MessageBus |
 | External Data | - |
 | Storage Location | - |
 | Open points | - |
