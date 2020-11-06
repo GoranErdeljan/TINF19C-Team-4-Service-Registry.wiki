@@ -37,15 +37,37 @@ The Test-Application will also be implemented in NodeJS. It will have somewhat o
 
 # 4. Subsystem Specifications
 ## 4.2 /MOD10/ DNS-SD to OI4-Service-Registry Interface
-
-| /MOD10/ | DNS-SD to OI4-Service-Registry Interface |
+### 4.2.1 /MOD11/ DNS-SD listener
+| /MOD11/ | DNS-SD listener |
 | ----------- | ----------- |
-| System requirements covered | LF10, LF20, LF40  |
-| Service | Connects the Service-Discovery mechanism of DNS-SD with the OI4-Service-Registry  |
+| System requirements covered | LF10 |
+| Service | Listens to DNS-SD entries on the network and registers them at the OI4-Service-Registry  |
 | Interfaces | DNS-SD, OI4-MessageBus |
 | External Data | - |
 | Storage Location | - |
 | Open points | - |
+
+### 4.2.2 /MOD12/ OI4-Service-Registry listener
+| /MOD12/ | OI4-Service-Registry listener |
+| ----------- | ----------- |
+| System requirements covered | LF20 |
+| Service | Listens to changes in services registered at the OI4-Service-Registry and announces them to the network using DNS-SD  |
+| Interfaces | DNS-SD, OI4-MessageBus |
+| External Data | - |
+| Storage Location | - |
+| Open points | - |
+
+### 4.2.3 /MOD13/ Validating OI4-Conformity
+| /MOD12/ | Validating OI4-Conformity |
+| ----------- | ----------- |
+| System requirements covered | LF60 |
+| Service | This module shall be used, when registering services at the OI4-Service-Registry to ensure that the OI4-Specifications are met  |
+| Interfaces | DNS-SD, OI4-MessageBus |
+| External Data | - |
+| Storage Location | - |
+| Open points | - |
+
+
 
 ## 4.3 /MOD20/ Test Application
 
