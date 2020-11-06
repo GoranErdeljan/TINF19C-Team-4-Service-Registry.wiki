@@ -57,7 +57,7 @@ The Test-Application will also be implemented in NodeJS. It will have somewhat o
 | Storage Location | - |
 | Open points | - |
 
-### 4.2.3 /MOD13/ Validating OI4-Conformity
+### 4.2.3 /MOD13/ OI4-Conformity Validator
 | /MOD13/ | OI4-Conformity Validator |
 | ----------- | ----------- |
 | System requirements covered | LF60 |
