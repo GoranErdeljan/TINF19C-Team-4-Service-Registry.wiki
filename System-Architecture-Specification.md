@@ -58,7 +58,7 @@ The Test-Application will also be implemented in NodeJS. It will have somewhat o
 | Open points | - |
 
 ### 4.2.3 /MOD13/ Validating OI4-Conformity
-| /MOD13/ | Validating OI4-Conformity |
+| /MOD13/ | OI4-Conformity Validator |
 | ----------- | ----------- |
 | System requirements covered | LF60 |
 | Service | This module shall be used, when registering services at the OI4-Service-Registry to ensure that the OI4-Specifications are met  |
