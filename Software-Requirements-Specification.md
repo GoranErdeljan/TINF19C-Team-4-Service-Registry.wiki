@@ -3,6 +3,7 @@ The goal of the project is to add service discovery functionalities to the exist
 
 # 2. Use Cases
 
+
 # 3. Non-Functional Requirements
 ## 3.1 /NF10/ User Documentation
 The Project should contain extensive Documentation for all parts of it. Using this Documentation a user should be able to install and use all components and features, the application provides.
