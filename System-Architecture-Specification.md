@@ -141,3 +141,4 @@ The system will be tested in different environments covering a number of scenari
 Running in a Docker-Container ensures that the application can be restarted instantly if it stops running. All other forms of unavailability will probably arise because of problems in other parts of the environment.
 
 # 6. References
+[Software Requirements Specification](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/Software-Requirements-Specification)
