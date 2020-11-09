@@ -3,7 +3,7 @@ The goal of the project is to add service discovery functionalities to the exist
 
 # 2. Use Cases
 ## 2.1 UA-001 Registering Services, that are found using DNS-SD 
-| Related Business Process: | BP-001 | 
+| Related Business Process: | - | 
 | ---------- | ----------- |
 | Use Cases Objective: | Registering all available services at the OI4-Service-Registry |
 | System Boundary: | OI4-Service-Registry, Services, which announce themselves using DNS-SD, Docker-Application |
@@ -13,7 +13,7 @@ The goal of the project is to add service discovery functionalities to the exist
 | Triggering Event: | Any new DNS-SD entries on the network. |
 
 ## 2.2 UA-002 Announcing registered Services on the network
-| Related Business Process: | BP-001 |
+| Related Business Process: | - |
 | ---------- | ----------- |
 | Use Cases Objective: | Announcing registered Services on the network |
 | System Boundary: | OI4-Service-Registry, Services registered at the OI4-Service-Registry, Docker-Application |
