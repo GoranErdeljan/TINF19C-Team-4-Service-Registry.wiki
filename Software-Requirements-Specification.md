@@ -43,3 +43,4 @@ The Project should contain simple Docker Applications, which use and test the ba
 ## 4.5 /F50/ Listening to Services registered at the OI4-Service-Registry
 The Main Docker application shall listen to any changes in the Services registered at the OI4-Service-Registry. When there are new Services registered it shall announce them to the network via DNS-SD.
 # 5. References
+[Customer Requirements Specification](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/tree/master/PROJECT/CRS)
