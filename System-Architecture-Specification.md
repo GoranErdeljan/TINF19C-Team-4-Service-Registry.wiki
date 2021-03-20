@@ -1,26 +1,26 @@
 - 1.[Introduction](#introdurction)
 - 2.[System Overview](#systemoverview)
 	- 2.1 [System Environment](#systemenviroment)
-	- 2.1 [Software Environment](#softwareenvironment)
-        - 2.2 [Hardware Environment](#hardwareenvironment)
+	- 2.2 [Software Environment](#softwareenvironment)
+        - 2.3 [Hardware Environment](#hardwareenvironment)
         - 2.4 [Quality Goals](#qualitygoals)
                   - 2.4.1 [Maintainability](#maintainbility)
                   - 2.4.2 [Efficiency](#efficiency)
                   - 2.4.3 [Portability](#portability)
 - 3.[Architectural Concept](#architecturalconcept)
         - 3.1 [Architectural Model](#architecturalmodel)
-- 4.[Subsystem Specifications](#Subsystem Specifications)
-        - 4.1 [/MOD10/DNS-SD to OI4-Service-Registry Interface](#/MOD10/DNS-SD to OI4-Service-Registry Interface)
-              - 4.1.1[/MOD11/DNS-SD listener](#/MOD11/DNS-SD listener)
-              - 4.1.2[/MOD12/OI4-Service-Registry listener](#/MOD12/OI4-Service-Registry listener)
-              - 4.1.3[/MOD13/OI4-Conformity Validator](#/MOD13/OI4-Conformity Validator)
-              - 4.2[/MOD20/Test Application](#/MOD20/Test Application)
+- 4.[Subsystem Specifications](#subsystem Specifications)
+        - 4.1 [/MOD10/DNS-SD to OI4-Service-Registry Interface](#mod10)
+              - 4.1.1[/MOD11/DNS-SD listener](#mod11)
+              - 4.1.2[/MOD12/OI4-Service-Registry listener](#mod12)
+              - 4.1.3[/MOD13/OI4-Conformity Validator](#mod13)
+              - 4.2[/MOD20/Test Application](#mod20)
               - 4.2.1[/MOD21/Web Interface](#webinterface)
-              - 4.2.2[/MOD22/Announce Service via DNS-SD](#/MOD22/Announce Service via DNS-SD)
-              - 4.2.3[/MOD23/Register itself at the OI4-Service-Registry](#/MOD23/Register itself at the OI4-Service-Registry)
-              - 4.2.4[/MOD24/DNS-SD listener](#/MOD24/DNS-SD listener)
-- 5.[Technical Concepts](#Technical Concepts)
-        - 5.1 [Communication with other IT-Systems](#Communication with other IT-Systems)
+              - 4.2.2[/MOD22/Announce Service via DNS-SD](#mod22)
+              - 4.2.3[/MOD23/Register itself at the OI4-Service-Registry](#mod23)
+              - 4.2.4[/MOD24/DNS-SD listener](#mod24)
+- 5.[Technical Concepts](#technical Concepts)
+        - 5.1 [Communication with other IT-Systems](#communication with other IT-Systems)
         - 5.2 [Deployment](#deployment)
         - 5.3 [Data Validation](#data validation)
         - 5.4 [Expection Handling](#expection handling)
@@ -82,12 +82,12 @@ The main Docker-Application consists of multiple functions, which can be categor
 
 The Test-Application will also be implemented in NodeJS. It will have somewhat of a data layer consisting of information about the current configuration but also contain a list of current DNS-SD entries being announced over the network. There will also be a layer announcing the Test-Application either using DNS-SD or registering it directly via the OI4-MessageBus, depending on configuration. This and other options can be configured using the environment-variables of the Docker-Container. The information about current DNS-SD entries is updated based on events thrown by the node module 'mdns'. The web-interface then periodically reads these entries from the data-layer and displays them.
 
-<a name = "Subsystem Specifications"></a>
+<a name = "subsystem Specifications"></a>
 # 4. Subsystem Specifications
 <a name = "/MOD10/DNS-SD to OI4-Service-Registry Interface"></a>
 ## 4.2 /MOD10/ DNS-SD to OI4-Service-Registry Interface
 
-<a name = "/MOD11/DNS-SD listener"></a>
+<a name = "mod11"></a>
 ### 4.2.1 /MOD11/ DNS-SD listener
 | /MOD11/ | DNS-SD listener |
 | ----------- | ----------- |
@@ -98,7 +98,7 @@ The Test-Application will also be implemented in NodeJS. It will have somewhat o
 | Storage Location | - |
 | Open points | - |
 
-<a name = "/MOD12/OI4-Service-Registry listener"></a>
+<a name = "mod12"></a>
 ### 4.2.2 /MOD12/ OI4-Service-Registry listener
 | /MOD12/ | OI4-Service-Registry listener |
 | ----------- | ----------- |
@@ -109,7 +109,7 @@ The Test-Application will also be implemented in NodeJS. It will have somewhat o
 | Storage Location | - |
 | Open points | - |
 
-<a name = "/MOD13/OI4-Conformity Validator"></a>
+<a name = "mod13"></a>
 ### 4.2.3 /MOD13/ OI4-Conformity Validator
 | /MOD13/ | OI4-Conformity Validator |
 | ----------- | ----------- |
@@ -121,7 +121,7 @@ The Test-Application will also be implemented in NodeJS. It will have somewhat o
 | Open points | - |
 
 
-<a name = "/MOD20/Test Application"></a>
+<a name = "mod20"></a>
 ## 4.3 /MOD20/ Test Application
 ### 4.3.1 /MOD21/ Web-Interface
 | /MOD21/ | Web-Interface |
@@ -133,7 +133,7 @@ The Test-Application will also be implemented in NodeJS. It will have somewhat o
 | Storage Location | - |
 | Open points | - |
 
-<a name = "/MOD22/Announce Service via DNS-SD"></a>
+<a name = "mod22"></a>
 ### 4.3.2 /MOD22/ Announce Service via DNS-SD
 | /MOD22/ | Announce Service via DNS-SD |
 | ----------- | ----------- |
@@ -144,7 +144,7 @@ The Test-Application will also be implemented in NodeJS. It will have somewhat o
 | Storage Location | - |
 | Open points | - |
 
-<a name = "/MOD23/Register itself at the OI4-Service-Registry"></a>
+<a name = "mod23"></a>
 ### 4.3.3 /MOD23/ Register itself at the OI4-Service-Registry
 | /MOD23/ | Register itself at the OI4-Service-Registry |
 | ----------- | ----------- |
@@ -155,7 +155,7 @@ The Test-Application will also be implemented in NodeJS. It will have somewhat o
 | Storage Location | - |
 | Open points | - |
 
-<a name = "/MOD24/DNS-SD listener"></a>
+<a name = "mod24"></a>
 ### 4.3.4 /MOD24/ DNS-SD listener
 | /MOD24/ | DNS-SD listener |
 | ----------- | ----------- |
@@ -166,9 +166,9 @@ The Test-Application will also be implemented in NodeJS. It will have somewhat o
 | Storage Location | - |
 | Open points | - |
 
-<a name = "Technical Concepts"></a>
+<a name = "technical Concepts"></a>
 # 5. Technical Concepts
-<a name = "Communication with other IT-Systems"></a>
+<a name = "communication with other IT-Systems"></a>
 ## 5.1 Communication with other IT-Systems
 The main Docker-Container shall communicate with the OI4-Service-Registry and use DNS-SD to receive information about previously unknown services. It shall also use DNS-SD to announce services, that are registered at the OI4-Service-Registry, to the network.
 The Docker-Container for testing purposes shall use DNS-SD to announce itself to the system and use DNS-SD to list all available services in the network.
