@@ -7,7 +7,6 @@
      - [2.4.1.Maintainability](#maintainbility)
      - [2.4.2.Efficiency](#efficiency)
      - [2.4.3.Portability](#portability)
-
 - 3.[Architectural Concept](#architecturalconcept)
     - [3.1.Architectural Model](#architecturalmodel)
 - [4.Subsystem Specifications](#subsystem Specifications)
@@ -21,10 +20,10 @@
          - [4.2.3./MOD23/Register itself at the OI4-Service-Registry](#mod23)
          - [4.2.4./MOD24/DNS-SD listener](#mod24)
 - 5.[Technical Concepts](#technical Concepts)
-     - [5.1.Communication with other IT-Systems](#communication with other IT-Systems)
+     - [5.1.Communication with other IT-Systems](#communicationwithotherIT-Systems)
      - [5.2.Deployment](#deployment)
-     - [5.3.Data Validation](#data validation)
-     - [5.4.Expection Handling](#expection handling)
+     - [5.3.Data Validation](#datavalidation)
+     - [5.4.Expection Handling](#expectionhandling)
      - [5.5.Logging](#logging)
      - [5.6.Configurability](#configurability)
      - [5.7.Internationalization](#internationalization)
@@ -167,9 +166,9 @@ The Test-Application will also be implemented in NodeJS. It will have somewhat o
 | Storage Location | - |
 | Open points | - |
 
-<a name = "technical Concepts"></a>
+<a name = "technicalConcepts"></a>
 # 5. Technical Concepts
-<a name = "communication with other IT-Systems"></a>
+<a name = "communicationwithotherIT-Systems"></a>
 ## 5.1 Communication with other IT-Systems
 The main Docker-Container shall communicate with the OI4-Service-Registry and use DNS-SD to receive information about previously unknown services. It shall also use DNS-SD to announce services, that are registered at the OI4-Service-Registry, to the network.
 The Docker-Container for testing purposes shall use DNS-SD to announce itself to the system and use DNS-SD to list all available services in the network.
@@ -178,11 +177,11 @@ The Docker-Container for testing purposes shall use DNS-SD to announce itself to
 ## 5.2 Deployment
 The Docker-Images used to create the Docker-Containers can be built from the source-code or downloaded via the 'docker-hub'.
 
-<a name = "data validation"></a>
+<a name = "datavalidation"></a>
 ## 5.3 Data Validation
 The system shall validate whether the data it receives is conform with the specifications published by the OI4-Alliance and only use valid data.
 
-<a name = "expection handling"></a>
+<a name = "expectionhandling"></a>
 ## 5.4 Exception Handling
 Exceptions shall be logged to the console. If the Exceptions are fatal, the system shall restart to maximize availability.
 
