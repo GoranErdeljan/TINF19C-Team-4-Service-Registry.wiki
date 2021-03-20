@@ -1,1 +1,1 @@
-[System-Requirements-Specification] (https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/Software-Requirements-Specification)
+- [System-Requirements-Specification](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/Software-Requirements-Specification)
