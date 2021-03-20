@@ -8,7 +8,7 @@
                         - 2.4.2.[Efficiency](#efficiency)
                         - 2.4.3.[Portability](#portability)
 - 3.[Architectural Concept](#architecturalconcept)
-        - 3.1. [Architectural Model](#architecturalmodel)
+                   - 3.1. [Architectural Model](#architecturalmodel)
 - 4.[Subsystem Specifications](#subsystem Specifications)
         - 4.1 [/MOD10/DNS-SD to OI4-Service-Registry Interface](#mod10)
               - 4.1.1[/MOD11/DNS-SD listener](#mod11)
