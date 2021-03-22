@@ -1,17 +1,17 @@
 # TINF19C-Team-4-Service-Registry
 
-! [Logo] (Assets / Pictures / Logo.png)
+![Logo](Assets/Pictures/Logo.png)
 
 ### Herzlich willkommen!
 
 Die bevorstehende Service-Registry wurde mit dem Ziel entwickelt, eine vorhandene Software zu verbessern und zu erweitern, die ursprünglich vom vorherigen Kurs entwickelt wurde. 
 
 ## Mitwirkende
-- [Daniel Baumann] (https://github.com/DanielErich)
-- [Tim Diehl] (https://github.com/timthom5) († exmatrikuliert)
-- [Goran Erdeljan] (https://github.com/GoranErdeljan)
-- [Serdar Ilhan] (https://github.com/serdarilhan)
-- [Benedict Wetzel] (https://github.com/wetzelbe) 
+- [Daniel Baumann](https://github.com/DanielErich)
+- [Tim Diehl](https://github.com/timthom5) († exmatrikuliert)
+- [Goran Erdeljan](https://github.com/GoranErdeljan)
+- [Serdar Ilhan](https://github.com/serdarilhan)
+- [Benedict Wetzel](https://github.com/wetzelbe) 
 
 ## Über das Projekt
 
