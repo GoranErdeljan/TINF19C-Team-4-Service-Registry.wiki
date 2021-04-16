@@ -1,0 +1,6 @@
+- [System-Requirements-Specification](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/Software-Requirements-Specification)
+- [System-Architecture-Specification](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/System-Architecture-Specification)
+- [System-Test-Plan](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/System-Test-Plan)
+- [System-Test-Report](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/System-Test-Report)
+- [Module-Documentation](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/Module-Documentation)
+- [Read Me](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/Read-Me)
