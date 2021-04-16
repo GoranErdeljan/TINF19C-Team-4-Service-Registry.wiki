@@ -1,0 +1,1 @@
+# /MOD10/DNS-SD to OI4-Service-Registry Interface
