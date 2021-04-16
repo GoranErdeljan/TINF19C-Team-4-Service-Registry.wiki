@@ -1,0 +1,1 @@
+# /MOD23/Register itself at the OI4-Service-Registry
