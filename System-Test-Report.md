@@ -10,12 +10,16 @@ The TCS / TRP (Test Case Specification / Test Report) describes the environment,
 
 <a name = "gloss"></a>
 # 2. Glossar
+[INSERT TEXT]
 
 <a name = "prod"></a>
 # 3. Product names and attributes
+[INSERT TEXT]
 
 <a name = "equip"></a>
 # 4. Test Equipment
+[INSERT TEXT]
 
 <a name = "app"></a>
 # 5. Appendix
+[INSERT TEXT]
