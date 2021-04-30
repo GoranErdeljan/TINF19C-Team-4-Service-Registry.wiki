@@ -16,5 +16,5 @@
 <a name = "softReq"></a>
 ## 3.1. Software Requirements
 
-<a name = "installProq"></a>
+<a name = "installProc"></a>
 ## 3.2. Installation Process
