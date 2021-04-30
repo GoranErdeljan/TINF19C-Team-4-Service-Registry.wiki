@@ -3,4 +3,5 @@
 - [System-Test-Plan](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/System-Test-Plan)
 - [System-Test-Report](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/System-Test-Report)
 - [Module-Documentation](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/Module-Documentation)
+- [User Manual](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/User-Manual)
 - [Read Me](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/Read-Me)
