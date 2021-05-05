@@ -150,15 +150,15 @@ For multiple environment variables, the above syntax must be repeated: `sudo doc
 
 <a name = "User-Interface"></a>
 # 4. User Interface
-
+## 4.2 Interface - Test Application
 ![???](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/Assets/Pictures/User%20Manual/IMG3.PNG)
 
 
-
+## 4.2 Interface - IO4-Registry
 ![???](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/Assets/Pictures/User%20Manual/IMG4.PNG)
 
 
-
+## 4.3 Interface - IO4-Registry Entry
 ![???](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/Assets/Pictures/User%20Manual/IMG5.PNG)
 <hr>
 
