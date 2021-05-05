@@ -28,11 +28,11 @@ Die Software <a href="https://mosquitto.org/">Mosquitto</a> und <a href="https:/
 Zuerst muss das <a href="https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry">Git-Repository</a> an einem beliebigen Ort heruntergeladen werden. Der Pfad des Ordners bitte merken!
 <br><br>
 
-### 3.2.2 Starten von Mosquitto
-Befehl: `sudo docker run --net=host --restart always -d --name mqtt eclipse-mosquitto`
+### 3.2.2 Starting Mosquitto
+Command: `sudo docker run --net=host --restart always -d --name mqtt eclipse-mosquitto`
 
 
-Mit dem Befehl können alle Dockercontainer angeschaut werden: `sudo docker ps -a` 
+With the command all Docker containers can be viewed: `sudo docker ps -a` 
 
 
 
@@ -40,104 +40,103 @@ Mit dem Befehl können alle Dockercontainer angeschaut werden: `sudo docker ps -
 <br><br>
 
 ### 3.2.3 Starten von OI4-Registry
-Befehl: `sudo docker run --net=host --restart always -d --name oi4-registry oi4-registry`
+command: `sudo docker run --net=host --restart always -d --name oi4-registry oi4-registry`
 
-Letzteres ist nur ein Beispielname und muss den Umständen entsprechend angepasst werden.
-
-
-Die OI4-Registry ist unter localhost:5000 (Standardport von der OI4-Registry) zu erreichen.
+The latter is only an example name and must be adapted according to the circumstances.
 
 
-Mit dem Befehl können alle Dockercontainer angeschaut werden: `sudo docker ps -a` 
+The OI4 registry can be reached at localhost:5000 (default port from the OI4 registry).
+
+
+You can view all Docker containers with the command: `sudo docker ps -a`. 
 <br><br>
 
 
 
 
-### 3.2.4 Starten des Interfaces
-Nach einem erfolgreichen Starten des Mosquitto Dockers, muss das Interface gestartet werden. Dazu navigieren Sie in den Ordner **`MOD_10_DNS-SD-to-OI4-Service-Registry-Interface`**. Diese befindet sich im Pfad _`[DownloadPath]/TINF19C-Team-4-Service-Registry/SOURCE/MOD_10_DNS-SD-to-OI4-Service-Registry-Interface`_ wobei [DownloadPath] durch den Pfad ihres Downloadordners für das Git-Repository zu ersetzen ist.
+### 3.2.4 Starting the interface
+After a successful start of the Mosquitto Docker, the interface must be started. To do this, navigate to the folder **`MOD_10_DNS-SD-to-OI4-Service-Registry-Interface`**. This is located in the path _`[DownloadPath]/TINF19C-Team-4-Service-Registry/SOURCE/MOD_10_DNS-SD-to-OI4-Service-Registry-Interface`_ where [DownloadPath] should be replaced with the path of your download folder for the Git repository.
 
 
-Sobald Sie sich in diesem Ordner befinden überprüfen Sie, ob die Datei _Dockerfile_ exsitiert. Verwenden Sie dazu den Befehl _dir_, um den Inhalt des Ordners anzeigen zu lassen. Falls dies nicht der Fall ist, muss das Git erneut heruntergeladen werden!
+Once inside this folder, check to see if the _Dockerfile_ file exists. To do this, use the _dir_ command to display the contents of the folder. If this is not the case, the git must be downloaded again!
 
 
-Befehl zum Bauen des Dockermages vom Interfaces: `sudo docker build --tag oi4-dns-sd-interface .`
+command to build the docker image of the interface: `sudo docker build --tag oi4-dns-sd-interface .`
 
 
-Nach Eingabe des Befehls werden einige Steps ausgeführt. Werden diese alle durchgeführt und wird am Ende die Meldung "Successfully..." augegeben, so wurde das Interface korrekt gestartet.
+After entering the command some steps will be executed. If all of them are executed and the message "Successfully..." is displayed at the end, the interface was started correctly.
 <br><br>
 
 
 
+### 3.2.5 Starting the test application
+After starting the interface, the test application is also started. This is located in the folder _[DownloadPath]/TINF19C-Team-4-Service-Registry/SOURCE/MOD_20_Application_ where [DownloadPath] is to be replaced by the path of your download folder for the Git repository.
 
 
-
-### 3.2.5 Starten der Test-Application
-Nach dem Starten des Interface wird auch die Test-Application gestartet. Diese befindet sich im den Ordner  _[DownloadPath]/TINF19C-Team-4-Service-Registry/SOURCE/MOD_20_Application_ wobei [DownloadPath] durch den Pfad ihres Downloadordners für das Git-Repository zu ersetzen ist.
+Once inside this folder, check to see if the _Dockerfile_ file exists. To do this, use the _dir_ command to display the contents of the folder. If this is not the case, the git must be downloaded again!
 
 
-Sobald Sie sich in diesem Ordner befinden überprüfen Sie, ob die Datei _Dockerfile_ exsitiert. Verwenden Sie dazu den Befehl _dir_, um den Inhalt des Ordners anzeigen zu lassen. Falls dies nicht der Fall ist, muss das Git erneut heruntergeladen werden!
+command to build the docker image of the test application: `sudo docker build --tag oi4-dns-sd-test .`
 
 
-Befehl zum Bauen des Dockermages vom Test-Application: `sudo docker build --tag oi4-dns-sd-test .`
-
-
-Nach Eingabe des Befehls werden einige Steps ausgeführt. Werden diese alle durchgeführt und wird am Ende die Meldung "Successfully..." augegeben, so wurde die Test-Application korrekt gestartet.
+After entering the command some steps will be executed. If all of them are executed and the message "Successfully..." is displayed at the end, the test application was started correctly.
 <br><br>
 
 
-### 3.2.6 Darstellung und Überprüfung der erstellten Docker-Images
-Befehl zum Anzeigen aller Images: `sudo docker images`
+### 3.2.6 Displaying and checking the Docker images created.
+command to display all images: `sudo docker images`
 
 
 ![???](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/Assets/Pictures/User%20Manual/IMG2.PNG)
 
-Bitte überprüfen Sie, ob die zuvor erstellten Docker aufgelistet sind. In der ersten Spalte (REPOSITORY) sollten die Namen **oi4-dns-sd-interface** und **oi4-dns-sd-test** aufgelistet sein.
+Please check if the previously created Dockers are listed. In the first column (REPOSITORY), the names **oi4-dns-sd-interface** and **oi4-dns-sd-test** should be listed.
 <br><br>
 
-### 3.2.7 Ausführen der gebauten Dockerimages als Docker-Containers
-Befehl zum Ausführen des Docker-Containers (Test): `sudo docker run -d --restart always --net=host --name oi4-dns-sd-test oi4-dns-sd-test`
 
 
-Auf die Test-Application kann über localhost:8080 erreicht werden. Falls man über eine andere Maschine aufrufen möchte, so muss anstelle von localhost die IP-Adresse des Servers genommen werden.
+### 3.2.7 Running the built Docker images as Docker containers.
+Command to run the Docker container (test): `sudo docker run -d --restart always --net=host --name oi4-dns-sd-test oi4-dns-sd-test`.
 
 
-Befehl zum Ausführen des Docker-Containers (Interface): `sudo docker run -d --restart always --net=host --name oi4-dns-sd-interface oi4-dns-sd-interface`
+The test application can be accessed via localhost:8080. If you want to call via another machine, you have to take the IP address of the server instead of localhost.
 
 
-Um eine Configuartion der einzelnen Docker Containers vorzunehmen, muss folgendes eingefügt werdem **--env [ENV]**.
-
-Befehl zur Umwandlung: `sudo docker run -d --restart always --net=host **--env [ENV]**--name oi4-dns-sd-[name] oi4-dns-sd-[name]`
+Command to run the Docker container (interface): `sudo docker run -d --restart always --net=host --name oi4-dns-sd-interface oi4-dns-sd-interface`.
 
 
-Dabei wird [name] durch den jeweiligen Dockername der Anwendung ersetzt.
+To configure the individual Docker containers, the following must be inserted **--env [ENV]**.
+
+Command to convert: `sudo docker run -d --restart always --net=host **--env [ENV]**--name oi4-dns-sd-[name] oi4-dns-sd-[name]`.
 
 
-[ENV] wird durch die Enviroment-Variables (Umgebungsvariablen) ersetzt. Hierführ steht folgenden Liste zur Auswahl:
+Here [name] is replaced by the respective docker name of the application.
 
-Test Anwendung:
-* WEB_INTERFACE_PORT: Port auf dem das Web Interface der Test-Anwendung erreichbar sein soll (Standard 8080)
 
-Gemeinsam:
-* MDNS_HOSTPORT: Port, der im SRV-Record einer DNS-SD-Response eingetragen werden soll (Standard 8080)
-* MDNS_HOSTIP: IP-Adresse, die im A-Record einer DNS-SD-Response eingetragen werden soll (Standard 192.168.0.1)
-* MQTT_HOSTNAME: IP-Addresse oder Hostname des MQTT-Brokers (Standard 'localhost')
-* MQTT_PORT: Port auf dem der MQTT-Broker erreichbar ist (Standard 1883)
-* OI4_SERIALNUMBER: Serialnumber, die bei der Kommunikation auf dem OI4-Messagebus verwendet werden soll (Standard 'undefined')
-* OI4_MODEL: Model, das bei der Kommunikation auf dem OI4-Messagebus verwendet werden soll (Standard 'DNS_SD_INTERFACE')
-* OI4_PRODUCTCODE: Productcode, der bei der Kommunikation auf dem OI4-Messagebus verwendet werden soll (Standard 'DNS_SD_INTERFACE')
-* OI4_DEVICECLASS: DeviceClass, die bei der Kommunikation auf dem OI4-Messagebus verwendet werden soll (Standard 'Aggregation')
-* OI4_URN: URN, die bei der Kommunikation auf dem OI4-Messagebus verwendet werden soll (Standard 'urn:undefined.com')
+ENV] is replaced by the environment variables. The following list is available for selection:
 
-Nur Schnittstelle:
-* REGISTER_DNS_SD_AT_OI4: Legt fest, ob die Schnittstelle das Aufnehmen von DNS-SD-Entries in die OI4-Registry unterstützen soll (Standard true)
-* ANNOUNCE_OI4_REGISTERED_SERVICES: Legt fest, ob die Schnittstelle das Bewerben von Einträgen in der OI4-Registry über DNS-SD unterstützen soll (Standard true)
+Test application:
+* WEB_INTERFACE_PORT: Port on which the test application's web interface should be accessible (default 8080).
 
-Um einen Wert zu setzen, wird folgende Syntax verwendet [VALUE] wird hierbei durch den Wert erstetzt: `MDNS_HOSTIP="[VALUE]"`
+Common:
+* MDNS_HOSTPORT: Port to be entered in the SRV record of a DNS SD response (default 8080).
+* MDNS_HOSTIP: IP address to be entered in the A-record of a DNS SD response (default 192.168.0.1)
+* MQTT_HOSTNAME: IP address or host name of the MQTT broker (default 'localhost')
+* MQTT_PORT: Port on which the MQTT broker can be reached (default 1883)
+* OI4_SERIALNUMBER: Serial number to be used for communication on the OI4 measurement bus (default 'undefined')
+* OI4_MODEL: Model to be used for communication on the OI4 measurement bus (default 'DNS_SD_INTERFACE')
+* OI4_PRODUCTCODE: Product code to be used for communication on the OI4 measurement bus (default 'DNS_SD_INTERFACE')
+* OI4_DEVICECLASS: DeviceClass to be used for communication on the OI4 measurement bus (default 'Aggregation').
+* OI4_URN: URN to be used when communicating on the OI4 measurement bus (default 'urn:undefined.com').
 
-Beispiel: `sudo docker run -d --restart always --net=host --env MDNS_HOSTIP="192.168.0.164" --name oi4-dns-sd-[name] oi4-dns-sd-[name]`
+Interface only:
+* REGISTER_DNS_SD_AT_OI4: Specifies whether the interface should support the inclusion of DNS SD entries in the OI4 registry (default true).
+* ANNOUNCE_OI4_REGISTERED_SERVICES: Specifies whether the interface should support promoting entries to the OI4 registry via DNS-SD (default true).
 
-Für mehrere Umgebungsvariablen muss die obige Syntax wiederholt werden: `sudo docker run -d --restart always --net=host --env MDNS_HOSTIP="192.168.0.164" --env MDNS_HOSTPORT="192.168.0.164" --name oi4-dns-sd-[name] oi4-dns-sd-[name]`
+To set a value, the following syntax is used [VALUE] is replaced with the value: `MDNS_HOSTIP="[VALUE]"`.
+
+Example: `sudo docker run -d --restart always --net=host --env MDNS_HOSTIP="192.168.0.164" --name oi4-dns-sd-[name] oi4-dns-sd-[name]`
+
+For multiple environment variables, the above syntax must be repeated: `sudo docker run -d --restart always --net=host --env MDNS_HOSTIP="192.168.0.164" --env MDNS_HOSTPORT="192.168.0.164" --name oi4-dns-sd-[name] oi4-dns-sd-[name]`
 
 
 
@@ -146,4 +145,4 @@ Für mehrere Umgebungsvariablen muss die obige Syntax wiederholt werden: `sudo d
 
 
 
-Dieses Benutzerhandbuch ist auf dem Stand vom 05.05.2021 
+This user manual is up to date 05.05.2021 
