@@ -34,7 +34,7 @@ The goal of the project is to add service discovery functionalities to the exist
 | Triggering Event: | Any new DNS-SD entries on the network. |
 
 
-![Logo](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/Assets/Pictures/SRS/2.1%20-%20Bild%201.png)
+![???](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/Assets/Pictures/SRS/2.1%20-%20Bild%201.png)
 <a name="ua-002"></a>
 ## 2.2 UA-002 Announcing registered Services on the network
 | Related Business Process: | - |
@@ -45,7 +45,9 @@ The goal of the project is to add service discovery functionalities to the exist
 | Postcondition on success: | The services will be announced to the network using the DNS-SD mechanism. |
 | Users: | - |
 | Triggering Event: | Any new service registered at the OI4-Service-Registry |
-[[IMG]]
+
+
+![???](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/Assets/Pictures/SRS/2.2%20-%20Bild%201.png)
 <a name="ua-003"></a>
 ## 2.3 UA-003 Deployment
 | Related Business Process: | - |
@@ -56,7 +58,9 @@ The goal of the project is to add service discovery functionalities to the exist
 | Postcondition on success: | The Docker-Images needed to start the Docker Container from shall either be built from the source-code that is contained in the GitHub-Repository or be downloadable from the 'docker-hub' |
 | Users: | - |
 | Triggering Event: | - |
-[[IMG]]
+
+
+![???](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/Assets/Pictures/SRS/2.3%20-%20Bild%201.png)
 <a name="non-functional"></a>
 # 3. Non-Functional Requirements
 <a name="nf-10"></a>
@@ -76,7 +80,9 @@ The Application has to be able to run in the context of a Docker Container for a
 
 The master asset model described in the document (https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/files/5407856/Open.Industry.4.0.Alliance.-.Development.Guideline_v0.11.pdf) is mapped to the TXT records. The TXT records is the data model for DNS-SD entries. This data model is divided into several strings, since the length of a TXT records string may only have a maximum length of 255 bytes (see https://tools.ietf.org/html/rfc6763#section-6.1) section 4 "The format of each constituent string within the DNS TXT record is a single length byte, followed by 0-255 bytes of text data"). Each of these strings always consists of a key and a value. The key is the attribute name in the master asset model and the value is a JSON string for the corresponding object. The prerequisite for the system to work well is that all specifications and required attributes mentioned by the OI4 are set. In addition to the data contained in the MAM, "oi4=true" should be entered there as a key-value-pair. This value tells the interface that it should register the given MAM in the registry. The key "DataSetWriterId" is used to check whether the interace of this MAM was sent by itself via DNS-SD. 
 Example for TXT Records:
-[[IMG]]
+
+
+![???](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/Assets/Pictures/SRS/4.1%20-%20Bild%201.png)
 <a name="f-20"></a>
 ## 4.2 /LF20/ Listening to DNS-SD Entries
 The Main Docker application should listen to any upcoming DNS-SD Services. It should then decide, whether the entries are from services, which need to be published to the OI4-Service Registry.
