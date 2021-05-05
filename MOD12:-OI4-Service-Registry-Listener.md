@@ -31,7 +31,7 @@ In order to use this module the following prerequisites should be met:
 This module depends on the following items:
 
 - [mqttjs / MQTT.js v4.2.1](https://github.com/expressjs/express)
-- [mafintosh / multicast-dns v7.2.2(https://github.com/mafintosh/multicast-dns)
+- [mafintosh / multicast-dns v7.2.2](https://github.com/mafintosh/multicast-dns)
 
 <a name="tech"></a>
 # 5. Technical overview
