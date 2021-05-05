@@ -10,7 +10,7 @@
 	- [3.2.5 Starting the test application](#Starting-Test-Application)
 	- [3.2.6 Displaying and checking the Docker images created](#Displaying-Checking-Docker-Images)
 	- [3.2.7 Running the built Docker images as Docker containers](#Running-Docker-Container)
-- [3. User Interface](#User-Interface)
+- [4. User Interface](#User-Interface)
 <a name = "gloss"></a>
 # 1. Glossar
 
@@ -151,6 +151,15 @@ For multiple environment variables, the above syntax must be repeated: `sudo doc
 <a name = "User-Interface"></a>
 # 4. User Interface
 
+![???](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/Assets/Pictures/User%20Manual/IMG3.PNG)
+
+
+
+![???](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/Assets/Pictures/User%20Manual/IMG4.PNG)
+
+
+
+![???](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/Assets/Pictures/User%20Manual/IMG5.PNG)
 <hr>
 
 
