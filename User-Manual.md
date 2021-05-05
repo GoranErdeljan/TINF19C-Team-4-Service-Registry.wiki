@@ -103,7 +103,7 @@ Dabei wird [name] durch den jeweiligen Dockername der Anwendung ersetzt.
 <br>
 [ENV] wird durch die Enviroment-Variables (Umgebungsvariablen) ersetzt. Hierführ steht folgenden Liste zur Auswahl:
 
-* WEB_INTERFACE_PORT
+* WEB_INTERFACE_PORT 
 * MDNS_HOSTPORT
 * MDNS_HOSTIP
 * MQTT_HOSTNAME
@@ -113,13 +113,13 @@ Dabei wird [name] durch den jeweiligen Dockername der Anwendung ersetzt.
 * OI4_PRODUCTCODE
 * OI4_DEVICECLASS
 * OI4_URN
-<br>
-<br>
-Um einen Wert zu setzen, wird folgende Syntax verwendet [VALUE] wird hierbei durch den Wert erstetzt: _MDNS_HOSTIP="[VALUE]"_
-<br>
+
+
+Um einen Wert zu setzen, wird folgende Syntax verwendet [VALUE] wird hierbei durch den Wert erstetzt: _`MDNS_HOSTIP="[VALUE]`_
+
 Beispiel: "sudo docker run -d --restart always --net=host --env MDNS_HOSTIP="192.168.0.164" --name oi4-dns-sd-[name] oi4-dns-sd-[name]"
-<br><br>
-Für mehrere Umgebungsvariablen muss die obige Syntax wiederholt werden: "sudo docker run -d --restart always --net=host --env MDNS_HOSTIP="192.168.0.164" --env MDNS_HOSTPORT="192.168.0.164" --name oi4-dns-sd-[name] oi4-dns-sd-[name]"
+<br>
+Für mehrere Umgebungsvariablen muss die obige Syntax wiederholt werden: sudo docker run -d --restart always --net=host --env MDNS_HOSTIP="192.168.0.164" --env MDNS_HOSTPORT="192.168.0.164" --name oi4-dns-sd-[name] oi4-dns-sd-[name]
 
 
 <br><br>
