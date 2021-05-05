@@ -18,7 +18,13 @@ The following requirements are covered by this module:
 
 <a name="prereq"></a>
 # 3. Prerequisites
-[INSERT TEXT]
+In order to use this module the following prerequisites should be met:
+
+* The developer should have a working computer that can access the internet
+* The developer should use a _Linux-based OS_
+* The developer should have _Node.js version 12.14.1_ or higher installed
+* The developer should have _NPM version 7.10.0_ or higher installed
+* The developer should have at least some basic experience with Node.js
 
 <a name="dep"></a>
 # 4. Dependencies
