@@ -122,7 +122,7 @@ Command to convert: `sudo docker run -d --restart always --net=host **--env [ENV
 Here [name] is replaced by the respective docker name of the application.
 
 
-ENV] is replaced by the environment variables. The following list is available for selection:
+[ENV] is replaced by the environment variables. The following list is available for selection:
 
 Test application:
 * WEB_INTERFACE_PORT: Port on which the test application's web interface should be accessible (default 8080).
