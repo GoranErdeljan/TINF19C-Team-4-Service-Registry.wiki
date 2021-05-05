@@ -28,7 +28,8 @@ In order to use this module the following prerequisites should be met:
 
 <a name="dep"></a>
 # 4. Dependencies
-[INSERT TEXT]
+This module depends on the following items:
+- [mqttjs / MQTT.js v4.2.6](https://github.com/mqttjs/MQTT.js)
 
 <a name="tech"></a>
 # 5. Technical overview
