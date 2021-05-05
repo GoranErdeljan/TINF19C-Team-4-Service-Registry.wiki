@@ -17,8 +17,17 @@ The goal of the project is to add service discovery functionalities to the exist
 
 <a name = "softReq"></a>
 ## 3.1. Software Requirements
-Die Software <a href="https://mosquitto.org/">"Mosquitto"</a> und <a href="https://openindustry4.com/">"OI4-Registry"</a> müssen voll funktionsfähig vorab installiert sein. Sind diese Anforderungen erfüllt. 
+Die Software <a href="https://mosquitto.org/">Mosquitto</a> und <a href="https://openindustry4.com/">OI4-Registry</a> müssen voll funktionsfähig vorab installiert sein. Sind diese Anforderungen erfüllt, so kann mit der weiteren Installation vorgeführt werden.
 
 <a name = "installProc"></a>
 ## 3.2. Installation Process
+
+Zuerst muss das <a href="https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry">Git-Repository</a> heruntergeladen werden. 
+
+Starten von Mosquitto:
+ Befehl: _sudo docker run --net=host --restart always -d --name mqtt eclipse-mosquitto_
+
+Für die Installation werden folgende Befehle benötigt: 
+
+
 
