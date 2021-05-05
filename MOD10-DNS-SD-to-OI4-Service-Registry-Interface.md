@@ -1,5 +1,3 @@
-# /MOD10/DNS-SD to OI4-Service-Registry Interface
-
 Table of Contents
 
 - [1. Introduction](#intro)
