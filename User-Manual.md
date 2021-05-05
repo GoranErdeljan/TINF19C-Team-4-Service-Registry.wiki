@@ -4,6 +4,12 @@
   - [3.1. Software Requirements](#softReq)
   - [3.2. Installation Process](#installProc)
 	- [3.2.1 Downloading Git-Repository](#Git-Repository)
+	- [3.2.2 Starting Mosquitto](#Starting-Mosquitto)
+	- [3.2.3 Starting OI4-Registry](#Starting-OI4-Registry)
+	- [3.2.4 Starting the interface](#Starting-Interface)
+	- [3.2.5 Starting the test application](#Starting-Test-Application)
+	- [3.2.6 Displaying and checking the Docker images created](#Displaying-Checking-Docker-Images)
+	- [3.2.7 Running the built Docker images as Docker containers(#Running-Docker-Container)
 
 <a name = "gloss"></a>
 # 1. Glossar
@@ -28,6 +34,7 @@ Die Software <a href="https://mosquitto.org/">Mosquitto</a> und <a href="https:/
 Zuerst muss das <a href="https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry">Git-Repository</a> an einem beliebigen Ort heruntergeladen werden. Der Pfad des Ordners bitte merken!
 <br><br>
 
+<a name = "Starting-Mosquitto"></a>
 ### 3.2.2 Starting Mosquitto
 Command: `sudo docker run --net=host --restart always -d --name mqtt eclipse-mosquitto`
 
@@ -39,7 +46,8 @@ With the command all Docker containers can be viewed: `sudo docker ps -a`
 ![???](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/Assets/Pictures/User%20Manual/IMG1.PNG)
 <br><br>
 
-### 3.2.3 Starten von OI4-Registry
+<a name = "Starting-OI4-Registry"></a>
+### 3.2.3 Starting OI4-Registry
 command: `sudo docker run --net=host --restart always -d --name oi4-registry oi4-registry`
 
 The latter is only an example name and must be adapted according to the circumstances.
@@ -54,6 +62,7 @@ You can view all Docker containers with the command: `sudo docker ps -a`.
 
 
 
+<a name = "Starting-Interface"></a>
 ### 3.2.4 Starting the interface
 After a successful start of the Mosquitto Docker, the interface must be started. To do this, navigate to the folder **`MOD_10_DNS-SD-to-OI4-Service-Registry-Interface`**. This is located in the path _`[DownloadPath]/TINF19C-Team-4-Service-Registry/SOURCE/MOD_10_DNS-SD-to-OI4-Service-Registry-Interface`_ where [DownloadPath] should be replaced with the path of your download folder for the Git repository.
 
@@ -69,6 +78,7 @@ After entering the command some steps will be executed. If all of them are execu
 
 
 
+<a name = "Starting-Test-Application"></a>
 ### 3.2.5 Starting the test application
 After starting the interface, the test application is also started. This is located in the folder _[DownloadPath]/TINF19C-Team-4-Service-Registry/SOURCE/MOD_20_Application_ where [DownloadPath] is to be replaced by the path of your download folder for the Git repository.
 
@@ -82,7 +92,7 @@ command to build the docker image of the test application: `sudo docker build --
 After entering the command some steps will be executed. If all of them are executed and the message "Successfully..." is displayed at the end, the test application was started correctly.
 <br><br>
 
-
+<a name = "Displaying-Checking-Docker-Images"></a>
 ### 3.2.6 Displaying and checking the Docker images created.
 command to display all images: `sudo docker images`
 
@@ -93,7 +103,7 @@ Please check if the previously created Dockers are listed. In the first column (
 <br><br>
 
 
-
+<a name = "Running-Docker-Container"></a>
 ### 3.2.7 Running the built Docker images as Docker containers.
 Command to run the Docker container (test): `sudo docker run -d --restart always --net=host --name oi4-dns-sd-test oi4-dns-sd-test`.
 
