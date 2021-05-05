@@ -31,7 +31,11 @@ In order to use this module the following prerequisites should be met:
 
 <a name="dep"></a>
 # 4. Dependencies
-[INSERT TEXT]
+This module depends on the following sub-modules:
+- [MOD21: Web-Inteface](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/MOD21:-Web-Interface)
+- [MOD22: Announce Service via DNS-SD](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/MOD22:-Announce-Service-via-DNS-SD)
+- [MOD23: Register itself at the OI4-Service-Registry](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/MOD23:-Register-itself-at-the-OI4-Service-Registry)
+- [MOD24: DNS-SD-Listener](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/MOD24:-DNS-SD-listener)
 
 <a name="tech"></a>
 # 5. Technical overview
