@@ -1,5 +1,3 @@
-# /MOD21/Web Interface
-
 Table of Contents
 
 - [1. Introduction](#intro)
