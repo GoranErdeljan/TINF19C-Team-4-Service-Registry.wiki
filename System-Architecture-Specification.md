@@ -82,9 +82,9 @@ The main Docker-Application consists of multiple functions, which can be categor
 
 The Test-Application will also be implemented in NodeJS. It will have somewhat of a data layer consisting of information about the current configuration but also contain a list of current DNS-SD entries being announced over the network. There will also be a layer announcing the Test-Application either using DNS-SD or registering it directly via the OI4-MessageBus, depending on configuration. This and other options can be configured using the environment-variables of the Docker-Container. The information about current DNS-SD entries is updated based on events thrown by the node module 'mdns'. The web-interface then periodically reads these entries from the data-layer and displays them.
 
-<a name = "subsystem Specifications"></a>
+<a name = "subsystemSpecifications"></a>
 # 4. Subsystem Specifications
-<a name = "/MOD10/DNS-SD to OI4-Service-Registry Interface"></a>
+<a name = "mod10"></a>
 ## 4.2 /MOD10/ DNS-SD to OI4-Service-Registry Interface
 
 <a name = "mod11"></a>
