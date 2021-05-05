@@ -36,7 +36,7 @@ Mit dem Befehl können alle laufende Dockers angeschaut werden: `sudo docker ps 
 
 
 
-![???](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/Assets/Pictures/SRS/2.1%20-%20Bild%201.png)
+![???](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/Assets/Pictures/User%20Manual/IMG1.PNG)
 <br><br>
 
 ### 3.2.3 Starten von OI4-Registry
@@ -89,6 +89,8 @@ Nach Eingabe des Befehls werden einige Steps ausgeführt. Werden diese alle durc
 ### 3.2.6 Darstellung und Überprüfung der gestarteten Docker-Images
 Befehl zum Anzeigen aller Images: `sudo docker images`
 
+
+![???](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/Assets/Pictures/User%20Manual/IMG2.PNG)
 
 Bitte überprüfen Sie, ob die zuvor erstellten Docker aufgelistet sind. In der ersten Spalte (REPOSITORY) sollten die Namen **oi4-dns-sd-interface** und **oi4-dns-sd-test** aufgelistet sein.
 
