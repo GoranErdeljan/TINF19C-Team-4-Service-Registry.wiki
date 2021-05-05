@@ -1,5 +1,3 @@
-# /MOD13/OI4-Conformity Validator
-
 Table of Contents
 
 - [1. Introduction](#intro)
