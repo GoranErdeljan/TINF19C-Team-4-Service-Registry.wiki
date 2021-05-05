@@ -56,20 +56,20 @@ An easy deployment shall be targeted, as the system is based on Docker-Container
 <a name="Functionalreq"></a>
 # 4. Functional Requirements
 <a name="f-10"></a>
-## 4.1 /F10/ Running in Docker
+## 4.1 /LF10/ Running in Docker
 The Application has to be able to run in the context of a Docker Container. The instructions to build and configure such a container shall be included in the User Documentation.
 <a name="f-20"></a>
-## 4.2 /F20/ Listening to DNS-SD Entries
+## 4.2 /LF20/ Listening to DNS-SD Entries
 The Main Docker Application should listen to any upcoming DNS-SD Services. It should then decide, whether the Entries are from Services, which need to be published to the OI4-Service Registry.
 <a name="f-30"></a>
-## 4.3 /F30/ Registering Services at the OI4-Registry
+## 4.3 /LF30/ Registering Services at the OI4-Registry
 The Data that is collected from the DNS-SD entries should be taken and published on the OI4-MessageBus.
 Published Messages have to fulfill the Specifications put up by the OI4-Alliance.
 <a name="f-40"></a>
-## 4.4 /F40/ Exemplary Docker Test-Applications
+## 4.4 /LF40/ Exemplary Docker Test-Applications
 The Project should contain simple Docker Applications, which use and test the basic functionalities of the system.
 <a name="f-50"></a>
-## 4.5 /F50/ Listening to Services registered at the OI4-Service-Registry
+## 4.5 /LF50/ Listening to Services registered at the OI4-Service-Registry
 The Main Docker application shall listen to any changes in the Services registered at the OI4-Service-Registry. When there are new Services registered it shall announce them to the network via DNS-SD.
 <a name="refer"></a>
 # 5. References
