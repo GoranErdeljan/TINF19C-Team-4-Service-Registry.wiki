@@ -32,7 +32,7 @@ Zuerst muss das <a href="https://github.com/GoranErdeljan/TINF19C-Team-4-Service
 Befehl: `sudo docker run --net=host --restart always -d --name mqtt eclipse-mosquitto`
 
 
-Mit dem Befehl können alle laufende Dockers angeschaut werden: `sudo docker ps -a` 
+Mit dem Befehl können alle Dockercontainer angeschaut werden: `sudo docker ps -a` 
 
 
 
@@ -48,7 +48,7 @@ Letzteres ist nur ein Beispielname und muss den Umständen entsprechend angepass
 Die OI4-Registry ist unter localhost:5000 (Standardport von der OI4-Registry) zu erreichen.
 
 
-Mit dem Befehl können alle laufende Dockers angeschaut werden: `sudo docker ps -a` 
+Mit dem Befehl können alle Dockercontainer angeschaut werden: `sudo docker ps -a` 
 <br><br>
 
 
@@ -61,7 +61,7 @@ Nach einem erfolgreichen Starten des Mosquitto Dockers, muss das Interface gesta
 Sobald Sie sich in diesem Ordner befinden überprüfen Sie, ob die Datei _Dockerfile_ exsitiert. Verwenden Sie dazu den Befehl _dir_, um den Inhalt des Ordners anzeigen zu lassen. Falls dies nicht der Fall ist, muss das Git erneut heruntergeladen werden!
 
 
-Befehl zum Starten des Interfaces: `sudo docker build --tag oi4-dns-sd-interface .`
+Befehl zum Bauen des Dockermages vom Interfaces: `sudo docker build --tag oi4-dns-sd-interface .`
 
 
 Nach Eingabe des Befehls werden einige Steps ausgeführt. Werden diese alle durchgeführt und wird am Ende die Meldung "Successfully..." augegeben, so wurde das Interface korrekt gestartet.
@@ -79,37 +79,30 @@ Nach dem Starten des Interface wird auch die Test-Application gestartet. Diese b
 Sobald Sie sich in diesem Ordner befinden überprüfen Sie, ob die Datei _Dockerfile_ exsitiert. Verwenden Sie dazu den Befehl _dir_, um den Inhalt des Ordners anzeigen zu lassen. Falls dies nicht der Fall ist, muss das Git erneut heruntergeladen werden!
 
 
-Befehl zum Starten des Interfaces: `sudo docker build --tag oi4-dns-sd-test .`
+Befehl zum Bauen des Dockermages vom Test-Application: `sudo docker build --tag oi4-dns-sd-test .`
 
 
 Nach Eingabe des Befehls werden einige Steps ausgeführt. Werden diese alle durchgeführt und wird am Ende die Meldung "Successfully..." augegeben, so wurde die Test-Application korrekt gestartet.
 <br><br>
 
 
-### 3.2.6 Darstellung und Überprüfung der gestarteten Docker-Images
+### 3.2.6 Darstellung und Überprüfung der erstellten Docker-Images
 Befehl zum Anzeigen aller Images: `sudo docker images`
 
 
 ![???](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/Assets/Pictures/User%20Manual/IMG2.PNG)
 
 Bitte überprüfen Sie, ob die zuvor erstellten Docker aufgelistet sind. In der ersten Spalte (REPOSITORY) sollten die Namen **oi4-dns-sd-interface** und **oi4-dns-sd-test** aufgelistet sein.
-
-Auch sollten die Namen **oi4-registry** und **eclipse-mosquitto_** auftauchen. Dies sind die am Anfang gestarteten Dockers.
 <br><br>
 
-### 3.2.7 Anzeige aller laufenden Dockers
-Mit dem Befehl können alle laufende Dockers angeschaut werden: `sudo docker ps -a `
-<br><br>
-
-
-### 3.2.8 Umwandlung der erstellten Dockers in Docker-Containers
-Befehl zur Umwandlung für Test: `sudo docker run -d --restart always --net=host --name oi4-dns-sd-test oi4-dns-sd-test`
+### 3.2.7 Ausführen der gebauten Dockerimages als Docker-Containers
+Befehl zum Ausführen des Docker-Containers (Test): `sudo docker run -d --restart always --net=host --name oi4-dns-sd-test oi4-dns-sd-test`
 
 
 Auf die Test-Application kann über localhost:8080 erreicht werden. Falls man über eine andere Maschine aufrufen möchte, so muss anstelle von localhost die IP-Adresse des Servers genommen werden.
 
 
-Befehl zur Umwandlung für Interface: `sudo docker run -d --restart always --net=host --name oi4-dns-sd-interface oi4-dns-sd-interface`
+Befehl zum Ausführen des Docker-Containers (Interface): `sudo docker run -d --restart always --net=host --name oi4-dns-sd-interface oi4-dns-sd-interface`
 
 
 Um eine Configuartion der einzelnen Docker Containers vorzunehmen, muss folgendes eingefügt werdem **--env [ENV]**.
