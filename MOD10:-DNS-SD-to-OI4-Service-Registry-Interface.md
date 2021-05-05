@@ -31,9 +31,9 @@ In order to use this module the following prerequisites should be met:
 <a name="dep"></a>
 # 4. Dependencies
 This module depends on the following sub-modules:
-- [MOD11](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/MOD11:-DNS-SD-listener)
-- [MOD12](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/MOD12:-OI4-Service-Registry-listener)
-- [MOD13](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/MOD13-OI4:-Conformity-Validator)
+- [MOD11: DNS-SD-Listener](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/MOD11:-DNS-SD-listener)
+- [MOD12: OI4-Service-Registry-Listener](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/MOD12:-OI4-Service-Registry-listener)
+- [MOD13: OI4-Conformity-Validator](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/MOD13-OI4:-Conformity-Validator)
 
 <a name="tech"></a>
 # 5. Technical overview
