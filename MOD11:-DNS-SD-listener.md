@@ -14,7 +14,7 @@ Table of Contents
 <a name="req"></a>
 # 2. Requirements
 The following requirements are covered by this module:
-- [LF20](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/Software-Requirements-Specification#42-lf20-listening-to-dns-sd-entries)
+- [LF10](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/Software-Requirements-Specification#41-lf10-running-in-docker)
 
 
 <a name="prereq"></a>
