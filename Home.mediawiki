@@ -2,13 +2,13 @@
 
 == (TINF19C, SWE Praxisprojekt 2020/2021) ==
 
-Customer:
+===Customer:===
            Markus Rentschler & Christian Holder
            Rotebühlplatz 41
            70178 Stuttgart
 
 
-Supplier:
+===Supplier:===
          Team 4: Goran Erdeljan, Daniel Baumann, Serdar Ilhan, Benedict Wetzel
          Rotebühlplatz 41
          70178 Stuttgart
