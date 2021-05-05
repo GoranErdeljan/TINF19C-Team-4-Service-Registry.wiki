@@ -1,31 +1,29 @@
-https://dhbwstg-my.sharepoint.com/:w:/g/personal/inf19188_lehre_dhbw-stuttgart_de/EZY_easTxlpLlMKPiiPFFGIByjjLW3GIVl3aguyFfLWvUg?e=63lWY6
-
-
 - [1. Introduction](#introduction)
 - [2. Use Case](#usecase)
   - [2.1. UA-001 Registering Services, that are found using DNS-SD ](#ua-001)
   - [2.2. UA-002 Announcing registered Services on the network](#ua-002)
+  - [2.3. UA-003 Deployment](#ua-003)
 - [3. Non-Functional Requirements](#non-functional)
   - [3.1. /NF10/ User Documentation](#nf-10)
-  - [3.2. /NF20/ Easy Deployment](#nf-20)
+  - [3.2. /NF20/ Exemplary Docker Test-Applications](#nf-20)
+  - [3.3. /NF30/ Easy Deployment](#nf-30)
 - [4. Functional Requirements](#Functionalreq)
-  - [4.1. /F10/ Running in Docker](#f-10)
-  - [4.2. /F20/ Listening to DNS-SD Entries](#f-20)
-  - [4.3. /F30/ Registering Services at the OI4-Registry ](#f-30)
-  - [4.4. /F40/ Exemplary Docker Test-Applications](#f-40)
-  - [4.5. /F50/ Listening to Services registered at the OI4-Service-Registry](#f-50)
+  - [4.1. /LF10/ Running in Docker](#f-10)
+  - [4.2. /LF20/ Listening to DNS-SD Entries](#f-20)
+  - [4.3. /LF30/ Registering Services at the OI4-Registry](#f-30)
+  - [4.4. /LF40/ Listening to Services registered at the OI4-Service-Registry](#f-40)
 - [5. References](#refer)
 
 
 
 <a name="introduction"></a>
 # 1. Introduction
-The goal of the project is to add service discovery functionalities to the existing Oi4-Service-Registry, developed by the OI4-Alliance. To be added features are the registration of devices, which are announced via DNS-SD but also to take the services, which are already registered at the OI4-Service-Registry and announce them to the network using the DNS-SD mechanism. These features shall be implemented in an application running in a Docker-Container. The project shall also contain a Docker-Application for testing the functionalities of the system
+The goal of the project is to add service discovery functionalities to the existing Oi4-Service-Registry, developed by the OI4-Alliance. To be added features are the registration of devices, which are announced via DNS-SD but also to take the services, which are already registered at the OI4-Service-Registry and announce them to the network using the DNS-SD mechanism. These features shall be implemented in an application running in a Docker-Container. The project shall also contain a Docker-Application for testing the functionalities of the system.
 
 <a name="usecase"></a>
 # 2. Use Cases
 <a name="ua-001"></a>
-## 2.1 UA-001 Registering Services, that are found using DNS-SD 
+## 2.1 UA-001 Registering Services, that are found using DNS-SD
 | Related Business Process: | - | 
 | ---------- | ----------- |
 | Use Cases Objective: | Registering all available services at the OI4-Service-Registry |
@@ -34,6 +32,7 @@ The goal of the project is to add service discovery functionalities to the exist
 | Postcondition on success: | The services will be registered at the OI4-Service-Registry |
 | Users: | - | 
 | Triggering Event: | Any new DNS-SD entries on the network. |
+[[IMG]]
 <a name="ua-002"></a>
 ## 2.2 UA-002 Announcing registered Services on the network
 | Related Business Process: | - |
@@ -44,33 +43,49 @@ The goal of the project is to add service discovery functionalities to the exist
 | Postcondition on success: | The services will be announced to the network using the DNS-SD mechanism. |
 | Users: | - |
 | Triggering Event: | Any new service registered at the OI4-Service-Registry |
-
+[[IMG]]
+<a name="ua-003"></a>
+## 2.3 UA-003 Deployment
+| Related Business Process: | - |
+| ---------- | ----------- |
+| Use Cases Objective: | Simple software deployment as target |
+| System Boundary: | - |
+| Precondition: | The Docker-Images needed to start the Docker Container from shall either be built from the source-code that is contained in the GitHub-Repository or be downloadable from the 'docker-hub' |
+| Postcondition on success: | The Docker-Images needed to start the Docker Container from shall either be built from the source-code that is contained in the GitHub-Repository or be downloadable from the 'docker-hub' |
+| Users: | - |
+| Triggering Event: | - |
+[[IMG]]
 <a name="non-functional"></a>
 # 3. Non-Functional Requirements
 <a name="nf-10"></a>
 ## 3.1 /NF10/ User Documentation
-The Project should contain extensive Documentation for all parts of it. Using this Documentation a user should be able to install and use all components and features, the application provides. The documentation shall be distributed using a PDF file contained in the GitHub-Repository.
+The Project should contain extensive documentation for all parts of it. Using this documentation, a user should be able to install and use all components and features, the application provides. The documentation shall be distributed using a PDF file contained in the GitHub-Repository.
 <a name="nf-20"></a>
-## 3.2 /NF20/ Easy Deployment
-An easy deployment shall be targeted, as the system is based on Docker-Containers. The Docker-Images needed to start the Docker Container from shall either be built from the source-code that is contained in the GitHub-Repository or be downloadable from the 'docker-hub'.
+## 3.2 /NF20/ Exemplary Docker Test-Applications
+The Project should contain simple Docker applications, which use and test the basic functionalities of the system. This is necessary in order to optimally check the system for faults and to eliminate them.
+<a name="nf-30"></a>
+## 3.3 /NF30/ Easy Deployment
+An easy deployment shall be targeted, as the system is based on Docker-containers. The Docker-Images needed to start the Docker container from shall either be built from the source-code that is contained in the GitHub-Repository or be downloadable from the 'docker-hub'.
 <a name="Functionalreq"></a>
 # 4. Functional Requirements
 <a name="f-10"></a>
 ## 4.1 /LF10/ Running in Docker
-The Application has to be able to run in the context of a Docker Container. The instructions to build and configure such a container shall be included in the User Documentation.
+The Application has to be able to run in the context of a Docker Container for all functions to work properly. The instructions to build and configure such a container shall be included in the User documentation.
+
+The master asset model described in the document (https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/files/5407856/Open.Industry.4.0.Alliance.-.Development.Guideline_v0.11.pdf) is mapped to the TXT records. The TXT records is the data model for DNS-SD entries. This data model is divided into several strings, since the length of a TXT records string may only have a maximum length of 255 bytes (see https://tools.ietf.org/html/rfc6763#section-6.1) section 4 "The format of each constituent string within the DNS TXT record is a single length byte, followed by 0-255 bytes of text data"). Each of these strings always consists of a key and a value. The key is the attribute name in the master asset model and the value is a JSON string for the corresponding object. The prerequisite for the system to work well is that all specifications and required attributes mentioned by the OI4 are set. In addition to the data contained in the MAM, "oi4=true" should be entered there as a key-value-pair. This value tells the interface that it should register the given MAM in the registry. The key "DataSetWriterId" is used to check whether the interace of this MAM was sent by itself via DNS-SD. 
+Example for TXT Records:
+[[IMG]]
 <a name="f-20"></a>
 ## 4.2 /LF20/ Listening to DNS-SD Entries
-The Main Docker Application should listen to any upcoming DNS-SD Services. It should then decide, whether the Entries are from Services, which need to be published to the OI4-Service Registry.
+The Main Docker application should listen to any upcoming DNS-SD Services. It should then decide, whether the entries are from services, which need to be published to the OI4-Service Registry.
 <a name="f-30"></a>
 ## 4.3 /LF30/ Registering Services at the OI4-Registry
-The Data that is collected from the DNS-SD entries should be taken and published on the OI4-MessageBus.
-Published Messages have to fulfill the Specifications put up by the OI4-Alliance.
+The data that is collected from the DNS-SD entries should be taken and published on the OI4-MessageBus. Published messages have to fulfill the specifications put up by the OI4-Alliance.
 <a name="f-40"></a>
-## 4.4 /LF40/ Exemplary Docker Test-Applications
-The Project should contain simple Docker Applications, which use and test the basic functionalities of the system.
-<a name="f-50"></a>
-## 4.5 /LF50/ Listening to Services registered at the OI4-Service-Registry
-The Main Docker application shall listen to any changes in the Services registered at the OI4-Service-Registry. When there are new Services registered it shall announce them to the network via DNS-SD.
-<a name="refer"></a>
+## 4.4 /LF40/ Listening to Services registered at the OI4-Service-Registry
+The main Docker application shall listen to any changes in the services registered at the OI4-Service-Registry. When there are new services registered it shall announce them to the network via DNS-SD. In this case, the service is entered in the OI4 service registry.
 # 5. References
-[Customer Requirements Specification](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/tree/master/PROJECT/CRS)
+- [Customer Requirements Specification](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/tree/master/PROJECT/CRS) (CRS)
+- https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/PROJECT/CRS/TINF19C_CRS_Service-Registry_Team_4_0v1.pdf (OI4-Registry)
+- https://openindustry4.com/ (OI4-Industry)
+- https://www.rfc-editor.org/rfc/rfc8882.html (DNS-SD)
