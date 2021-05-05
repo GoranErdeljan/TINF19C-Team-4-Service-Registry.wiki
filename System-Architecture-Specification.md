@@ -113,7 +113,7 @@ The Test-Application will also be implemented in NodeJS. It will have somewhat o
 ### 4.2.3 /MOD13/ OI4-Conformity Validator
 | /MOD13/ | OI4-Conformity Validator |
 | ----------- | ----------- |
-| System requirements covered | LF60 |
+| System requirements covered | LF50 |
 | Service | This module shall be used, when registering services at the OI4-Service-Registry to ensure that the OI4-Specifications are met  |
 | Interfaces | DNS-SD, OI4-MessageBus |
 | External Data | - |
