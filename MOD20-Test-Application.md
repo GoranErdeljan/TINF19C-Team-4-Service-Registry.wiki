@@ -1,7 +1,5 @@
 # /MOD20/Test Application
 
-# /MOD22/Announce Service via DNS-SD
-
 Table of Contents
 
 - [1. Introduction](#intro)
