@@ -1,5 +1,3 @@
-# /MOD20/Test Application
-
 Table of Contents
 
 - [1. Introduction](#intro)
