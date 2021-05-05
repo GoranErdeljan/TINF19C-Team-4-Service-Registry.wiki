@@ -115,17 +115,23 @@ Dabei wird [name] durch den jeweiligen Dockername der Anwendung ersetzt.
 
 [ENV] wird durch die Enviroment-Variables (Umgebungsvariablen) ersetzt. Hierführ steht folgenden Liste zur Auswahl:
 
-* WEB_INTERFACE_PORT 
-* MDNS_HOSTPORT
-* MDNS_HOSTIP
-* MQTT_HOSTNAME
-* MQTT_PORT
-* OI4_SERIALNUMBER
-* OI4_MODEL
-* OI4_PRODUCTCODE
-* OI4_DEVICECLASS
-* OI4_URN
+Test Anwendung:
+* WEB_INTERFACE_PORT: Port auf dem das Web Interface der Test-Anwendung erreichbar sein soll (Standard 8080)
 
+Gemeinsam:
+* MDNS_HOSTPORT: Port, der im SRV-Record einer DNS-SD-Response eingetragen werden soll (Standard 8080)
+* MDNS_HOSTIP: IP-Adresse, die im A-Record einer DNS-SD-Response eingetragen werden soll (Standard 192.168.0.1)
+* MQTT_HOSTNAME: IP-Addresse oder Hostname des MQTT-Brokers (Standard 'localhost')
+* MQTT_PORT: Port auf dem der MQTT-Broker erreichbar ist (Standard 1883)
+* OI4_SERIALNUMBER: Serialnumber, die bei der Kommunikation auf dem OI4-Messagebus verwendet werden soll (Standard 'undefined')
+* OI4_MODEL: Model, das bei der Kommunikation auf dem OI4-Messagebus verwendet werden soll (Standard 'DNS_SD_INTERFACE')
+* OI4_PRODUCTCODE: Productcode, der bei der Kommunikation auf dem OI4-Messagebus verwendet werden soll (Standard 'DNS_SD_INTERFACE')
+* OI4_DEVICECLASS: DeviceClass, die bei der Kommunikation auf dem OI4-Messagebus verwendet werden soll (Standard 'Aggregation')
+* OI4_URN: URN, die bei der Kommunikation auf dem OI4-Messagebus verwendet werden soll (Standard 'urn:undefined.com')
+
+Nur Schnittstelle:
+* REGISTER_DNS_SD_AT_OI4: Legt fest, ob die Schnittstelle das Aufnehmen von DNS-SD-Entries in die OI4-Registry unterstützen soll (Standard true)
+* ANNOUNCE_OI4_REGISTERED_SERVICES: Legt fest, ob die Schnittstelle das Bewerben von Einträgen in der OI4-Registry über DNS-SD unterstützen soll (Standard true)
 
 Um einen Wert zu setzen, wird folgende Syntax verwendet [VALUE] wird hierbei durch den Wert erstetzt: `MDNS_HOSTIP="[VALUE]"`
 
