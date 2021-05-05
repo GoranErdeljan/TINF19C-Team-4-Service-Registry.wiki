@@ -7,7 +7,7 @@
   - [System-Test-Report](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/System-Test-Report)
 - Module-Documentation
   - [MOD10: DNS-SD to OI4-Service-Registry Interface](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/MOD10:-DNS-SD-to-OI4-Service-Registry-Interface)
-    - [MOD11: DNS-SD listener](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/MOD11-DNS-SD-listener)
+    - [MOD11: DNS-SD listener](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/MOD11:-DNS-SD-listener)
     - [MOD12: OI4-Service-Registry listener](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/MOD12-OI4-Service-Registry-listener)
     - [MOD13: OI4-Conformity Validator](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/MOD13-OI4-Conformity-Validator)
   - [MOD20: Test Application](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/MOD20-Test-Application)
