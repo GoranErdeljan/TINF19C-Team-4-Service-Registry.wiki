@@ -14,7 +14,7 @@ Table of Contents
 <a name="req"></a>
 # 2. Requirements
 The following requirements are covered by this module:
-- [LF30]()
+- [LF30](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/Software-Requirements-Specification#43-lf30-registering-services-at-the-oi4-registry)
 
 <a name="prereq"></a>
 # 3. Prerequisites
