@@ -32,7 +32,6 @@ The goal of the project is to add service discovery functionalities to the exist
 | Postcondition on success: | The services will be registered at the OI4-Service-Registry |
 | Users: | - | 
 | Triggering Event: | Any new DNS-SD entries on the network. |
-
 ![Logo](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/Assets/Pictures/SRS/2.1%20-%20Bild%201.png)
 <a name="ua-002"></a>
 ## 2.2 UA-002 Announcing registered Services on the network
