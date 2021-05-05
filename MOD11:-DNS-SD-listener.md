@@ -31,9 +31,8 @@ In order to use this module the following prerequisites should be met:
 # 4. Dependencies
 This module depends on the following items:
 
-- [expressjs / express v4.17.1](https://github.com/expressjs/express)
-- [expressjs / serve-static v1.14.1](https://github.com/expressjs/serve-static)
-
+- [mqttjs / MQTT.js v4.2.1](https://github.com/mqttjs/MQTT.js)
+- [mafintosh / multicast-dns v7.2.2](https://github.com/mafintosh/multicast-dns)
 
 <a name="tech"></a>
 # 5. Technical overview
