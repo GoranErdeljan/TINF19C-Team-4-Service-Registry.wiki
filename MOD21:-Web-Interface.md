@@ -28,7 +28,10 @@ In order to use this module the following prerequisites should be met:
 
 <a name="dep"></a>
 # 4. Dependencies
-[INSERT TEXT]
+This module depends on the following items:
+
+- [expressjs / express v4.17.1](https://github.com/expressjs/express)
+- [expressjs / serve-static v1.14.1](https://github.com/expressjs/serve-static)
 
 <a name="tech"></a>
 # 5. Technical overview
