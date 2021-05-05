@@ -1,3 +1,4 @@
+- [Home](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/Home)
 - System Specification
   - [System-Requirements-Specification](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/Software-Requirements-Specification)
   - [System-Architecture-Specification](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/System-Architecture-Specification)
