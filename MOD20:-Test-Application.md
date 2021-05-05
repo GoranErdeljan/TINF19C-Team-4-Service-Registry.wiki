@@ -14,9 +14,9 @@ Table of Contents
 <a name="req"></a>
 # 2. Requirements
 The following requirements are covered by this module:
-- [LF30]()
-- [LF40]()
-- [LF50]()
+- [LF30](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/Software-Requirements-Specification#43-lf30-registering-services-at-the-oi4-registry)
+- [NF20](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/Software-Requirements-Specification#32-nf20-exemplary-docker-test-applications)
+- [LF40](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/Software-Requirements-Specification#44-lf40-listening-to-services-registered-at-the-oi4-service-registry)
 
 
 <a name="prereq"></a>
