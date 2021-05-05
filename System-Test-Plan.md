@@ -23,15 +23,28 @@ The STP (System Test Plan) specifies the test strategy and test planning. It ref
 
 <a name="prod"></a>
 # 3. Product names and attributes
-[INSERT TEXT]
+The following requirements must be verified. This table shows the test coverage between functionality and test suites or test cases
+| Ref.ID | Produktnummer | Produktname | Produktbeschreibung |
+| ----- | ---- | --------------- | ---------------- | 
+| 1 | Build v1.0 | DNS-SD to OI4-Service-Registry Interface | Listens to DNS SD records on the network and registers them with the OI4 service registry using an mqtt-broker.  |
+| 2 | Build v1.0 | Test Application | The test application registers all open entries in the network via the DNS SD server |
+
 
 <a name="feat"></a>
 # 4. Features
-[INSERT TEXT]
+The following requirements must be checked. This table shows the test coverage between functions and test suites or test cases.
+| Req.ID | Funktionalität | Testsuit |
+| --------- | ------------- | --------------- | 
+| LF10/Running in Docker | The Application has to be able to run in the context of a Docker Container for all functions to work properly. The instructions to build and configure such a container shall be included in the User documentation | Testsuit-1 |   
+| LF20/Listening to DNS-SD Entries | The Main Docker application should listen to any upcoming DNS-SD Services. It should then decide, whether the entries are from services, which need to be published to the OI4-Service Registry | Testsuit-2 |  
+| LF30/Registering Services at the OI4-Registry | The data that is collected from the DNS-SD entries should be taken and published on the OI4-MessageBus. Published messages have to fulfill the specifications put up by the OI4-Alliance | Testsuit-3 |
+| LF40/Listening to Services registered at the OI4-Service-Registry | The main Docker application shall listen to any changes in the services registered at the OI4-Service-Registry. When there are new services registered it shall announce them to the network via DNS-SD. In this case, the service is entered in the OI4 service registry | Testsuit-4 | 
 
+
+  
 <a name="prep"></a>
 # 5. Test preparation strategy
-[INSERT TEXT]
+
 
 <a name="exe"></a>
 # 6. Test execution strategy
@@ -51,7 +64,7 @@ The STP (System Test Plan) specifies the test strategy and test planning. It ref
 
 <a name="ref"></a>
 # 10. References
-[INSERT TEXT]
+[SRS TINF19C Service Registry](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/Software-Requirements-Specification)
 
 <a name="app"></a>
 # 11. Appendix
