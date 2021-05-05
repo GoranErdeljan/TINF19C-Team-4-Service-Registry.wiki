@@ -1,5 +1,3 @@
-# /MOD12/OI4-Service-Registry listener
-
 Table of Contents
 
 - [1. Introduction](#intro)
