@@ -13,7 +13,8 @@ Table of Contents
 
 <a name="req"></a>
 # 2. Requirements
-[INSERT TEXT]
+The following requirements are covered by this module:
+- [LF10](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/Software-Requirements-Specification#41-f10-running-in-docker)
 
 <a name="prereq"></a>
 # 3. Prerequisites
