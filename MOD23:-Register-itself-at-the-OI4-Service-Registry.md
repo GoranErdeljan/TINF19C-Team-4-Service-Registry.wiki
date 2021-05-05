@@ -1,5 +1,3 @@
-# /MOD23/Register itself at the OI4-Service-Registry
-
 Table of Contents
 
 - [1. Introduction](#intro)
