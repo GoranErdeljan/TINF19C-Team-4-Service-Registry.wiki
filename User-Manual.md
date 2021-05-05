@@ -23,8 +23,9 @@ Die Software <a href="https://mosquitto.org/">Mosquitto</a> und <a href="https:/
 ## 3.2. Installation Process
 
 Zuerst muss das <a href="https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry">Git-Repository</a> heruntergeladen werden. 
-
+<br>
 Starten von Mosquitto:
+<br>
  Befehl: _sudo docker run --net=host --restart always -d --name mqtt eclipse-mosquitto_
 
 Für die Installation werden folgende Befehle benötigt: 
