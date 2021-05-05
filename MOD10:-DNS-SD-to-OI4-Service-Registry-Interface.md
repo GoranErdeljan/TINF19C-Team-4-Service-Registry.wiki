@@ -14,9 +14,9 @@ Table of Contents
 <a name="req"></a>
 # 2. Requirements
 The following requirements are covered by this module:
-- [LF10]()
-- [LF20]()
-- [LF50]()
+- [LF10](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/Software-Requirements-Specification#41-lf10-running-in-docker)
+- [LF20](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/Software-Requirements-Specification#42-lf20-listening-to-dns-sd-entries)
+- [LF40](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/Software-Requirements-Specification#44-lf40-listening-to-services-registered-at-the-oi4-service-registry)
 
 <a name="prereq"></a>
 # 3. Prerequisites
