@@ -28,7 +28,8 @@ In order to use this module the following prerequisites should be met:
 
 <a name="dep"></a>
 # 4. Dependencies
-[INSERT TEXT]
+This module depends on the following items:
+- [mafintosh / multicast-dns v7.2.2](https://github.com/mafintosh/multicast-dns)
 
 <a name="tech"></a>
 # 5. Technical overview
