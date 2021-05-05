@@ -9,7 +9,7 @@
 	- [3.2.4 Starting the interface](#Starting-Interface)
 	- [3.2.5 Starting the test application](#Starting-Test-Application)
 	- [3.2.6 Displaying and checking the Docker images created](#Displaying-Checking-Docker-Images)
-	- [3.2.7 Running the built Docker images as Docker containers(#Running-Docker-Container)
+	- [3.2.7 Running the built Docker images as Docker containers](#Running-Docker-Container)
 
 <a name = "gloss"></a>
 # 1. Glossar
