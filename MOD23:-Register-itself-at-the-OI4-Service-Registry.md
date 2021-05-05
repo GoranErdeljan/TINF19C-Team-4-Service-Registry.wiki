@@ -13,7 +13,8 @@ Table of Contents
 
 <a name="req"></a>
 # 2. Requirements
-[INSERT TEXT]
+The following requirements are covered by this module:
+- [LF40]()
 
 <a name="prereq"></a>
 # 3. Prerequisites
