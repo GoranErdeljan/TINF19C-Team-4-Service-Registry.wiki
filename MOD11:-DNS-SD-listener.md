@@ -1,5 +1,3 @@
-# /MOD11/DNS-SD listener
-
 Table of Contents
 
 - [1. Introduction](#intro)
