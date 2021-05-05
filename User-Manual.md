@@ -34,7 +34,9 @@ Befehl: `sudo docker run --net=host --restart always -d --name mqtt eclipse-mosq
 
 Mit dem Befehl können alle laufende Dockers angeschaut werden: `sudo docker ps -a` 
 
-[[IMG1]]
+
+
+![???](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/Assets/Pictures/SRS/2.1%20-%20Bild%201.png)
 <br><br>
 
 ### 3.2.3 Starten von OI4-Registry
