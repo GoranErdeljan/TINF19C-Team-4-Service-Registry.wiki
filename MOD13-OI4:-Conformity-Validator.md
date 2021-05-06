@@ -33,8 +33,10 @@ This module has no dependencies.
 
 <a name="tech"></a>
 # 5. Technical overview
-- oi4ConformityValidator.js:
-- setConfig: setzt die Konfiguration des modules
-- check: überprüft ob die übergebenen txtrecords, liefert true wenn "oi4=true" vorkommt sonst false
-- buildmam: nutzt check um festzustellen ob die records für die oi4 bestimmt sind, gibt wenn ja ein vollständiges Master-Asset-Model zurück, wenn nein undefined
-[INSERT TEXT]
+The [oi4ConformityValidator.js](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_10_DNS-SD-to-OI4-Service-Registry-Interface/MOD_13_OI4-Conformity-Validator/oi4ConformityValidator.js):
+
+- _setConfig_: Sets the configuration of the module
+
+- _check_: Checks whether the passed txtrecords should be registered at the OI4-Registry; "True" when "oi4=true", otherwise false
+
+- _buildmam_: Uses _check_ to determine whether the records are destined for the OI4 - if yes, it returns a complete Master-Asset-Model, otherwise undefined
