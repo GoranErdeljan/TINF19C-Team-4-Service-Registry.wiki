@@ -70,6 +70,7 @@ These test cases are performed via the test application.
 | Listening to DNS-SD Entries |||
 | Registering Services at the OI4-Registry |||
 | Listening to Services registered at the OI4-Service-Registry |||
+
 No budget is required for testing.
 
 <a name="plan"></a>
