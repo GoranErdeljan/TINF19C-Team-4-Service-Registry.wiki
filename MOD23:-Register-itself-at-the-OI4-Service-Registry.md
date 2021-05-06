@@ -9,6 +9,7 @@ Table of Contents
 
 <a name="intro"></a>
 # 1. Introduction
+This File creates a mqtt client, that is used to register the application at the oi4-Service-Registry
 [INSERT TEXT]
 
 <a name="req"></a>
@@ -33,4 +34,12 @@ This module depends on the following items:
 
 <a name="tech"></a>
 # 5. Technical overview
+- registeratOI4.js:
+- setConfig: Legt die konfiguration für dieses Modul fest
+- start: Startet das Modul, setConfig sollte vorher aufgerufen werden, wenn die Konfiguration geändert werden soll, abonniert die Topics am mqtt broker und setzt die handler Funktionen für die unterschiedlichen anfragen
+- pubHealth, pubProfile, pubLicense, pubLicenseText, pubConfig, pubPublicationList sind funktionen zum publishen von antworten auf anfragen, die die Test-Anwendung
+- buildmammessage: Baut die Payload der nachricht zusammen, die zur Veröffentlichung des Master-Asset-Models verwendet wird
+- buildmsg: Baut eine OI4-konforme nachricht auf, die am mqtt Broker veröffentlicht werden kann 
+ 
+- package.json legt die dependencies fest, wird von npm install verwendet um die benötigten npm pakete zu installieren
 [INSERT TEXT]
