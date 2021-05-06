@@ -64,10 +64,10 @@ The [package.json]:
 
 
 
-- addDevice: Fügt ein neues Gerät hinzu, dessen informationen über mqtt an die OI4-Registry übermittelt werden sollen
-- pubHealth, pubProfile, pubLicense, pubLicenseText, pubConfig, pubPublicationList sind funktionen zum publishen von antworten auf anfragen, die das interface selber betreffen
-- buildmammessage: Baut die Payload der nachricht zusammen, die zur Veröffentlichung des Master-Asset-Models verwendet wird
-- buildmsg: Baut eine OI4-konforme nachricht auf, die am mqtt Broker veröffentlicht werden kann 
+- _addDevice_: Fügt ein neues Gerät hinzu, dessen informationen über mqtt an die OI4-Registry übermittelt werden sollen
+- _pubHealth_, _pubProfile_, _pubLicense_, _pubLicenseText_, _pubConfig_, _pubPublicationList _sind funktionen zum publishen von antworten auf anfragen, die das interface selber betreffen
+- _buildmammessage_: Baut die Payload der nachricht zusammen, die zur Veröffentlichung des Master-Asset-Models verwendet wird
+- _buildmsg_: Baut eine OI4-konforme nachricht auf, die am mqtt Broker veröffentlicht werden kann 
  
 The [package.json](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_10_DNS-SD-to-OI4-Service-Registry-Interface/MOD_11_DNS-SD-Listener/package.json):
 - legt die dependencies fest, wird von npm install verwendet um die benötigten npm pakete zu installieren
