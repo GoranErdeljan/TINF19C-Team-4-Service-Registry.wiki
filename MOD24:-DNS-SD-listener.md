@@ -33,4 +33,9 @@ This module depends on the following items:
 
 <a name="tech"></a>
 # 5. Technical overview
+- dnssdListener.js: 
+- start: Starte das modul, setzt einen 30 Sekunden intervall zum anfragen von dns-sd Einträgen, für jede response werdfen die registrierten callbacks aufgerufen
+- addCallback: fügt eine Funktion zur Liste von Callbacks hinzu
+- package.json legt die dependencies fest, wird von npm install verwendet um die benötigten npm pakete zu installieren 
+
 [INSERT TEXT]
