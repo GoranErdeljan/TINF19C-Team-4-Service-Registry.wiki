@@ -54,6 +54,7 @@ Since this is a further development of an already existing software, a complete 
 1. locating or registering a service via DNS-SD.
 2. locating/registering a service via OI4 message bus (Mqtt broker).
 3. The TXT records and the specifications of the OI4 message bus must be tested for correctness.
+
 These test cases are performed via the test application.
 
 
