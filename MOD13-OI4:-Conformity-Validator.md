@@ -9,6 +9,7 @@ Table of Contents
 
 <a name="intro"></a>
 # 1. Introduction
+This File offers functionality to chack whether TXT-Records are conform with the OI$-Specifications
 [INSERT TEXT]
 
 <a name="req"></a>
@@ -32,4 +33,8 @@ This module has no dependencies.
 
 <a name="tech"></a>
 # 5. Technical overview
+- oi4ConformityValidator.js:
+- setConfig: setzt die Konfiguration des modules
+- check: überprüft ob die übergebenen txtrecords, liefert true wenn "oi4=true" vorkommt sonst false
+- buildmam: nutzt check um festzustellen ob die records für die oi4 bestimmt sind, gibt wenn ja ein vollständiges Master-Asset-Model zurück, wenn nein undefined
 [INSERT TEXT]
