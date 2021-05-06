@@ -37,7 +37,7 @@ This module depends on the following items:
 # 5. Technical overview
 - wwroot: Contains the files which are part of the frontend
 
-The (webInterface.js](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_20_Test-Application/MOD_21_Web-Interface/webInterface.js):
+The [webInterface.js](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_20_Test-Application/MOD_21_Web-Interface/webInterface.js):
 
 - Backend of the WebInterface
 
