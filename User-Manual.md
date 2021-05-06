@@ -21,7 +21,7 @@
 <a name = "intro"></a>
 # 2. Introduction
 
-The goal of the project is to add service discovery functionalities to the existing Oi4-Service-Registry, developed by the OI4-Alliance. To be added features are the registration of devices, which are announced via DNS-SD but also to take the services, which are already registered at the OI4-Service-Registry and announce them to the network using the DNS-SD mechanism. These features is implemented in an application running in a Docker-Container. 
+The goal of the project is to add service discovery functionalities to the existing OI4-Service-Registry, developed by the OI4-Alliance. To be added features are the registration of devices, which are announced via DNS-SD but also to take the services, which are already registered at the OI4-Service-Registry and announce them to the network using the DNS-SD mechanism. These features is implemented in an application running in a Docker-Container. 
 
 <a name = "install"></a>
 # 3. Installation
@@ -35,7 +35,7 @@ The <a href="https://mosquitto.org/">Mosquitto</a> and <a href="https://openindu
 
 <a name = "Git-Repository"></a>
 ### 3.2.1 Downloading Git-Repository
-Zuerst muss das <a href="https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry">Git-Repository</a> an einem beliebigen Ort heruntergeladen werden. Der Pfad des Ordners bitte merken!
+First you have to download the <a href="https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry">Git repository</a> at an arbitrary location. Please remember the path of the folder!
 <br><br>
 
 <a name = "Starting-Mosquitto"></a>
@@ -60,7 +60,10 @@ The latter is only an example name and must be adapted according to the circumst
 The OI4 registry can be reached at localhost:5000 (default port from the OI4 registry).
 
 
-You can view all Docker containers with the command: `sudo docker ps -a`. 
+You can view all Docker containers with the command: `sudo docker ps -a`.
+
+
+![???](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/Assets/Pictures/User%20Manual/IMG1.PNG) 
 <br><br>
 
 
@@ -71,13 +74,13 @@ You can view all Docker containers with the command: `sudo docker ps -a`.
 After a successful start of the Mosquitto Docker, the interface must be started. To do this, navigate to the folder **`MOD_10_DNS-SD-to-OI4-Service-Registry-Interface`**. This is located in the path _`[DownloadPath]/TINF19C-Team-4-Service-Registry/SOURCE/MOD_10_DNS-SD-to-OI4-Service-Registry-Interface`_ where [DownloadPath] should be replaced with the path of your download folder for the Git repository.
 
 
-Once inside this folder, check to see if the _Dockerfile_ file exists. To do this, use the _dir_ command to display the contents of the folder. If this is not the case, the git must be downloaded again!
+Once inside this folder, check to see if the _`Dockerfile`_ file exists. To do this, use the _`dir`_ command to display the contents of the folder. If this is not the case, the git must be downloaded again!
 
 
 command to build the docker image of the interface: `sudo docker build --tag oi4-dns-sd-interface .`
 
 
-After entering the command some steps will be executed. If all of them are executed and the message "Successfully..." is displayed at the end, the interface was started correctly.
+After entering the command some steps will be executed. If all of them are executed and the message "_Successfully..._" is displayed at the end, the interface was started correctly.
 <br><br>
 
 
@@ -87,13 +90,13 @@ After entering the command some steps will be executed. If all of them are execu
 After starting the interface, the test application is also started. This is located in the folder _[DownloadPath]/TINF19C-Team-4-Service-Registry/SOURCE/MOD_20_Application_ where [DownloadPath] is to be replaced by the path of your download folder for the Git repository.
 
 
-Once inside this folder, check to see if the _Dockerfile_ file exists. To do this, use the _dir_ command to display the contents of the folder. If this is not the case, the git must be downloaded again!
+Once inside this folder, check to see if the _`Dockerfile`_ file exists. To do this, use the _`dir`_ command to display the contents of the folder. If this is not the case, the git must be downloaded again!
 
 
 command to build the docker image of the test application: `sudo docker build --tag oi4-dns-sd-test .`
 
 
-After entering the command some steps will be executed. If all of them are executed and the message "Successfully..." is displayed at the end, the test application was started correctly.
+After entering the command some steps will be executed. If all of them are executed and the message "_Successfully..._" is displayed at the end, the interface was started correctly.
 <br><br>
 
 <a name = "Displaying-Checking-Docker-Images"></a>
