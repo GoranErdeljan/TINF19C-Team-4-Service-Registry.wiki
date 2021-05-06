@@ -39,12 +39,11 @@ This module depends on the following sub-modules:
 
 <a name="tech"></a>
 # 5. Technical overview
-- main.js: 
-- bündelt die Module 21-24 und verknüpft sie miteinander und ist das Hauptprogramm der Schnittstellenanwendung
-- Submodule werden mit require eingebunden
-- Umgebungsvariablen werden eingelesen und die konfiguration dementsprechend angepasst
-- Submodule werden mit ihren jeweiligen setConfig und start funktionen gestartet und konfiguriert
-- Es wird die addCallback funktion des MOD24 verwendet um gefundene DNS-SD Einträge an das webinterface(MOD21) weiterzugeben
+The file [main.js](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_20_Test-Application/main.js) is the entry point of the main docker application. It contains the sub-modules MOD21-MOD24, which are implemented with the _require_-operator.
 
-- Dockerfile: baut ein Docker-Image auf Basis des codes in den modulen 21-24 und der main.js, dabei werden in den jeweiligen modulen mit "npm install" die jeweils verwendeten npm pakete installiert. Die docker images basieren auf dem node:12 Basis-image
-[INSERT TEXT]
+The configuration is defined depending on the read environment variables and if necessary starts the sub-modules.
+The _addCallback_-function is used to pass on found DNS-SD entries to the registry. 
+
+Sub-modules are started and configured with each _setConfig_ and _start_-functions.
+
+The docker file builds a docker image based on the codes of [main.js](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_20_Test-Application/main.js) and its sub-modules. With `npm install` the used NPM packages are installed in the modules.
