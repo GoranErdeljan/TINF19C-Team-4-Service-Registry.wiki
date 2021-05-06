@@ -35,12 +35,18 @@ This module depends on the following items:
 
 <a name="tech"></a>
 # 5. Technical overview
-- wwwroot: enthält die Dateien die Teil des Frontends sind
-- webInterface.js: 
-- Backend des WebInterfaces
-- setConfig: Setze die Konfiguration des Moduls
-- start: Starte den Webserver, sodass anfragen beantwortet werden, nutze serve-static um die statischen dateien des frontend bereitzustellen 
- - nutze setInterval um alle 10 Sekunden zu überprüfen, ob DNS-SD Entries abgelaufen sind und sie dementsprechend aus der Liste zu entfernen
-- addDNS_SDEntries: Füge DNS_SD Entries zur Liste hinzu
-- package.json legt die dependencies fest, wird von npm install verwendet um die benötigten npm pakete zu installieren
-[INSERT TEXT]
+- wwroot: Contains the files which are part of the frontend
+
+The (webInterface.js](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_20_Test-Application/MOD_21_Web-Interface/webInterface.js):
+
+- Backend of the WebInterface
+
+- _setConfig_ Set the configuration of the module
+
+- _start_: Starts the Webserver to answer requests; serve-static used to provide the static files of the frontend
+
+- _setInterval_: Used to check every 10 seconds whether DNS-SD entries are expired and to remove them in that case
+
+- addDNS_SDEntries: Adds DNS-SD Entries to the list
+
+- [package.json](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_20_Test-Application/MOD_21_Web-Interface/package.json) sets the dependencies; Is used by `npm install` to install the required NPM packages
