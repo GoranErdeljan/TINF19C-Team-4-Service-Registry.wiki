@@ -33,4 +33,9 @@ This module depends on the following items:
 
 <a name="tech"></a>
 # 5. Technical overview
+- announceService.js:
+- setConfig: Legt die konfiguration des Moduls fest, sollte vor start aufgerufen werden
+- start: übergebe das master-asset-model an das modul und starte den eventhandler, der auf dns-sd queries antwortet, dieser überprüft ob die anwendung angefragt wurde und sendet dementsprechend eine dns-sd response
+- package.json legt die dependencies fest, wird von npm install verwendet um die benötigten npm pakete zu installieren
+
 [INSERT TEXT]
