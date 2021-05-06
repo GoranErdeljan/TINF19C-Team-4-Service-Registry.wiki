@@ -58,6 +58,6 @@ The [addToRegistry.js](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-R
 
 - _buildmsg_: Builds an OI4 compliant message which can be published on the MQTT-Broker
 
-The [package.json]:
+The [package.json](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_10_DNS-SD-to-OI4-Service-Registry-Interface/MOD_11_DNS-SD-Listener/package.json):
 
 - Sets the dependencies and is used by NPM to install the required NPM packages
