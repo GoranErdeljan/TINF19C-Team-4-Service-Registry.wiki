@@ -35,4 +35,12 @@ This module depends on the following items:
 
 <a name="tech"></a>
 # 5. Technical overview
+- wwwroot: enthält die Dateien die Teil des Frontends sind
+- webInterface.js: 
+- Backend des WebInterfaces
+- setConfig: Setze die Konfiguration des Moduls
+- start: Starte den Webserver, sodass anfragen beantwortet werden, nutze serve-static um die statischen dateien des frontend bereitzustellen 
+ - nutze setInterval um alle 10 Sekunden zu überprüfen, ob DNS-SD Entries abgelaufen sind und sie dementsprechend aus der Liste zu entfernen
+- addDNS_SDEntries: Füge DNS_SD Entries zur Liste hinzu
+- package.json legt die dependencies fest, wird von npm install verwendet um die benötigten npm pakete zu installieren
 [INSERT TEXT]
