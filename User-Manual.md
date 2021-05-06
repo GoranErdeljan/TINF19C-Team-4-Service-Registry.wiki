@@ -14,7 +14,7 @@
   - [4.1. Interface - Test Application](#Interface-Test-Application)
   - [4.2. Interface - OI4-Registry](#Interface-OI4-Registry)
   - [4.3. Interface - OI4-Registry Entry](#Interface-OI4-Registry-Entry)
-Interface - OI4-Registry
+
 <a name = "gloss"></a>
 # 1. Glossar
 
