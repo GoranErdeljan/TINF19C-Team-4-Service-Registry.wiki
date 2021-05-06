@@ -44,13 +44,18 @@ The following requirements must be checked. This table shows the test coverage b
   
 <a name="prep"></a>
 # 5. Test preparation strategy
-The creation of tests is application-based. Two main use cases can be identified, service can be made discoverable via dns-sd or via the mqtt-broker. The interface allows this via both ways. If a device is looking for a service this can be done via dns-sd or via mqtt. It must be tested to find the service via both ways and to search for the services via both ways as well. This testing can be done via the test application, which also works on both principles. There the search and the finding of services can be manually checked and tested on both ways. These are output in TXT records.
+The creation of tests is application-based. Two main use cases can be identified, service can be made discoverable via dns-sd or via the mqtt-broker. The interface allows this via both ways. If a device is looking for a service this can be done via dns-sd or via mqtt. It must be tested to find the service via both ways and to search for the services via both ways as well. This testing can be done via the test application, which also works on both principles.There, the search and finding of services can be manually checked and tested in both ways. These are output in TXT records or in the specifications of the OI4 measurement bus.
 
 
 
 <a name="exe"></a>
 # 6. Test execution strategy
-[INSERT TEXT]
+Since this is a further development of an already existing software, a complete test is not required, but still useful. The test should be divided into the following phases:
+1. locating or registering a service via DNS-SD.
+2. locating/registering a service via OI4 message bus (Mqtt broker).
+3. The TXT records and the specifications of the OI4 message bus must be tested for correctness.
+These test cases are performed via the test application.
+
 
 <a name="set"></a>
 # 7. Testing setup
