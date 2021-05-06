@@ -37,10 +37,8 @@ This module depends on the following sub-modules:
 
 <a name="tech"></a>
 # 5. Technical overview
-- main.js: 
-- bündelt die Module 11-13 und verknüpft sie miteinander und ist das Hauptprogramm der Schnittstellenanwendung
-- Submodule werden mit require eingebunden
-- Umgebungsvariablen werden eingelesen und die konfiguration dementsprechend angepasst
-- je nach konfiguration werden die submodule gestartet
-- Es wird die addCallback funktion des MOD11 verwendet um gefundene DNS-SD Einträge an die Registry weiterzugeben, dabei wird auch das MOD13 verwendet um das Master-Asset-Model aus den TXT-Records zu bauen 
-- Dockerfile: baut ein Docker-Image auf Basis des codes in den modulen 11-13 und der main.js, dabei werden in den jeweiligen modulen mit "npm install" die jeweils verwendeten npm pakete installiert. Die docker images basieren auf dem node:12 Basis-image
+
+The file [main.js](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_10_DNS-SD-to-OI4-Service-Registry-Interface/main.js) is the entry point of the main docker application. It contains the sub-modules MOD11-MOD13, which are implemented with the _require_-operator.
+The configuration is defined depending on the read environment variables and if necessary starts the sub-modules.
+The _addCallback_-function is used to pass on found DNS-SD entries to the registry. In the same time, MOD13 is used to build the Master-Asset-Model from the TXT-Records.
+The docker file builds a docker image based on the codes of main.js and its sub-modules. With `npm install` the used npn packages are installed in the modules.
