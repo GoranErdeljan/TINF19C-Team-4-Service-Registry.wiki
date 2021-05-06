@@ -37,4 +37,10 @@ This module depends on the following sub-modules:
 
 <a name="tech"></a>
 # 5. Technical overview
-[INSERT TEXT]
+- main.js: 
+- bündelt die Module 11-13 und verknüpft sie miteinander und ist das Hauptprogramm der Schnittstellenanwendung
+- Submodule werden mit require eingebunden
+- Umgebungsvariablen werden eingelesen und die konfiguration dementsprechend angepasst
+- je nach konfiguration werden die submodule gestartet
+- Es wird die addCallback funktion des MOD11 verwendet um gefundene DNS-SD Einträge an die Registry weiterzugeben, dabei wird auch das MOD13 verwendet um das Master-Asset-Model aus den TXT-Records zu bauen 
+- Dockerfile: baut ein Docker-Image auf Basis des codes in den modulen 11-13 und der main.js, dabei werden in den jeweiligen modulen mit "npm install" die jeweils verwendeten npm pakete installiert. Die docker images basieren auf dem node:12 Basis-image
