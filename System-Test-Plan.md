@@ -6,11 +6,10 @@ Table of Contents
 - [4. Features](#feat)
 - [5. Test preparation strategy](#prep)
 - [6. Test execution strategy](#exe)
-- [7. Testing setup](#set)
-- [8. Test schedule](#sched)
-- [9. Test planning](#plan)
-- [10. References](#ref)
-- [11. Appendix](#app)
+- [7. Test schedule](#sched)
+- [8. Test planning](#plan)
+- [9. References](#ref)
+- [10. Appendix](#app)
 
 
 <a name="scope"></a>
@@ -58,12 +57,8 @@ Since this is a further development of an already existing software, a complete 
 These test cases are performed via the test application.
 
 
-<a name="set"></a>
-# 7. Testing setup
-[INSERT TEXT]
-
 <a name="sched"></a>
-# 8. Test schedule and budget
+# 7. Test schedule and budget
 | Testsuit | Beginn | End |
 | --------- | ------------- | --------------- |
 | Running in Docker | | |
@@ -74,7 +69,7 @@ These test cases are performed via the test application.
 No budget is required for testing.
 
 <a name="plan"></a>
-# 9. Test planning
+# 8. Test planning
 | Testsuit | Testplan creator | Testplan Reviewer | Tester |
 | --------- | ------------- | --------------- | ------- |
 | Testsuit-1 | Serdar Ilhan | Serdar Ilhan | Serdar Ilhan |
@@ -84,9 +79,9 @@ No budget is required for testing.
 
 
 <a name="ref"></a>
-# 10. References
+# 9. References
 [SRS TINF19C Service Registry](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/Software-Requirements-Specification)
 
 <a name="app"></a>
-# 11. Appendix
+# 10. Appendix
 [INSERT TEXT]
