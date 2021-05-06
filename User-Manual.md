@@ -158,18 +158,20 @@ For multiple environment variables, the above syntax must be repeated: `sudo doc
 <a name = "Interface-Test-Application"></a>
 ## 4.1 Interface - Test Application
 ![???](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/Assets/Pictures/User%20Manual/IMG3.PNG)
-Das Interface der Test-Application dient zum Testen der Erweiterung für die Registrierung von DNS-SD Einträgen in die OI4-Registry. Diese Anwendung wird für den End-User nicht benötigt. Das Interface ist unter der IP-Adresse, welche in Ihrem System hinterlegt ist unter dem Port`:8080` zu erreichen.
+The test application interface is used to test the extension for registering DNS-SD entries in the OI4 registry. This application is not required for the end user. The interface can be reached under the IP address, which is stored in your system under the port `:8080`.
 
 <a name = "Interface-OI4-Registry"></a>
 ## 4.2 Interface - OI4-Registry
 ![???](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/Assets/Pictures/User%20Manual/IMG4.PNG)
-Das Interface der OI4-Registry dient als Kommunikation für den End-User. Hier werden alle Einträge, die von der OI4-Registry und die der geschriebenen Erweiterung erfasst wurden, angezeigt. Das Interface ist unter der IP-Adresse, welche in Ihrem System hinterlegt ist unter dem Port`:5000` (vgl. OI4-Registry Standard Port) zu erreichen. 
-_Aufgrund von gewissen Umständen ist in diesem Beispiel die OI4-Registry unter dem Port `:5001` zu erreichen._
+The interface of the OI4 registry serves as communication for the end user. Here all entries, which were seized by the OI4 Registry and those of the written extension, are indicated. The interface can be reached under the IP address which is stored in your system under the port `:5000` (see OI4 Registry default port). 
+_Due to certain circumstances, in this example the OI4 registry can be reached under the port `:5001`._
+
+Translated with www.DeepL.com/Translator (free version)
 
 <a name = "Interface-OI4-Registry-Entry"></a>
 ## 4.3 Interface - OI4-Registy Entry
 ![???](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/Assets/Pictures/User%20Manual/IMG5.PNG)
-Öffnet man einen Eintrag in der OI4-Registy, so wird eine detaillierte Anzeige des Eintrages zu sehen. Diese sind auch im Feld TXT in der Test-Application zu finden. Dort ist es jedoch nicht so übersichtlich.
+If you open an entry in the OI4 registry, you will see a detailed display of the entry. These can also be found in the TXT field in the test application. However, there it is not so clear.
 <hr>
 
 
