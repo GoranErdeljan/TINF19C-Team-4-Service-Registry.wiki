@@ -47,6 +47,6 @@ The (webInterface.js](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Re
 
 - _setInterval_: Used to check every 10 seconds whether DNS-SD entries are expired and to remove them in that case
 
-- addDNS_SDEntries: Adds DNS-SD Entries to the list
+- _addDNS_SDEntries_: Adds DNS-SD Entries to the list
 
 - [package.json](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_20_Test-Application/MOD_21_Web-Interface/package.json) sets the dependencies; Is used by `npm install` to install the required NPM packages
