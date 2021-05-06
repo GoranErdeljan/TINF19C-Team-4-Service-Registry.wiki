@@ -44,7 +44,8 @@ The following requirements must be checked. This table shows the test coverage b
   
 <a name="prep"></a>
 # 5. Test preparation strategy
-The creation of tests is application-based. Two main use cases can be identified, service can be made discoverable via dns-sd or via the mqtt-broker. The interface allows this via both ways. If a device is looking for a service this can be done via dns-sd or via mqtt. It must be tested to find the service via both ways and to search for the services via both ways as well.
+The creation of tests is application-based. Two main use cases can be identified, service can be made discoverable via dns-sd or via the mqtt-broker. The interface allows this via both ways. If a device is looking for a service this can be done via dns-sd or via mqtt. It must be tested to find the service via both ways and to search for the services via both ways as well. This testing can be done via the test application, which also works on both principles. There the search and the finding of services can be manually checked and tested on both ways. These are output in TXT records.
+
 
 
 <a name="exe"></a>
