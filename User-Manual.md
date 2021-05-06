@@ -17,7 +17,13 @@
 
 <a name = "gloss"></a>
 # 1. Glossar
+**OI4-Service-Registry**:
 
+**OI4-Registry**:
+
+**Mosquitto**: Message Queuing Telemetry Transport (MQTT) is an open network protocol for machine-to-machine (M2M) communications that enables the transmission of telemetry data in the form of messages between devices, despite high delays or limited networks.
+
+**Docker**: Docker is a software that enables container virtualization of applications. Applications can be packed into an image including their dependencies. Using a special engine, the packaged application can then be executed in a Docker container.
 <a name = "intro"></a>
 # 2. Introduction
 
