@@ -43,4 +43,4 @@ The file [main.js](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Regis
 The configuration is defined depending on the read environment variables and if necessary starts the sub-modules.
 The _addCallback_-function is used to pass on found DNS-SD entries to the registry. In the same time,[MOD13](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/MOD13-OI4:-Conformity-Validator) is used to build the Master-Asset-Model from the TXT-Records.
 
-The docker file builds a docker image based on the codes of main.js and its sub-modules. With `npm install` the used npn packages are installed in the modules.
+The docker file builds a docker image based on the codes of main.js and its sub-modules. With `npm install` the used NPM packages are installed in the modules.
