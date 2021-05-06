@@ -44,8 +44,7 @@ The following requirements must be checked. This table shows the test coverage b
   
 <a name="prep"></a>
 # 5. Test preparation strategy
-The creation of tests is application based. Three main use cases can be identified, all services in the network are displayed on the test application via the DNS-SD server, the entries are queried on the other side via the mqtt broker and passed on or announced on the OI4 service registry. The respective announcement must correspond to the requirements of the TXT records. Now it must be made sure that these functions run correctly. The announcement over the respective interfaces and the process of the Dns SD server are checked in the logic of the service admission which services may be indicated and which not. The TXT display can also be checked manually which parameters are passed and which could cause problems.
-
+The creation of tests is application-based. Two main use cases can be identified, service can be made discoverable via dns-sd or via the mqtt-broker. The interface allows this via both ways. If a device is looking for a service this can be done via dns-sd or via mqtt. It must be tested to find the service via both ways and to search for the services via both ways as well.
 
 
 <a name="exe"></a>
