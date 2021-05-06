@@ -163,7 +163,8 @@ Das Interface der Test-Application dient zum Testen der Erweiterung für die Reg
 <a name = "Interface-OI4-Registry"></a>
 ## 4.2 Interface - OI4-Registry
 ![???](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/Assets/Pictures/User%20Manual/IMG4.PNG)
-Das Interface der OI4-Registry dient als Kommunikation für den End-User. Hier werden alle Einträge, die von der OI4-Registry und die der geschriebenen Erweiterung erfasst wurden, angezeigt. Das Interface ist unter der IP-Adresse, welche in Ihrem System hinterlegt ist unter dem Port`:5000` (vgl. OI4-Registry Standard Port) zu erreichen. _Aufgrund von gewissen Umständen ist in diesem Beispiel die OI4-Registry unter dem Port `:5001` zu erreichen._
+Das Interface der OI4-Registry dient als Kommunikation für den End-User. Hier werden alle Einträge, die von der OI4-Registry und die der geschriebenen Erweiterung erfasst wurden, angezeigt. Das Interface ist unter der IP-Adresse, welche in Ihrem System hinterlegt ist unter dem Port`:5000` (vgl. OI4-Registry Standard Port) zu erreichen. 
+_Aufgrund von gewissen Umständen ist in diesem Beispiel die OI4-Registry unter dem Port `:5001` zu erreichen._
 
 <a name = "Interface-OI4-Registry-Entry"></a>
 ## 4.3 Interface - OI4-Registy Entry
