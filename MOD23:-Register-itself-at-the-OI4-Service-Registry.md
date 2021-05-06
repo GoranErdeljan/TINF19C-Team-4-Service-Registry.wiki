@@ -34,12 +34,19 @@ This module depends on the following items:
 
 <a name="tech"></a>
 # 5. Technical overview
-- registeratOI4.js:
-- setConfig: Legt die konfiguration für dieses Modul fest
-- start: Startet das Modul, setConfig sollte vorher aufgerufen werden, wenn die Konfiguration geändert werden soll, abonniert die Topics am mqtt broker und setzt die handler Funktionen für die unterschiedlichen anfragen
-- pubHealth, pubProfile, pubLicense, pubLicenseText, pubConfig, pubPublicationList sind funktionen zum publishen von antworten auf anfragen, die die Test-Anwendung
-- buildmammessage: Baut die Payload der nachricht zusammen, die zur Veröffentlichung des Master-Asset-Models verwendet wird
-- buildmsg: Baut eine OI4-konforme nachricht auf, die am mqtt Broker veröffentlicht werden kann 
- 
-- package.json legt die dependencies fest, wird von npm install verwendet um die benötigten npm pakete zu installieren
-[INSERT TEXT]
+The registeratOI4.js](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_20_Test-Application/MOD_23_Register-itself-at-the-OI4-Service-Registry/registeratOI4.js):
+
+- _setConfig_: Sets the configuration of this module
+
+- _start_: Starts the module; _setConfig_ should be called before the configuration is changed; Subscribes the topics on the MQTT-Broker
+------------
+
+- The functions _pubHealth_, _pubProfile_, _pubLicense_, _pubLicenseText_, _pubConfig_, _pubPublicationList_ are used to publish answers from requests which ask about the information in the interface
+
+- _bildmammessage_: Builds the payload of the message which is used for the publishment of the Master-Asset-Model
+
+- _buildmsg_: Builds an OI4 compliant message which can be published on the MQTT-Broker
+
+The [package.json](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_20_Test-Application/MOD_23_Register-itself-at-the-OI4-Service-Registry/package.json):
+
+- Sets the dependencies and is used by NPM to install the required NPM packages
