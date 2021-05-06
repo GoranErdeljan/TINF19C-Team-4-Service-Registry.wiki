@@ -37,11 +37,18 @@ This module depends on the following items:
 <a name="tech"></a>
 # 5. Technical overview
 
-- oi4Listener.js: 
-- setConfig: legt die konfiguration des moduls fest
-- setValidator: wird verwendet um den Validator festzulegen, dieser sollte im Hauptprogramm auf das MOD13 festgelegt werden
-- start: startet das modul, verbindet sich mit dem mqtt-broker und subscribed das Topic "oi4/+/+/+/+/+/pub/mam/# um alle neuen Geräte am OI4-MessageBus zu finden, registriert einen eventhandler beim mdns-modul um über dns-sd queries informiert zu werden und diese für jedes bekannte gerät zu beantworten
-- monitorHealthOfDevices: wird einmal in der start funktion aufgerufen um einen eigenen mqtt-client zu erstellen, der auf alle Health-Messages hört. Da alle Geräte nach oi4-Specification dazu verpflichtet sind alle 60 sekunden eine Health message zu senden wird so der status der Geräte überprüft, sendet ein gerät keine health message in dem zeitintervall von 60 sekunden, wird dieses aus der liste der geräte entfernt und damit nicht mehr per dns-sd beworben. Wird eine Health message empfangen von einem gerät das nicht in der geräteliste auftaucht, wird dieses dazu aufgefordert sein Master-Asset-Model zu publishen, sodass dieses dann auch in die Liste aufgenommen werden kann
-- buildTXTOfMAM: baut TXT-Records auf Basis eines MAM, fügt oi4=true als Record hinzu, da es sich hier um ein Gerät mit anbindung an den oi4-MessageBus handelt, außerdem wird ein Record für die DataSetWriterId festgelegt, sodass dieses Anweendung weiß, dass diese Records von ihr kommen nud somit nichjt mehr dem OI4-MessageBus hinzugefügt werden müssen
-- package.json legt die dependencies fest, wird von npm install verwendet um die benötigten npm pakete zu installieren
-[INSERT TEXT]
+The [oi4Lister.js](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_10_DNS-SD-to-OI4-Service-Registry-Interface/MOD_12_OI4-Service-Registry-listener/oi4Listener.js):
+
+- _setConfig_: Sets the configuration of the module
+
+- setValidator: Is used to set the validator; the validator should be set in the main application on [MOD13](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/MOD13-OI4:-Conformity-Validator)
+
+- start: Starts the module; it connects with the MQTT-Broker and subscribes the Topic "oi4/+/+/+/+/+/pub/mam/#" to find all new devices on the OI4-MessageBus; register an _event handler_ in the MDNS-Module to be informed by the DNS-SD Queries and to answer for all known devices
+
+- monitorHealthOfDevices: It is called once with the _start_-function to create its own MQTT-Client which listens to all Health-Messages. Since all devices are required by the OI4 specification to send a health message every 60 seconds, the status of the devices is checked in this way. If a device does not send a health message within the 60-second interval, it is removed from the list of devices and is no longer advertised via DNS-SD. If a health message is received from a device that does not appear in the device list, it will be requested to publish its master asset model so that it can then also be included in the list
+
+- _buildTXTOfMAM_: It builds TXT records based on a MAM, adds oi4=true as a record, because this is a device connected to the OI4-Message-Bus. It is also a record set for the _DataSetWriterId_, so that this application knows that these records come from it and therefore don't need to be added to the OI4-Message-Bus anymore
+
+The [package.json](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_10_DNS-SD-to-OI4-Service-Registry-Interface/MOD_11_DNS-SD-Listener/package.json):
+
+- Sets the dependencies and is used by NPM to install the required NPM packages
