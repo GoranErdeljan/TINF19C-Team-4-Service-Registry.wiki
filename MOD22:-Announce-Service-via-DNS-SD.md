@@ -33,9 +33,11 @@ This module depends on the following items:
 
 <a name="tech"></a>
 # 5. Technical overview
-- announceService.js:
-- setConfig: Legt die konfiguration des Moduls fest, sollte vor start aufgerufen werden
-- start: übergebe das master-asset-model an das modul und starte den eventhandler, der auf dns-sd queries antwortet, dieser überprüft ob die anwendung angefragt wurde und sendet dementsprechend eine dns-sd response
-- package.json legt die dependencies fest, wird von npm install verwendet um die benötigten npm pakete zu installieren
 
-[INSERT TEXT]
+The [announceService.js](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_20_Test-Application/MOD_22_Announce_Service_via_DNS-SD/announceService.js):
+
+- setConfig: Sets the configuration of the module; should be called before the _start_-function
+
+- _start_: Passes the Master-Asset-Model to the module and starts the event handler that answers to the DNS-SD Queries. This checks whether the application was requested and sends a DNS-SD as response
+
+- [package.json](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_20_Test-Application/MOD_22_Announce_Service_via_DNS-SD/package.json) sets the dependencies; Is  used by `npm install` to install the required NPM packages
