@@ -11,6 +11,10 @@
 	- [3.2.6 Displaying and checking the Docker images created](#Displaying-Checking-Docker-Images)
 	- [3.2.7 Running the built Docker images as Docker containers](#Running-Docker-Container)
 - [4. User Interface](#User-Interface)
+  - [4.1. Interface - Test Application](#Interface-Test-Application)
+  - [4.2. Interface - OI4-Registry](#Interface-OI4-Registry)
+  - [4.3. Interface - OI4-Registry Entry](#Interface-OI4-Registry-Entry)
+Interface - OI4-Registry
 <a name = "gloss"></a>
 # 1. Glossar
 
@@ -24,7 +28,7 @@ The goal of the project is to add service discovery functionalities to the exist
 
 <a name = "softReq"></a>
 ## 3.1 Software Requirements
-Die Software <a href="https://mosquitto.org/">Mosquitto</a> und <a href="https://openindustry4.com/">OI4-Registry</a> müssen voll funktionsfähig vorab installiert sein. Sind diese Anforderungen erfüllt, so kann mit der weiteren Installation / Einrichtung fortgeführt werden.
+The <a href="https://mosquitto.org/">Mosquitto</a> and <a href="https://openindustry4.com/">OI4-Registry</a> software must be fully functional pre-installed. Once these requirements are met, you can proceed with the rest of the installation / setup.
 
 <a name = "installProc"></a>
 ## 3.2. Installation Process
@@ -150,14 +154,18 @@ For multiple environment variables, the above syntax must be repeated: `sudo doc
 
 <a name = "User-Interface"></a>
 # 4. User Interface
-## 4.2 Interface - Test Application
+
+<a name = "Interface-Test-Application"></a>
+## 4.1 Interface - Test Application
 ![???](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/Assets/Pictures/User%20Manual/IMG3.PNG)
 Das Interface der Test-Application dient zum Testen der Erweiterung für die Registrierung von DNS-SD Einträgen in die OI4-Registry. Diese Anwendung wird für den End-User nicht benötigt. Das Interace ist unter der IP-Adresse, welche in Ihrem System hinterlegt ist unter dem Port`:8080` zu erreichen.
 
+<a name = "Interface-OI4-Registry"></a>
 ## 4.2 Interface - OI4-Registry
 ![???](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/Assets/Pictures/User%20Manual/IMG4.PNG)
 Das Interface der OI4-Registry dient als Kommunikation für den End-User. Hier werden alle Einträge, die von der OI4-Registry und die der geschriebenen Erweiterung erfasst wurden, angezeigt. Das Interace ist unter der IP-Adresse, welche in Ihrem System hinterlegt ist unter dem Port`:5000` (vgl. OI4-Registry Standardport) zu erreichen. _Aufgrund von gewissen Umständen ist in diesem Beispiel die OI4-Registry unter dem Port `:5001` zu erreichen._
 
+<a name = "Interface-OI4-Registry-Entry"></a>
 ## 4.3 Interface - IO4-Registry Entry
 ![???](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/Assets/Pictures/User%20Manual/IMG5.PNG)
 Öffnet man einen Eintrag, so wird eine detaierte Anzeige des Eintrages zu sehen. Diese sind auch in der Test-Application zu finden, jedoch als String.
