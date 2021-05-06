@@ -39,4 +39,12 @@ This module depends on the following sub-modules:
 
 <a name="tech"></a>
 # 5. Technical overview
+- main.js: 
+- bündelt die Module 21-24 und verknüpft sie miteinander und ist das Hauptprogramm der Schnittstellenanwendung
+- Submodule werden mit require eingebunden
+- Umgebungsvariablen werden eingelesen und die konfiguration dementsprechend angepasst
+- Submodule werden mit ihren jeweiligen setConfig und start funktionen gestartet und konfiguriert
+- Es wird die addCallback funktion des MOD24 verwendet um gefundene DNS-SD Einträge an das webinterface(MOD21) weiterzugeben
+
+- Dockerfile: baut ein Docker-Image auf Basis des codes in den modulen 21-24 und der main.js, dabei werden in den jeweiligen modulen mit "npm install" die jeweils verwendeten npm pakete installiert. Die docker images basieren auf dem node:12 Basis-image
 [INSERT TEXT]
