@@ -37,3 +37,18 @@ This module depends on the following items:
 <a name="tech"></a>
 # 5. Technical overview
 [INSERT TEXT]
+Sucht nach dns-sd Einträgen im Netzwerk und registriert die Services dementsprechend an der oi4-Registry, um dies zu erreichen, abonniert das modul die Topics, die alle anfragen enthalten, die die per DNS-SD gefundenen Geräte betreffen, und auch anfragen, die das interface selber betreffen
+
+- dnssdListener.js:
+- start: Starte das modul, setzt einen 30 Sekunden intervall zum anfragen von dns-sd Einträgen, für jede response werdfen die registrierten callbacks aufgerufen
+- addCallback: fügt eine Funktion zur Liste von Callbacks hinzu
+- addToRegistry.js:
+- setConfig: Legt die konfiguration für dieses Modul fest
+- start: Startet das Modul, setConfig sollte vorher aufgerufen werden, wenn die Konfiguration geändert werden soll, abonniert die Topics am mqtt broker
+- addDevice: Fügt ein neues Gerät hinzu, dessen informationen über mqtt an die OI4-Registry übermittelt werden sollen
+- pubHealth, pubProfile, pubLicense, pubLicenseText, pubConfig, pubPublicationList sind funktionen zum publishen von antworten auf anfragen, die das interface selber betreffen
+- buildmammessage: Baut die Payload der nachricht zusammen, die zur Veröffentlichung des Master-Asset-Models verwendet wird
+- buildmsg: Baut eine OI4-konforme nachricht auf, die am mqtt Broker veröffentlicht werden kann 
+ 
+- package.json:
+- legt die dependencies fest, wird von npm install verwendet um die benötigten npm pakete zu installieren
