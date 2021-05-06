@@ -63,12 +63,24 @@ These test cases are performed via the test application.
 [INSERT TEXT]
 
 <a name="sched"></a>
-# 8. Test schedule
-[INSERT TEXT]
+# 8. Test schedule and budget
+| Testsuit | Beginn | End |
+| --------- | ------------- | --------------- |
+| Running in Docker | | |
+| Listening to DNS-SD Entries |||
+| Registering Services at the OI4-Registry |||
+| Listening to Services registered at the OI4-Service-Registry |||
+No budget is required for testing.
 
 <a name="plan"></a>
 # 9. Test planning
-[INSERT TEXT]
+| Testsuit | Testplan creator | Testplan Reviewer | Tester |
+| --------- | ------------- | --------------- | ------- |
+| Testsuit-1 | Serdar Ilhan | Serdar Ilhan | Serdar Ilhan |
+| Testsuit-2 | Serdar Ilhan | Serdar Ilhan | Serdar Ilhan |
+| Testsuit-3 | Serdar Ilhan | Serdar Ilhan | Serdar Ilhan |
+| Testsuit-4 | Serdar Ilhan | Serdar Ilhan | Serdar Ilhan |
+
 
 <a name="ref"></a>
 # 10. References
