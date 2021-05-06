@@ -41,11 +41,11 @@ The [oi4Lister.js](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Regis
 
 - _setConfig_: Sets the configuration of the module
 
-- setValidator: Is used to set the validator; the validator should be set in the main application on [MOD13](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/MOD13-OI4:-Conformity-Validator)
+- _setValidator_: Is used to set the validator; the validator should be set in the main application on [MOD13](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/MOD13-OI4:-Conformity-Validator)
 
-- start: Starts the module; it connects with the MQTT-Broker and subscribes the Topic "oi4/+/+/+/+/+/pub/mam/#" to find all new devices on the OI4-MessageBus; register an _event handler_ in the MDNS-Module to be informed by the DNS-SD Queries and to answer for all known devices
+- _start_: Starts the module; it connects with the MQTT-Broker and subscribes the Topic "oi4/+/+/+/+/+/pub/mam/#" to find all new devices on the OI4-MessageBus; register an _event handler_ in the MDNS-Module to be informed by the DNS-SD Queries and to answer for all known devices
 
-- monitorHealthOfDevices: It is called once with the _start_-function to create its own MQTT-Client which listens to all Health-Messages. Since all devices are required by the OI4 specification to send a health message every 60 seconds, the status of the devices is checked in this way. If a device does not send a health message within the 60-second interval, it is removed from the list of devices and is no longer advertised via DNS-SD. If a health message is received from a device that does not appear in the device list, it will be requested to publish its master asset model so that it can then also be included in the list
+- _monitorHealthOfDevices_: It is called once with the _start_-function to create its own MQTT-Client which listens to all Health-Messages. Since all devices are required by the OI4 specification to send a health message every 60 seconds, the status of the devices is checked in this way. If a device does not send a health message within the 60-second interval, it is removed from the list of devices and is no longer advertised via DNS-SD. If a health message is received from a device that does not appear in the device list, it will be requested to publish its master asset model so that it can then also be included in the list
 
 - _buildTXTOfMAM_: It builds TXT records based on a MAM, adds oi4=true as a record, because this is a device connected to the OI4-Message-Bus. It is also a record set for the _DataSetWriterId_, so that this application knows that these records come from it and therefore don't need to be added to the OI4-Message-Bus anymore
 
