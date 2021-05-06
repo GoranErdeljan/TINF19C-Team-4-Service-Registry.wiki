@@ -39,6 +39,8 @@ This module depends on the following sub-modules:
 # 5. Technical overview
 
 The file [main.js](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_10_DNS-SD-to-OI4-Service-Registry-Interface/main.js) is the entry point of the main docker application. It contains the sub-modules MOD11-MOD13, which are implemented with the _require_-operator.
+
 The configuration is defined depending on the read environment variables and if necessary starts the sub-modules.
-The _addCallback_-function is used to pass on found DNS-SD entries to the registry. In the same time, MOD13 is used to build the Master-Asset-Model from the TXT-Records.
+The _addCallback_-function is used to pass on found DNS-SD entries to the registry. In the same time,[MOD13](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/MOD13-OI4:-Conformity-Validator) is used to build the Master-Asset-Model from the TXT-Records.
+
 The docker file builds a docker image based on the codes of main.js and its sub-modules. With `npm install` the used npn packages are installed in the modules.
