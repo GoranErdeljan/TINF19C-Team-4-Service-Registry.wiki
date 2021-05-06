@@ -36,20 +36,38 @@ This module depends on the following items:
 
 <a name="tech"></a>
 # 5. Technical overview
-The module searches for DNS-SD entries in the network and register the services in the OI4-Registry. To achieve this, the modul subscribes the topics which are 
+The module searches for DNS-SD entries in the network and register the services in the OI4-Registry. To register a device to the OI4-registry, the Master-Asset-Model of the device is published on the MQTT-Broker.
 
-Sucht nach dns-sd Einträgen im Netzwerk und registriert die Services dementsprechend an der oi4-Registry, um dies zu erreichen, abonniert das modul die Topics, die alle anfragen enthalten, die die per DNS-SD gefundenen Geräte betreffen, und auch anfragen, die das interface selber betreffen
+The [dnssdListener.js](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_10_DNS-SD-to-OI4-Service-Registry-Interface/MOD_11_DNS-SD-Listener/dnssdListener.js):
 
-- dnssdListener.js:
-- start: Starte das modul, setzt einen 30 Sekunden intervall zum anfragen von dns-sd Einträgen, für jede response werdfen die registrierten callbacks aufgerufen
-- addCallback: fügt eine Funktion zur Liste von Callbacks hinzu
-- addToRegistry.js:
-- setConfig: Legt die konfiguration für dieses Modul fest
-- start: Startet das Modul, setConfig sollte vorher aufgerufen werden, wenn die Konfiguration geändert werden soll, abonniert die Topics am mqtt broker
+- _start_: Starts the module; Sets an interval of 30 seconds for requests of DNS-SD entries; For each response the registered callbacks are called
+
+- _addCallback_: Adds a function to the list of callbacks
+
+The [addToRegistry.js](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_10_DNS-SD-to-OI4-Service-Registry-Interface/MOD_11_DNS-SD-Listener/addtoRegistry.js):
+
+- _setConfig_: Sets the configuration of this module
+
+- _start_: Starts the module; _setConfig_ should be called before the configuration is changed; Subscribes the topics on the MQTT-Broker
+
+- _addDevice_: Adds a new device whose information should be transfered with the MQTT on the OI4-Registry
+
+- The functions _pubHealth_, _pubProfile_, _pubLicense_, _pubLicenseText_, _pubConfig_, _pubPublicationList_ are used to publish answers from requests which ask about the information in the interface
+
+- _bildmammessage_: Builds the payload of the message which is used for the publishment of the Master-Asset-Model
+
+- _buildmsg_: Builds an OI4 compliant message which can be published on the MQTT-Broker
+
+The [package.json]:
+
+- Sets the dependencies and is used by NPM to install the required NPM packages
+
+
+
 - addDevice: Fügt ein neues Gerät hinzu, dessen informationen über mqtt an die OI4-Registry übermittelt werden sollen
 - pubHealth, pubProfile, pubLicense, pubLicenseText, pubConfig, pubPublicationList sind funktionen zum publishen von antworten auf anfragen, die das interface selber betreffen
 - buildmammessage: Baut die Payload der nachricht zusammen, die zur Veröffentlichung des Master-Asset-Models verwendet wird
 - buildmsg: Baut eine OI4-konforme nachricht auf, die am mqtt Broker veröffentlicht werden kann 
  
-- package.json:
+The [package.json](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_10_DNS-SD-to-OI4-Service-Registry-Interface/MOD_11_DNS-SD-Listener/package.json):
 - legt die dependencies fest, wird von npm install verwendet um die benötigten npm pakete zu installieren
