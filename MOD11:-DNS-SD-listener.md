@@ -36,7 +36,8 @@ This module depends on the following items:
 
 <a name="tech"></a>
 # 5. Technical overview
-[INSERT TEXT]
+The module searches for DNS-SD entries in the network and register the services in the OI4-Registry. To achieve this, the modul subscribes the topics which are 
+
 Sucht nach dns-sd Einträgen im Netzwerk und registriert die Services dementsprechend an der oi4-Registry, um dies zu erreichen, abonniert das modul die Topics, die alle anfragen enthalten, die die per DNS-SD gefundenen Geräte betreffen, und auch anfragen, die das interface selber betreffen
 
 - dnssdListener.js:
