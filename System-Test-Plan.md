@@ -157,10 +157,7 @@ Test Steps:
 |2|Go to the web interface of the test application|The web interface is viewable|
 |3|Check whether the OI4-Registry is shown in the list of DNS-SD entries|List contains OI4-Registry|
 
-Test data:
-
-No Test data
-
+Test data: _No Test data_
 
 
 <a name="fourth"></a>
@@ -183,6 +180,7 @@ Test Steps:
 |4|Run the interface application container with the environment variable _MDNS_HOSTIP_ set to "192.168.0.100"|When using 'sudo docker ps' the container shows up as running|
 |5|Go to the web interface of the test application|The DNS-SD entry of the OI4-Registry shows the IP-adress "192.168.0.100"|
 
+Test data: _No Test data_
 
 
 <a name="fifth"></a>
@@ -204,5 +202,4 @@ Test Steps:
 |4|Run the test application container with the environment variable _MDNS_HOSTIP_ set to "192.168.0.100"|When using 'sudo docker ps' the container shows up as running|
 |5|Go to the web interface of the test application|The DNS-SD entry of the DNS-SD test application shows the IP-adress "192.168.0.100"|
 
-
-
+Test data: _No Test data_
