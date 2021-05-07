@@ -40,4 +40,6 @@ The [announceService.js](https://github.com/GoranErdeljan/TINF19C-Team-4-Service
 
 - _start_: Passes the Master-Asset-Model to the module and starts the event handler that answers to the DNS-SD Queries. This checks whether the application was requested and sends a DNS-SD as response
 
-- [package.json](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_20_Test-Application/MOD_22_Announce_Service_via_DNS-SD/package.json) sets the dependencies; Is  used by `npm install` to install the required NPM packages
+The [package.json](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_20_Test-Application/MOD_22_Announce_Service_via_DNS-SD/package.json):
+
+- Sets the dependencies and is used by NPM to install the required NPM packages
