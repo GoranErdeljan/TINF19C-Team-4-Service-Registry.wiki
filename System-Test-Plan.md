@@ -10,6 +10,11 @@ Table of Contents
 - [8. Test planning](#plan)
 - [9. References](#ref)
 - [10. Appendix](#app)
+  - [10.1 Adding services found using DNS-SD to the OI4-Registry](#first)
+  - [10.2 Ignoring services found using DNS-SD without 'oi4=true'-TXTRecords](#second)
+  - [10.2 Announce services found on the OI4-Message-Bus using DNS-SD](#third)
+  - [10.3 Configure interface application using environment variables](#fourth)
+  - [10.5 Configure test application using environment variables](#fifth)
 
 
 <a name="scope"></a>
@@ -84,4 +89,120 @@ No budget is required for testing.
 
 <a name="app"></a>
 # 10. Appendix
-[INSERT TEXT]
+
+<a name="first"></a>
+## 10.1 Adding services found using DNS-SD to the OI4-Registry
+
+| Testcase ID: | TC-001-001 |
+|--------------|--------|
+|Testcase Name:|Adding services found using DNS-SD to the OI4-Registry with 'oi4=true'-TXTRecords|
+|Req.-ID|LF20, LF30|
+|Description|The test case verifies that the application successfully adds devices needed to be added to the OI4-Message-Bus.|
+
+Test Steps:
+
+| Step | Action | Expected result |
+| --- | --- | --- |
+|1|Build and run the docker containers as specified in the User Manual|When using `sudo docker ps` all 4 containers are listed as running|
+|2|Use `avahi-publish` to announce a service using DNS-SD|Output established under name 'Test'|
+|3|Go to the web interface of the OI4-Registry and check the list of applications|The test application shows up in the list|
+
+Test data:
+
+|Dataset|Command|
+|-----|----|
+|1|avahi-publish -s Test _http._tcp 2201 "oi4=true" "ProductInstanceUri=\"urn:undefined.com/Test/bla/undefined\"" "Manufacturer={\"Locale\":\"de-de\",\"Text\":\"TINF19C-Team4\"}" "ManufacturerUri=\"urn:undefined.com\"" "Model={\"Locale\":\"de-de\",\"Text\":\"DNS_SD_Test_Application\"}" "ProductCode=\"DNS_SD_TEST\"" "HardwareRevision=\"\"" "SoftwareRevision=\"0.0\"" "DeviceRevision=\"\"" "DeviceManual=\"Not available\"" "DeviceClass=\"Registry\"" "RevisionCounter=1" "SerialNumber=\"undefined\"" "Description={\"Locale\":\"de-de\",\"Text\":\"DNS_SD_Test_Application\"}"|
+
+
+
+
+<a name="second"></a>
+## 10.2 Ignoring services found using DNS-SD without 'oi4=true'-TXTRecords
+| Testcase ID: | TC-001-002 |
+|--------------|--------|
+|Testcase Name:|Ignoring services found using DNS-SD without 'oi4=true'-TXTRecords|
+|Req.-ID|LF20, LF30|
+|Description|The test case verifies that devices not meant for the OI4 are ignored|
+
+
+
+Test Steps:
+
+| Step | Action | Expected result |
+| --- | --- | --- |
+|1|Build and run the docker containers as specified in the User Manual|When using `sudo docker ps` all 4 containers are listed as running|
+|2|Use `avahi-publish` to announce a service using DNS-SD|Output established under name 'Test'|
+|3|Go to the web interface of the OI4-Registry and check the list of applications|The test application does NOT show up in the list|
+
+Test data:
+
+|Dataset|Command|
+|-----|----|
+|1|avahi-publish -s Test _http._tcp 2201 "ProductInstanceUri=\"urn:undefined.com/Test/bla/undefined\"" "Manufacturer={\"Locale\":\"de-de\",\"Text\":\"TINF19C-Team4\"}" "ManufacturerUri=\"urn:undefined.com\"" "Model={\"Locale\":\"de-de\",\"Text\":\"DNS_SD_Test_Application\"}" "ProductCode=\"DNS_SD_TEST\"" "HardwareRevision=\"\"" "SoftwareRevision=\"0.0\"" "DeviceRevision=\"\"" "DeviceManual=\"Not available\"" "DeviceClass=\"Registry\"" "RevisionCounter=1" "SerialNumber=\"undefined\"" "Description={\"Locale\":\"de-de\",\"Text\":\"DNS_SD_Test_Application\"}"|
+
+
+<a name="third"></a>
+## 10.3 Announce services found on the OI4-Message-Bus using DNS-SD
+| Testcase ID: | TC-003-001 |
+|--------------|--------|
+|Testcase Name:|Announce services found on the OI4-Message-Bus using DNS-SD|
+|Req.-ID|LF40|
+|Description|The test case verifies that a device on the OI4-Message-Bus is announced using DNS-SD|
+
+Test Steps:
+
+| Step | Action | Expected result |
+| --- | --- | --- |
+|1|Build and run the docker containers as specified in the User Manual|When using `sudo docker ps` all 4 containers are listed as running|
+|2|Go to the web interface of the test application|The web interface is viewable|
+|3|Check whether the OI4-Registry is shown in the list of DNS-SD entries|List contains OI4-Registry|
+
+Test data:
+
+No Test data
+
+
+
+<a name="fourth"></a>
+## 10.4 Configure interface application using environment variables
+
+| Testcase ID: | TC-004-001 |
+|--------------|--------|
+|Testcase Name:|Configure interface application using environment variables|
+|Req.-ID| - |
+|Description|This test case verifies that the environment variables can be used to configure the application as specified in the User Manual|
+
+
+Test Steps:
+
+| Step | Action | Expected result |
+| --- | --- | --- |
+|1|Build the docker containers as specified in the User Manual|When using `sudo docker images` both images show up|
+|2|Run the OI4-Registry container and the eclipse-mosquitto container as specified in the User Manual|When using 'sudo docker ps' both containers show up as "running"|
+|3|Run the test application container as specified in the User Manual|When using 'sudo docker ps' the container shows up as running|
+|4|Run the interface application container with the environment variable _MDNS_HOSTIP_ set to "192.168.0.100"|When using 'sudo docker ps' the container shows up as running|
+|5|Go to the web interface of the test application|The DNS-SD entry of the OI4-Registry shows the IP-adress "192.168.0.100"|
+
+
+
+<a name="fifth"></a>
+## 10.5 Configure test application using environment variables
+
+| Testcase ID: | TC-004-002 |
+|--------------|--------|
+|Testcase Name:|Configure test application using environment variables|
+|Req.-ID| - |
+|Description|This test case verifies that the environment variables can be used to configure the application as specified in the User Manual|
+
+Test Steps:
+
+| Step | Action | Expected result |
+| --- | --- | --- |
+|1|Build the docker containers as specified in the User Manual|When using `sudo docker images` both images show up|
+|2|Run the OI4-Registry container and the eclipse-mosquitto container as specified in the User Manual|When using 'sudo docker ps' both containers show up as "running"|
+|3|Run the interface application container as specified in the User Manual|When using 'sudo docker ps' the container shows up as running|
+|4|Run the test application container with the environment variable _MDNS_HOSTIP_ set to "192.168.0.100"|When using 'sudo docker ps' the container shows up as running|
+|5|Go to the web interface of the test application|The DNS-SD entry of the DNS-SD test application shows the IP-adress "192.168.0.100"|
+
+
+
