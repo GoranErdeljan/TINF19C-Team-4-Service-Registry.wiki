@@ -39,7 +39,6 @@ The registeratOI4.js](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Re
 - _setConfig_: Sets the configuration of this module
 
 - _start_: Starts the module; _setConfig_ should be called before the configuration is changed; Subscribes the topics on the MQTT-Broker
-------------
 
 - The functions _pubHealth_, _pubProfile_, _pubLicense_, _pubLicenseText_, _pubConfig_, _pubPublicationList_ are used to publish answers from requests which ask about the information in the interface
 
