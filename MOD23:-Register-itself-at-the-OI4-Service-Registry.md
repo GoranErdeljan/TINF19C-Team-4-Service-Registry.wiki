@@ -34,7 +34,7 @@ This module depends on the following items:
 
 <a name="tech"></a>
 # 5. Technical overview
-The registeratOI4.js](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_20_Test-Application/MOD_23_Register-itself-at-the-OI4-Service-Registry/registeratOI4.js):
+The [registeratOI4.js](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_20_Test-Application/MOD_23_Register-itself-at-the-OI4-Service-Registry/registeratOI4.js):
 
 - _setConfig_: Sets the configuration of this module
 
