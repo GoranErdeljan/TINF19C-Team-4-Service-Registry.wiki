@@ -9,7 +9,7 @@ Table of Contents
 
 <a name="intro"></a>
 # 1. Introduction
-[INSERT TEXT]
+MOD10 binds the Submodules MOD11-MOD13. It contains the main.js file, which is the entrypoint of the application and the Dockerfile, which is used to build the Docker-Image of the application.
 
 <a name="req"></a>
 # 2. Requirements
@@ -43,4 +43,4 @@ The file [main.js](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Regis
 The configuration is defined depending on the read environment variables and if necessary starts the sub-modules.
 The _addCallback_-function is used to pass on found DNS-SD entries to the registry. In the same time,[MOD13](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/MOD13-OI4:-Conformity-Validator) is used to build the Master-Asset-Model from the TXT-Records.
 
-The docker file builds a docker image based on the codes of main.js and its sub-modules. With `npm install` the used NPM packages are installed in the modules.
+The Dockerfile builds a Docker-Image based on  main.js and the modules 11-13. With `npm install` the used NPM packages are installed in the modules.
