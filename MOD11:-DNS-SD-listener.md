@@ -47,7 +47,7 @@ This file handles discovery of DNS-SD services. To do that it sends a mDNS-Query
 | _addCallback_ | Register a function as a callback |
 
 ## 5.2 [addToRegistry.js](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_10_DNS-SD-to-OI4-Service-Registry-Interface/MOD_11_DNS-SD-Listener/addtoRegistry.js)
-This file handles registering services at the OI4-Registry by publishing their information on the MQTT-Broker. It also simulates Health, MAM and Profile-messages for those services. Added to that it publishes information about the application itself and sends Health, Profile, License, LicenseText, Config and PublicationList-messages for the application.
+This file handles registering services at the OI4-Registry by publishing their information on the MQTT-Broker. It also simulates Health, MAM and Profile-messages for those services. Added to that it publishes information about the application itself and sends Health, Profile, License, LicenseText, Config and PublicationList-messages for the application. This file depends on the NPM package multicast-dns.
 | Function | Description |
 | -- | -- |
 | _setConfig_ | Set the configuration of this module |
