@@ -9,7 +9,7 @@ Table of Contents
 
 <a name="intro"></a>
 # 1. Introduction
-This File handles new Devices on the OI4-MessageBus, listens to mDNS-Queries used by the DNS-SD mechanism and sends a response to these queries for every service it knows, with the Master-Asset-Model as TXT-Records.
+This module handles new services on the OI4-MessageBus, listens to mDNS-Queries used by the DNS-SD mechanism and sends a response to these queries for every service it knows, with the Master-Asset-Model as TXT-Records.
 
 <a name="req"></a>
 # 2. Requirements
