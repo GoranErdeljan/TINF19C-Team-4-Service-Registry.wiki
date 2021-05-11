@@ -45,12 +45,18 @@ The module searches for DNS-SD entries in the network and register the services 
 | _addCallback_ | Adds a function to the list of callbacks |
 
 ## 5.2 [addToRegistry.js](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_10_DNS-SD-to-OI4-Service-Registry-Interface/MOD_11_DNS-SD-Listener/addtoRegistry.js)
+This file handles registering services to the OI4-Registry by publishing their information on the MQTT-Broker. It also simulates Health, MAM and Profile-messages for those services. Added to that it publishes information about the application itself and sends Health, Profile, License, LicenseText, Config and PublicationList-messages for the application.
 | Function | Description |
 | -- | -- |
 | _setConfig_ | Set the configuration of this module |
-| _start_ | Starts the module. If the configuration needs to be changed, _setConfig_ must be called before _start_. Subscribes to all topics concerning this Application at the MQTT-Broker |
-| _addDevice_ | Adds a new device whose information should be transfered with the MQTT on the OI4-Registry |
-| _pubHealth_, _pubProfile_, _pubLicense_, _pubLicenseText_, _pubConfig_, _pubPublicationList_ | are used to publish answers from requests which ask about the information in the interface |
+| _start_ | Starts the module. If the configuration needs to be changed, _setConfig_ must be called before _start_. Subscribes to all topics concerning this Application at the MQTT-Broker and registers a Handler function for messages on the MQTT-Broker that responds to those messages |
+| _addDevice_ | Adds a new device, for which information should be published an the MQTT-Broker and therefore be added to the OI4-Registry |
+| _pubHealth_ | This function is used to publish responses to Health-requests concerning the interface itself on the MQTT-Broker |
+| _pubProfile_ | This function is used to publish responses to Profile-requests concerning the interface itself on the MQTT-Broker |
+| _pubLicense_ | This function is used to publish responses to License-requests concerning the interface itself on the MQTT-Broker |
+| _pubLicenseText_ | This function is used to publish responses to LicenseText-requests concerning the interface itself on the MQTT-Broker |
+| _pubConfig_ | This function is used to publish responses to Config-requests concerning the interface itself on the MQTT-Broker |
+| _pubPublicationList_ | This function is used to publish responses to PublicationList-requests concerning the interface itself on the MQTT-Broker |
 | _buildmammessage_ | Builds the payload of the message which is used for the publishment of the Master-Asset-Model |
 | _buildmsg_ | Builds an OI4 compliant message which can be published on the MQTT-Broker |
 
