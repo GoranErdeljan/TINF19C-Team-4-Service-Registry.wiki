@@ -32,10 +32,9 @@ This module has no dependencies.
 
 <a name="tech"></a>
 # 5. Technical overview
-The [oi4ConformityValidator.js](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_10_DNS-SD-to-OI4-Service-Registry-Interface/MOD_13_OI4-Conformity-Validator/oi4ConformityValidator.js):
-
-- _setConfig_: Sets the configuration of the module
-
-- _check_: Checks whether the passed txtrecords should be registered at the OI4-Registry; "True" when "oi4=true", otherwise false
-
-- _buildmam_: Uses _check_ to determine whether the records are destined for the OI4 - if yes, it returns a complete Master-Asset-Model, otherwise undefined
+## 5.2 [oi4ConformityValidator.js](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_10_DNS-SD-to-OI4-Service-Registry-Interface/MOD_13_OI4-Conformity-Validator/oi4ConformityValidator.js)
+| Function | Description |
+| -- | -- |
+| _setConfig_ | Sets the configuration of the module. This function must be called before any other functions of this module are called. |
+| _check_ | Checks whether the passed txtrecords should be registered at the OI4-Registry. It returns _true_ when the records contain "oi4=true" and there is no DataSetWriterId specified in the TXT-records or that DataSetWriterId is different to the oi4Identifier set in the configuration, otherwise the function will return _false_ |
+| _buildmam_ | Uses _check_ to determine whether the records are supposed to be published at the MQTT-Broker. If that returns true, it returns a complete Master-Asset-Model, otherwise the return value will be undefined |
