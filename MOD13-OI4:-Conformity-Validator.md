@@ -9,7 +9,7 @@ Table of Contents
 
 <a name="intro"></a>
 # 1. Introduction
-This file offers functionality to check whether TXT-Records are conform with the OI4-Specification.
+This module offers functionality to check whether TXT-Records are conform with the OI4-Specification and is a sub-module of MOD10.
 
 <a name="req"></a>
 # 2. Requirements
