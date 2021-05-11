@@ -97,8 +97,3 @@ The main Docker application shall listen to any changes in the services register
 - https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/PROJECT/CRS/TINF19C_CRS_Service-Registry_Team_4_0v1.pdf (OI4-Registry)
 - https://openindustry4.com/ (OI4-Industry)
 - https://www.rfc-editor.org/rfc/rfc8882.html (DNS-SD)
-<hr>
-
-
-
-Dieses Benutzerhandbuch ist auf dem Stand vom 05.05.2021 
