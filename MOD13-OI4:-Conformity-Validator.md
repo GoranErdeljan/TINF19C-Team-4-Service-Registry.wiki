@@ -32,6 +32,7 @@ This module has no dependencies.
 
 <a name="tech"></a>
 # 5. Technical overview
+This module is used to check for conformity with the specifications by the OI4. Having this functionality in a seperate module makes it easy to extend checks for conformity.
 ## 5.2 [oi4ConformityValidator.js](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_10_DNS-SD-to-OI4-Service-Registry-Interface/MOD_13_OI4-Conformity-Validator/oi4ConformityValidator.js)
 | Function | Description |
 | -- | -- |
