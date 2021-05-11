@@ -43,7 +43,7 @@ This module is used to listen to DNS-SD services that might be announced in the 
 This file handles discovery of DNS-SD services. To do that it sends a mDNS-Query requesting information on any services every 30 seconds. It also has functionalities to add callbacks that are called for every discovered service. It depends on the NPM package _mqttjs_.
 | Function | Description |
 | -- | -- |
-| _start_ | This function is used to start the module. It registers a function to be called at an intervall of 30 seconds. That function sends a mDNS-Query requesting information on any services. For each service, that is found, the registered callbacks are called |
+| _start_ | This function is used to start the module. It registers a function to be called at an intervall of 30 seconds. That function sends a mDNS-Query requesting information on any services. For each service that is found, the registered callbacks are called. |
 | _addCallback_ | Register a function as a callback |
 
 ## 5.2 [addToRegistry.js](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_10_DNS-SD-to-OI4-Service-Registry-Interface/MOD_11_DNS-SD-Listener/addtoRegistry.js)
