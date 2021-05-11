@@ -175,8 +175,6 @@ The test application interface is used to test the extension for registering DNS
 The interface of the OI4 registry serves as communication for the end user. Here all entries, which were seized by the OI4 Registry and those of the written extension, are indicated. The interface can be reached under the IP address which is stored in your system under the port `:5000` (see OI4 Registry default port). 
 _Due to certain circumstances, in this example the OI4 registry can be reached under the port `:5001`._
 
-Translated with www.DeepL.com/Translator (free version)
-
 <a name = "Interface-OI4-Registry-Entry"></a>
 ## 4.3 Interface - OI4-Registy Entry
 ![???](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/Assets/Pictures/User%20Manual/OI4-Reg-detail.PNG)
