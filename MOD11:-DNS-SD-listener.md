@@ -47,8 +47,8 @@ The module searches for DNS-SD entries in the network and register the services 
 ## 5.2 [addToRegistry.js](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_10_DNS-SD-to-OI4-Service-Registry-Interface/MOD_11_DNS-SD-Listener/addtoRegistry.js)
 | Function | Description |
 | -- | -- |
-| _setConfig_ | Sets the configuration of this module |
-| _start_ | Starts the module; _setConfig_ should be called before the configuration is changed; Subscribes the topics on the MQTT-Broker |
+| _setConfig_ | Set the configuration of this module |
+| _start_ | Starts the module. If the configuration needs to be changed, _setConfig_ must be called before _start_. Subscribes to all topics concerning this Application at the MQTT-Broker |
 | _addDevice_ | Adds a new device whose information should be transfered with the MQTT on the OI4-Registry |
 | _pubHealth_, _pubProfile_, _pubLicense_, _pubLicenseText_, _pubConfig_, _pubPublicationList_ | are used to publish answers from requests which ask about the information in the interface |
 | _buildmammessage_ | Builds the payload of the message which is used for the publishment of the Master-Asset-Model |
