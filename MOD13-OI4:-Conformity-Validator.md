@@ -9,8 +9,7 @@ Table of Contents
 
 <a name="intro"></a>
 # 1. Introduction
-This File offers functionality to chack whether TXT-Records are conform with the OI$-Specifications
-[INSERT TEXT]
+This file offers functionality to check whether TXT-Records are conform with the OI4-Specification.
 
 <a name="req"></a>
 # 2. Requirements
