@@ -40,7 +40,7 @@ This module depends on the following sub-modules:
 
 The file [main.js](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_10_DNS-SD-to-OI4-Service-Registry-Interface/main.js) is the entry point of the main docker application. It contains the sub-modules MOD11-MOD13, which are implemented with the _require_-operator.
 
-The configuration is defined depending on the read environment variables and if necessary starts the sub-modules.
-The _addCallback_-function is used to pass on found DNS-SD entries to the registry. In the same time,[MOD13](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/MOD13-OI4:-Conformity-Validator) is used to build the Master-Asset-Model from the TXT-Records.
+The module is responsible for reading the configuration from the environment variables and starts the sub-modules depending on the configuration.
+The _addCallback_-function is used to pass found DNS-SD entries from the DNS-SD-Listener to the sub-module that adds the the services to the OI4-Service-Registry. To do so,[MOD13](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/MOD13-OI4:-Conformity-Validator) is used to build the Master-Asset-Model from the TXT-Records.
 
 The Dockerfile builds a Docker-Image based on main.js and the modules 11-13. When building the Docker-Image, the docker build command will run `npm install` for each submodule that requires NPM-packages to install the needed dependencies.
