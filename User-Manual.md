@@ -166,12 +166,12 @@ For multiple environment variables, the above syntax must be repeated: `sudo doc
 
 <a name = "Interface-Test-Application"></a>
 ## 4.1 Interface - Test Application
-![???](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/Assets/Pictures/User%20Manual/IMG3.PNG)
+![???](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/Assets/Pictures/User%20Manual/Test-Application.png)
 The test application interface is used to test the extension for registering DNS-SD entries in the OI4 registry. This application is not required for the end user. The interface can be reached under the IP address, which is stored in your system under the port `:8080`.
 
 <a name = "Interface-OI4-Registry"></a>
 ## 4.2 Interface - OI4-Registry
-![???](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/Assets/Pictures/User%20Manual/IMG4.PNG)
+![???](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/Assets/Pictures/User%20Manual/OI4-Reg.PNG)
 The interface of the OI4 registry serves as communication for the end user. Here all entries, which were seized by the OI4 Registry and those of the written extension, are indicated. The interface can be reached under the IP address which is stored in your system under the port `:5000` (see OI4 Registry default port). 
 _Due to certain circumstances, in this example the OI4 registry can be reached under the port `:5001`._
 
@@ -179,7 +179,7 @@ Translated with www.DeepL.com/Translator (free version)
 
 <a name = "Interface-OI4-Registry-Entry"></a>
 ## 4.3 Interface - OI4-Registy Entry
-![???](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/Assets/Pictures/User%20Manual/IMG5.PNG)
+![???](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/Assets/Pictures/User%20Manual/OI4-Reg-detail.PNG)
 If you open an entry in the OI4 registry, you will see a detailed display of the entry. These can also be found in the TXT field in the test application. However, there it is not so clear.
 <hr>
 
