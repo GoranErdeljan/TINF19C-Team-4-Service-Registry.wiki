@@ -38,19 +38,18 @@ This module depends on the following items:
 # 5. Technical overview
 The module searches for DNS-SD entries in the network and register the services in the OI4-Registry. To register a device to the OI4-registry, the Master-Asset-Model of the device is published on the MQTT-Broker.
 
-The [dnssdListener.js](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_10_DNS-SD-to-OI4-Service-Registry-Interface/MOD_11_DNS-SD-Listener/dnssdListener.js):
+## 5.1 [dnssdListener.js](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_10_DNS-SD-to-OI4-Service-Registry-Interface/MOD_11_DNS-SD-Listener/dnssdListener.js)
+| Function | Description |
+| -- | -- |
+| _start_ | Starts the module; Sets an interval of 30 seconds for requests of DNS-SD entries; For each response the registered callbacks are called |
+| _addCallback_ | Adds a function to the list of callbacks |
 
-- _start_: Starts the module; Sets an interval of 30 seconds for requests of DNS-SD entries; For each response the registered callbacks are called
-
-- _addCallback_: Adds a function to the list of callbacks
-
-The [addToRegistry.js](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_10_DNS-SD-to-OI4-Service-Registry-Interface/MOD_11_DNS-SD-Listener/addtoRegistry.js):
-
-- _setConfig_: Sets the configuration of this module
-
-- _start_: Starts the module; _setConfig_ should be called before the configuration is changed; Subscribes the topics on the MQTT-Broker
-
-- _addDevice_: Adds a new device whose information should be transfered with the MQTT on the OI4-Registry
+## 5.2 [addToRegistry.js](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_10_DNS-SD-to-OI4-Service-Registry-Interface/MOD_11_DNS-SD-Listener/addtoRegistry.js)
+| Function | Description |
+| -- | -- |
+| _setConfig_ | Sets the configuration of this module |
+| _start_ | Starts the module; _setConfig_ should be called before the configuration is changed; Subscribes the topics on the MQTT-Broker |
+| _addDevice_ | Adds a new device whose information should be transfered with the MQTT on the OI4-Registry |
 
 - The functions _pubHealth_, _pubProfile_, _pubLicense_, _pubLicenseText_, _pubConfig_, _pubPublicationList_ are used to publish answers from requests which ask about the information in the interface
 
