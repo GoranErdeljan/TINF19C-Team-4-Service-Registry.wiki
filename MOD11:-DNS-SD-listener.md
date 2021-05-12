@@ -37,7 +37,7 @@ This module depends on the following items:
 
 <a name="tech"></a>
 # 5. Technical overview
-This module is used to listen to DNS-SD services that might be announced in the Network and publish their information on the MQTT-Broker. To do so it is needed to add a callback through the dnssdListener file, that calls the addDevice function of the addToRegistry file. In this callback you can use MOD13 to validate the TXT-Records and call addDevice accordingly. MOD13 can also be used to build the Master-Asset-Model, that is required by addDevice, from the TXT-Records.
+This module is used to listen to DNS-SD services that might be announced in the Network and publish their information on the MQTT-Broker. To do so, it is needed to add a callback through the dnssdListener file, that calls the addDevice function of the addToRegistry file. In this callback you can use MOD13 to validate the TXT-Records and call addDevice accordingly. MOD13 can also be used to build the Master-Asset-Model, that is required by addDevice, from the TXT-Records.
 
 ## 5.1 [dnssdListener.js](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_10_DNS-SD-to-OI4-Service-Registry-Interface/MOD_11_DNS-SD-Listener/dnssdListener.js)
 This file handles discovery of DNS-SD services. To do that it sends a mDNS-Query requesting information on any services every 30 seconds. It also has functionalities to add callbacks that are called for every discovered service. It depends on the NPM package _mqttjs_.
