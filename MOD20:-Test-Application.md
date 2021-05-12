@@ -9,7 +9,7 @@ Table of Contents
 
 <a name="intro"></a>
 # 1. Introduction
-[INSERT TEXT]
+This module puts all its sub-modules together and creates the test application itself. It also contains the Dockerfile, that can be used to build a docker-image.
 
 <a name="req"></a>
 # 2. Requirements
@@ -39,11 +39,9 @@ This module depends on the following sub-modules:
 
 <a name="tech"></a>
 # 5. Technical overview
-The file [main.js](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_20_Test-Application/main.js) is the entry point of the main docker application. It contains the sub-modules MOD21-MOD24, which are implemented with the _require_-operator.
+The file [main.js](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_20_Test-Application/main.js) is the entry point of the main docker application. It imports the sub-modules MOD21-MOD24 using the require operator.
 
-The configuration is defined depending on the read environment variables and if necessary starts the sub-modules.
-The _addCallback_-function is used to pass on found DNS-SD entries to the registry. 
+This module also controls the configuration of the application. To do so, it reads environment variables and creates a configuration object, that is then passed to the sub-modules. It also registers a callback with MOD24 to add found DNS-SD entries to the Web Interface (MOD 21).
+The sub-modules are started with their respective _start_-functions.
 
-Sub-modules are started and configured with each _setConfig_ and _start_-functions.
-
-The docker file builds a docker image based on the codes of [main.js](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_20_Test-Application/main.js) and its sub-modules. With `npm install` the used NPM packages are installed in the modules.
+The Dockerfile builds a docker-image, that includes this module and its sub-modules. For every sub-module 'npm install' is run to install their dependencies.
