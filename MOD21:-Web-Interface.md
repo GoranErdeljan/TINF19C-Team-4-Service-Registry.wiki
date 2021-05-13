@@ -49,7 +49,7 @@ This folder contains all files that are part of the frontend of the Web-Interfac
 The webInterface.js file contains the backend of the Web-Interface. It uses the express NPM package to start a webserver that listens to HTTP-Requests on a port specified in the configuration of the module. To serve the static assets of wwwroot the NPM package serve-static is used.
 | Function | Description |
 | -- | -- |
-| _setConfig_ | Set the configuration of the module |
+| _setConfig_ | Sets the configuration of the module. This function must be called before the _start_ function. |
 | _start_ | Starts the express-webserver to answer HTTP-Requests. The NPM package serve-static is used to serve the static files of the frontend. Added to that a endpoint is created that responds with a list of DNS-SD-Entries encoded as a JSON-String. This function also registers two functions to be called periodically by the setInterval function. One of them checks if the DNS-SD-Entries in the list are still relevant by checking their time-to-live attribute. The second function is used to log the length of the list to the console. |
 | _addDNS_SDEntries_ | Adds DNS-SD-Entries to the list. The function formats the given DNS-SD-Entry to a JavaScript-Object that makes it easier to access the entries properties. A timestamp is added, that contains the time when the entry is no longer valid, based on the current time and the DNS-SD-Entries ttl property. |
 
