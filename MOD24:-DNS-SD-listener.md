@@ -33,12 +33,13 @@ This module depends on the following items:
 
 <a name="tech"></a>
 # 5. Technical overview
-## 5.1 [dnssdListener.js](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_20_Test-Application/MOD_24_DNS-SD-listener/dnssdListener.js)
 
+## 5.1 [dnssdListener.js](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_20_Test-Application/MOD_24_DNS-SD-listener/dnssdListener.js)
+This file contains all functionality of the module. It exports the functions _start_ and _addCallback_ and depends on the multicast-dns NPM package. 
 | Function | Description |
 | -- | -- |
-| _start_ | Starts the module; Sets an interval of 30 seconds for requests of DNS-SD entries; For each response the registered callbacks are called |
-| _addCallback_ | Adds a function to the list of callbacks|
+| _start_ | This function starts the module. It registers a function to be called every thirty seconds that sends a mDNS-Query to request any available DNS-SD-Entries from all devices on the network. For each mDNS-Response all registered callbacks are called. |
+| _addCallback_ | Adds a function to the list of callbacks. |
 
 ## 5.2 [package.json](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_20_Test-Application/MOD_24_DNS-SD-listener/package.json)
 Sets the dependencies and is used by NPM to install the required NPM packages
