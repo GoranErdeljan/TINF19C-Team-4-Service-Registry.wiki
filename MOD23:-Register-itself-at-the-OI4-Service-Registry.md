@@ -33,7 +33,9 @@ This module depends on the following items:
 
 <a name="tech"></a>
 # 5. Technical overview
+This module has the functionality to publish information about the service on the MQTT-Broker. It is able to listen to requests that concern the service and answer them respectively.
 ## 5.1 [registeratOI4.js](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_20_Test-Application/MOD_23_Register-itself-at-the-OI4-Service-Registry/registeratOI4.js)
+This file contains all functionality of the module. It depends on the mqttjs NPM package.
 | Function | Description |
 | -- | -- |
 | _setConfig_ | Sets the configuration of this module |
