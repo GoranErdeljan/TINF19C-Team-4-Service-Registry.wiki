@@ -9,7 +9,7 @@ Table of Contents
 
 <a name="intro"></a>
 # 1. Introduction
-[INSERT TEXT]
+This module can be used to listen to any new DNS-SD-Entries on the network. It is a sub-module of MOD20.
 
 <a name="req"></a>
 # 2. Requirements
@@ -33,11 +33,12 @@ This module depends on the following items:
 
 <a name="tech"></a>
 # 5. Technical overview
-The [dnssdListener.js](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_20_Test-Application/MOD_24_DNS-SD-listener/dnssdListener.js):
+## 5.1 [dnssdListener.js](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_20_Test-Application/MOD_24_DNS-SD-listener/dnssdListener.js)
 
-- _start_: Starts the module; Sets an interval of 30 seconds for requests of DNS-SD entries; For each response the registered callbacks are called
-
-- _addCallback_: Adds a function to the list of callbacks
+| Function | Description |
+| -- | -- |
+| _start_ | Starts the module; Sets an interval of 30 seconds for requests of DNS-SD entries; For each response the registered callbacks are called |
+| _addCallback_ | Adds a function to the list of callbacks|
 
 The [package.json](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_20_Test-Application/MOD_24_DNS-SD-listener/package.json):
 
