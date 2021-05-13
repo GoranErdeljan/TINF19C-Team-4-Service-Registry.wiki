@@ -40,6 +40,5 @@ This module depends on the following items:
 | _start_ | Starts the module; Sets an interval of 30 seconds for requests of DNS-SD entries; For each response the registered callbacks are called |
 | _addCallback_ | Adds a function to the list of callbacks|
 
-The [package.json](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_20_Test-Application/MOD_24_DNS-SD-listener/package.json):
-
-- Sets the dependencies and is used by NPM to install the required NPM packages
+## 5.2 [package.json](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_20_Test-Application/MOD_24_DNS-SD-listener/package.json)
+Sets the dependencies and is used by NPM to install the required NPM packages
