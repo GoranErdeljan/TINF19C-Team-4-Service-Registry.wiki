@@ -3,13 +3,13 @@ Table of Contents
 - [1. Introduction](#intro)
 - [2. Requirements](#req)
 - [3. Prerequisits](#prereq)
-- [4. Dependecies](#dep)
+- [4. Dependencies](#dep)
 - [5. Technical Overview](#tech)
 
 
 <a name="intro"></a>
 # 1. Introduction
-[INSERT TEXT]
+This module announces the service using the DNS-SD-Mechanism. It is a sub-module of MOD20.
 
 <a name="req"></a>
 # 2. Requirements
@@ -34,9 +34,10 @@ This module depends on the following items:
 <a name="tech"></a>
 # 5. Technical overview
 ## 5.1 [announceService.js](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_20_Test-Application/MOD_22_Announce_Service_via_DNS-SD/announceService.js)
+This file uses the multicast-dns NPM package to respond to mDNS-Queries used by the DNS-SD-Mechanism with a mDNS-Response that contains the Master-Asset-Model as TXT-Records and the IP-Address of the service as specified in the configuration of the module.
 | Function | Description |
 | _setConfig_ | Sets the configuration of the module; should be called before the _start_-function |
-| _start_ | Passes the Master-Asset-Model to the module and starts the event handler that answers to the DNS-SD Queries. This checks whether the application was requested and sends a DNS-SD as response |
+| _start_ | Passes the Master-Asset-Model to the module and registers an event handler that is called when a DNS-SD-Query is received. The event handler checks whether the application was requested and sends a mDNS-Response containing the DNS-SD-Entry with the Master-Asset-Model of the service as TXT-Records with the additional "oi4=true" record. |
 
 ## 5.2 [package.json](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_20_Test-Application/MOD_22_Announce_Service_via_DNS-SD/package.json)
 Sets the dependencies and is used by NPM to install the required NPM packages
