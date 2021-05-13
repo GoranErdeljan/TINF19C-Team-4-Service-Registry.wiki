@@ -33,7 +33,7 @@ This module depends on the following items:
 
 <a name="tech"></a>
 # 5. Technical overview
-
+This module uses mDNS-Queries and Responses to discover services on the network. To do this it uses the DNS-SD-Mechanism.
 ## 5.1 [dnssdListener.js](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_20_Test-Application/MOD_24_DNS-SD-listener/dnssdListener.js)
 This file contains all functionality of the module. It exports the functions _start_ and _addCallback_ and depends on the multicast-dns NPM package. 
 | Function | Description |
