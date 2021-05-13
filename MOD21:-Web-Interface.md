@@ -36,7 +36,7 @@ This module depends on the following items:
 <a name="tech"></a>
 # 5. Technical overview
 This module uses expressjs as a backend for a Web-Interface. All static assets that are available on the server are in the wwwroot directory.
-## 5.1 wwwroot
+## 5.1 [wwwroot](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/tree/master/SOURCE/MOD_20_Test-Application/MOD_21_Web-Interface/wwwroot)
 This folder contains all files of the frontend
 | File | Description |
 | -- | -- |
