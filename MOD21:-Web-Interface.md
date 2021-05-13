@@ -9,7 +9,7 @@ Table of Contents
 
 <a name="intro"></a>
 # 1. Introduction
-[INSERT TEXT]
+This module creates a Web-Interface the user can use to look at all DNS-SD-Entries that are found on the network. It is a sub-module of MOD20. 
 
 <a name="req"></a>
 # 2. Requirements
@@ -35,23 +35,23 @@ This module depends on the following items:
 
 <a name="tech"></a>
 # 5. Technical overview
-## 5.1 wwroot
+This module uses expressjs as a backend for a Web-Interface. All static assets that are available on the server are in the wwwroot directory.
+## 5.1 wwwroot
 This folder contains all files of the frontend
 | File | Description |
 | -- | -- |
-| css/styles.css |  |
-| js/scripts.js |  |
-| js/jquery-3.6.0.js | |
-| index.html | |
+| css/styles.css | This file contains a couple of CSS-Classes that are used by the index.html file. |
+| js/scripts.js | This file contains a script that is used by the index.html to update the list of DNS-SD-Entries every ten seconds. |
+| js/jquery-3.6.0.js | This file contains the jquery-library that is used by scripts.js and makes the HTTP-Request easier. |
+| index.html | This file is the main file of the frontend and links all other files of the frontend. |
 
 ## 5.2 [webInterface.js](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_20_Test-Application/MOD_21_Web-Interface/webInterface.js)
-The webInterface.js file contains the backend of the Web-Interface. It uses the expressjs NPM package to start a web-server that listens to HTTP-Requests on a port specified in the configuration of the module.
+The webInterface.js file contains the backend of the Web-Interface. It uses the express NPM package to start a webserver that listens to HTTP-Requests on a port specified in the configuration of the module. To serve static assets the NPM package serve-static is used.
 | Function | Description |
 | -- | -- |
 | _setConfig_ | Set the configuration of the module |
-| _start_ | Starts the Webserver to answer requests; serve-static used to provide the static files of the frontend |
-| _setInterval_ | Used to check every 10 seconds whether DNS-SD entries are expired and to remove them in that case |
-| _addDNS_SDEntries_ | Adds DNS-SD Entries to the list |
+| _start_ | Starts the express-webserver to answer HTTP-Requests. The NPM package serve-static is used to serve the static files of the frontend. Added to that a endpoint is created that responds with a list of DNS-SD-Entries encoded as a JSON-String. This function also registers two functions to be called periodically by the setInterval function. One of them checks if the DNS-SD-Entries in the list are still relevant by checking their time-to-live attribute. The second function is used to log the length of the list to the console. |
+| _addDNS_SDEntries_ | Adds DNS-SD-Entries to the list. The function formats the given DNS-SD-Entry to a JavaScript-Object that makes it easier to access the entries properties. A timestamp is added, that contains the time when the entry is no longer valid, based on the current time and the DNS-SD-Entries ttl property. |
 
 ## 5.3 [package.json](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_20_Test-Application/MOD_21_Web-Interface/package.json)
 Sets the dependencies and is used by NPM to install the required NPM packages.
