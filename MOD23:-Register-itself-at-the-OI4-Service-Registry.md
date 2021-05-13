@@ -39,15 +39,15 @@ This file contains all functionality of the module. It depends on the mqttjs NPM
 | Function | Description |
 | -- | -- |
 | _setConfig_ | Sets the configuration of this module. Should be called before _start_. |
-| _start_ | This function starts the module. It subscribes to the topic on the MQTT-Broker, where all messages concerning this service are published. It then registers  |
+| _start_ | This function starts the module. It subscribes to the topic on the MQTT-Broker, where all messages concerning this service are published. It then registers a ebent handler that listens to those messages and replies to them using the following functions. It also publishes Health-Messages every sixty seconds, as specified by the OI4.  |
 | _pubHealth_ | This function is used to publish responses to Health-requests concerning the service on the MQTT-Broker |
 | _pubProfile_ | This function is used to publish responses to Profile-requests concerning the service on the MQTT-Broker |
 | _pubLicense_ | This function is used to publish responses to License-requests concerning the service on the MQTT-Broker |
 | _pubLicenseText_ | This function is used to publish responses to LicenseText-requests concerning the service on the MQTT-Broker |
 | _pubConfig_ | This function is used to publish responses to Config-requests concerning the service on the MQTT-Broker |
 | _pubPublicationList_ | This function is used to publish responses to PublicationList-requests concerning the service on the MQTT-Broker |
-| _buildmammessage_ | Builds the payload of the message which is used for the publishment of the Master-Asset-Model |
-| _buildmsg_ | Builds an OI4 compliant message which can be published on the MQTT-Broker |
+| _buildmammessage_ | Builds the payload of the message which is used to publish the Master-Asset-Model of the service on the MQTT-Broker |
+| _buildmsg_ | Builds an OI4 compliant message which can then be published on the MQTT-Broker. |
 
 ## 5.2 [package.json](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_20_Test-Application/MOD_23_Register-itself-at-the-OI4-Service-Registry/package.json)
 Sets the dependencies and is used by NPM to install the required NPM packages.
