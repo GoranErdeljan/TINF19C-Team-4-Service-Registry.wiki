@@ -46,7 +46,7 @@ This folder contains all files that are part of the frontend of the Web-Interfac
 | index.html | This file is the main file of the frontend and links all other files of the frontend. |
 
 ## 5.2 [webInterface.js](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_20_Test-Application/MOD_21_Web-Interface/webInterface.js)
-The webInterface.js file contains the backend of the Web-Interface. It uses the express NPM package to start a webserver that listens to HTTP-Requests on a port specified in the configuration of the module. To serve static assets the NPM package serve-static is used.
+The webInterface.js file contains the backend of the Web-Interface. It uses the express NPM package to start a webserver that listens to HTTP-Requests on a port specified in the configuration of the module. To serve the static assets of wwwroot the NPM package serve-static is used.
 | Function | Description |
 | -- | -- |
 | _setConfig_ | Set the configuration of the module |
