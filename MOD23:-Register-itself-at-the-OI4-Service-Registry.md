@@ -9,8 +9,7 @@ Table of Contents
 
 <a name="intro"></a>
 # 1. Introduction
-This File creates a mqtt client, that is used to register the application at the oi4-Service-Registry
-[INSERT TEXT]
+This module can be used to publish information about the service on the MQTT-Broker and by doing so register it at the OI4-Service-Registry.
 
 <a name="req"></a>
 # 2. Requirements
@@ -34,18 +33,19 @@ This module depends on the following items:
 
 <a name="tech"></a>
 # 5. Technical overview
-The [registeratOI4.js](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_20_Test-Application/MOD_23_Register-itself-at-the-OI4-Service-Registry/registeratOI4.js):
+## 5.1 [registeratOI4.js](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_20_Test-Application/MOD_23_Register-itself-at-the-OI4-Service-Registry/registeratOI4.js)
+| Function | Description |
+| -- | -- |
+| _setConfig_ | Sets the configuration of this module |
+| _start_ | Starts the module; _setConfig_ should be called before the configuration is changed; Subscribes the topics on the MQTT-Broker |
+| _pubHealth_ | |
+| _pubProfile_ | | 
+| _pubLicense_ | |
+| _pubLicenseText_ | |
+| _pubConfig_ | |
+| _pubPublicationList_ | are used to publish answers from requests which ask about the information in the interface |
+| _buildmammessage_ | Builds the payload of the message which is used for the publishment of the Master-Asset-Model |
+| _buildmsg_ | Builds an OI4 compliant message which can be published on the MQTT-Broker |
 
-- _setConfig_: Sets the configuration of this module
-
-- _start_: Starts the module; _setConfig_ should be called before the configuration is changed; Subscribes the topics on the MQTT-Broker
-
-- The functions _pubHealth_, _pubProfile_, _pubLicense_, _pubLicenseText_, _pubConfig_, _pubPublicationList_ are used to publish answers from requests which ask about the information in the interface
-
-- _bildmammessage_: Builds the payload of the message which is used for the publishment of the Master-Asset-Model
-
-- _buildmsg_: Builds an OI4 compliant message which can be published on the MQTT-Broker
-
-The [package.json](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_20_Test-Application/MOD_23_Register-itself-at-the-OI4-Service-Registry/package.json):
-
-- Sets the dependencies and is used by NPM to install the required NPM packages
+## 5.2 [package.json](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_20_Test-Application/MOD_23_Register-itself-at-the-OI4-Service-Registry/package.json)
+Sets the dependencies and is used by NPM to install the required NPM packages.
