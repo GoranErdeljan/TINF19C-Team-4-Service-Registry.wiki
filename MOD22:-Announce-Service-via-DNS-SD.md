@@ -36,6 +36,7 @@ This module depends on the following items:
 ## 5.1 [announceService.js](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_20_Test-Application/MOD_22_Announce_Service_via_DNS-SD/announceService.js)
 This file uses the multicast-dns NPM package to respond to mDNS-Queries used by the DNS-SD-Mechanism with a mDNS-Response that contains the Master-Asset-Model as TXT-Records and the IP-Address of the service as specified in the configuration of the module.
 | Function | Description |
+| -- | -- |
 | _setConfig_ | Sets the configuration of the module; should be called before the _start_-function |
 | _start_ | Passes the Master-Asset-Model to the module and registers an event handler that is called when a DNS-SD-Query is received. The event handler checks whether the application was requested and sends a mDNS-Response containing the DNS-SD-Entry with the Master-Asset-Model of the service as TXT-Records with the additional "oi4=true" record. |
 
