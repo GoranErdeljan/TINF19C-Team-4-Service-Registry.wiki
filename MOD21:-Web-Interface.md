@@ -35,20 +35,23 @@ This module depends on the following items:
 
 <a name="tech"></a>
 # 5. Technical overview
-- wwroot: Contains the files which are part of the frontend
+## 5.1 wwroot
+This folder contains all files of the frontend
+| File | Description |
+| -- | -- |
+| css/styles.css |  |
+| js/scripts.js |  |
+| js/jquery-3.6.0.js | |
+| index.html | |
 
-The [webInterface.js](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_20_Test-Application/MOD_21_Web-Interface/webInterface.js):
+## 5.2 [webInterface.js](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_20_Test-Application/MOD_21_Web-Interface/webInterface.js)
+The webInterface.js file contains the backend of the Web-Interface. It uses the expressjs NPM package to start a web-server that listens to HTTP-Requests on a port specified in the configuration of the module.
+| Function | Description |
+| -- | -- |
+| _setConfig_ | Set the configuration of the module |
+| _start_ | Starts the Webserver to answer requests; serve-static used to provide the static files of the frontend |
+| _setInterval_ | Used to check every 10 seconds whether DNS-SD entries are expired and to remove them in that case |
+| _addDNS_SDEntries_ | Adds DNS-SD Entries to the list |
 
-- Backend of the WebInterface
-
-- _setConfig_ Set the configuration of the module
-
-- _start_: Starts the Webserver to answer requests; serve-static used to provide the static files of the frontend
-
-- _setInterval_: Used to check every 10 seconds whether DNS-SD entries are expired and to remove them in that case
-
-- _addDNS_SDEntries_: Adds DNS-SD Entries to the list
-
-The [package.json](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_20_Test-Application/MOD_21_Web-Interface/package.json):
-
-- Sets the dependencies and is used by NPM to install the required NPM packages
+## 5.3 [package.json](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_20_Test-Application/MOD_21_Web-Interface/package.json)
+Sets the dependencies and is used by NPM to install the required NPM packages.
