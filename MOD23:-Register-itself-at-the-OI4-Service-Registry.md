@@ -38,14 +38,14 @@ This module has the functionality to publish information about the service on th
 This file contains all functionality of the module. It depends on the mqttjs NPM package.
 | Function | Description |
 | -- | -- |
-| _setConfig_ | Sets the configuration of this module |
-| _start_ | Starts the module; _setConfig_ should be called before the configuration is changed; Subscribes the topics on the MQTT-Broker |
-| _pubHealth_ | |
-| _pubProfile_ | | 
-| _pubLicense_ | |
-| _pubLicenseText_ | |
-| _pubConfig_ | |
-| _pubPublicationList_ | are used to publish answers from requests which ask about the information in the interface |
+| _setConfig_ | Sets the configuration of this module. Should be called before _start_. |
+| _start_ | This function starts the module. It subscribes to the topic on the MQTT-Broker, where all messages concerning this service are published. It then registers  |
+| _pubHealth_ | This function is used to publish responses to Health-requests concerning the service on the MQTT-Broker |
+| _pubProfile_ | This function is used to publish responses to Profile-requests concerning the service on the MQTT-Broker |
+| _pubLicense_ | This function is used to publish responses to License-requests concerning the service on the MQTT-Broker |
+| _pubLicenseText_ | This function is used to publish responses to LicenseText-requests concerning the service on the MQTT-Broker |
+| _pubConfig_ | This function is used to publish responses to Config-requests concerning the service on the MQTT-Broker |
+| _pubPublicationList_ | This function is used to publish responses to PublicationList-requests concerning the service on the MQTT-Broker |
 | _buildmammessage_ | Builds the payload of the message which is used for the publishment of the Master-Asset-Model |
 | _buildmsg_ | Builds an OI4 compliant message which can be published on the MQTT-Broker |
 
