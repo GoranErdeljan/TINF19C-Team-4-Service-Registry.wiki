@@ -25,7 +25,7 @@ The STP (System Test Plan) specifies the test strategy and test planning. It ref
 The following requirements must be verified. This table shows the test coverage between functionality and test suites or test cases
 | Ref.ID | Produktnummer | Produktname | Produktbeschreibung |
 | ----- | ---- | --------------- | ---------------- | 
-| 1 | Build v1.0 | DNS-SD (Domain Name service - Service Discovery) to OI4-Service-Registry (Open Industry 4.0) Interface | Listens to DNS SD records on the network and registers them with the OI4 service registry using an mqtt-broker.  |
+| 1 | Build v1.0 | DNS-SD (Domain Name service - Service Discovery) to OI4-Service-Registry (Open Industry 4.0) Interface | Listens to DNS SD records on the network and registers them with the OI4 service registry using an MQTT-Broker.  |
 | 2 | Build v1.0 | Test Application | The test application registers all open entries in the network via the DNS SD server |
 
 
@@ -43,7 +43,7 @@ The following requirements must be checked. This table shows the test coverage b
   
 <a name="prep"></a>
 # 4. Test preparation strategy
-The creation of tests is application-based. Two main use cases can be identified, service can be made discoverable via dns-sd or via the mqtt-broker. The interface allows this via both ways. If a device is looking for a service this can be done via dns-sd or via mqtt. It must be tested to find the service via both ways and to search for the services via both ways as well. This testing can be done via the test application, which also works on both principles.There, the search and finding of services can be manually checked and tested in both ways. These are output in TXT records or in the specifications of the OI4 measurement bus.
+The creation of tests is application-based. Two main use cases can be identified, service can be made discoverable via dns-sd or via the MQTT-Broker. The interface allows this via both ways. If a device is looking for a service this can be done via dns-sd or via MQTT. It must be tested to find the service via both ways and to search for the services via both ways as well. This testing can be done via the test application, which also works on both principles.There, the search and finding of services can be manually checked and tested in both ways. These are output in TXT records or in the specifications of the OI4 measurement bus.
 
 
 
@@ -51,7 +51,7 @@ The creation of tests is application-based. Two main use cases can be identified
 # 5. Test execution strategy
 Since this is a further development of an already existing software, a complete test is not required, but still useful. The test should be divided into the following phases:
 1. locating or registering a service via DNS-SD.
-2. locating/registering a service via OI4 message bus (Mqtt broker).
+2. locating/registering a service via OI4 message bus (MQTT-Broker).
 3. The TXT records and the specifications of the OI4 message bus must be tested for correctness.
 
 These test cases are performed via the test application.
