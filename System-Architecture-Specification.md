@@ -19,7 +19,7 @@
          - [4.2.2./MOD22/Announce Service via DNS-SD](#mod22)
          - [4.2.3./MOD23/Register itself at the OI4-Service-Registry](#mod23)
          - [4.2.4./MOD24/DNS-SD listener](#mod24)
-- 5. [Technical Concepts](#technicalConcepts)
+- [5. Technical Concepts](#technicalConcepts)
      - [5.1. Communication with other IT-Systems](#communicationwithotherIT-Systems)
      - [5.2. Deployment](#deployment)
      - [5.3. Data Validation](#datavalidation)
@@ -29,7 +29,7 @@
      - [5.7. Internationalization](#internationalization)
      - [5.8. Testability](#testability)
      - [5.9. Availability](#availability)
-- 6. [References](#references)
+- [6. References](#references)
 
 <a name="introdurction"></a>
 # 1. Introduction
