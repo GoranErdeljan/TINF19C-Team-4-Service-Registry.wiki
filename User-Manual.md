@@ -17,9 +17,7 @@
 
 <a name = "gloss"></a>
 # 1. Glossar
-**OI4-Service-Registry**:
-
-**OI4-Registry**:
+**OI4-Service-Registry**: Development by the <a href="https://openindustry4.com/">OI4-Alliance</a>. 
 
 **Mosquitto**: Message Queuing Telemetry Transport (MQTT) is an open network protocol for machine-to-machine (M2M) communications that enables the transmission of telemetry data in the form of messages between devices, despite high delays or limited networks.
 
