@@ -1,41 +1,36 @@
 Table of Contents
 
 - [1. Scope](#scope)
-- [2. Glossary](#gloss)
-- [3. Product names and attributes](#prodName)
-- [4. Features](#feat)
-- [5. Test preparation strategy](#prep)
-- [6. Test execution strategy](#exe)
-- [7. Test schedule](#sched)
-- [8. Test planning](#plan)
-- [9. References](#ref)
-- [10. Appendix](#app)
-  - [10.1 Adding services found using DNS-SD to the OI4-Registry](#first)
-  - [10.2 Ignoring services found using DNS-SD without 'oi4=true'-TXTRecords](#second)
-  - [10.2 Announce services found on the OI4-Message-Bus using DNS-SD](#third)
-  - [10.3 Configure interface application using environment variables](#fourth)
-  - [10.5 Configure test application using environment variables](#fifth)
-
+- [2. Product names and attributes](#prodName)
+- [3. Features](#feat)
+- [4. Test preparation strategy](#prep)
+- [5. Test execution strategy](#exe)
+- [6. Test schedule](#sched)
+- [7. Test planning](#plan)
+- [8. References](#ref)
+- [9. Appendix](#app)
+  - [9.1 Adding services found using DNS-SD to the OI4-Registry](#first)
+  - [9.2 Ignoring services found using DNS-SD without 'oi4=true'-TXTRecords](#second)
+  - [9.3 Announce services found on the OI4-Message-Bus using DNS-SD](#third)
+  - [9.4 Configure interface application using environment variables](#fourth)
+  - [9.5 Configure test application using environment variables](#fifth)
 
 <a name="scope"></a>
 # 1. Scope
 The STP (System Test Plan) specifies the test strategy and test planning. It references tests to be performed to verify the accordance of the demanded features given by the SRS (System Requirements Specification) to the implemented features. The document derived from the STP is the STR (System Test Report) where additionally the results are given.
 
-<a name="gloss"></a>
-# 2. Glossary
-[INSERT TEXT]
 
 <a name="prod"></a>
-# 3. Product names and attributes
+# 2. Product names and attributes
 The following requirements must be verified. This table shows the test coverage between functionality and test suites or test cases
 | Ref.ID | Produktnummer | Produktname | Produktbeschreibung |
 | ----- | ---- | --------------- | ---------------- | 
-| 1 | Build v1.0 | DNS-SD to OI4-Service-Registry Interface | Listens to DNS SD records on the network and registers them with the OI4 service registry using an mqtt-broker.  |
+| 1 | Build v1.0 | DNS-SD (Domain Name service - Service Discovery) to OI4-Service-Registry (Open Industry 4.0) Interface | Listens to DNS SD records on the network and registers them with the OI4 service registry using an mqtt-broker.  |
 | 2 | Build v1.0 | Test Application | The test application registers all open entries in the network via the DNS SD server |
 
 
 <a name="feat"></a>
-# 4. Features
+# 3. Features
 The following requirements must be checked. This table shows the test coverage between functions and test suites or test cases.
 | Req.ID | Funktionalität | Testsuit |
 | --------- | ------------- | --------------- | 
@@ -47,13 +42,13 @@ The following requirements must be checked. This table shows the test coverage b
 
   
 <a name="prep"></a>
-# 5. Test preparation strategy
+# 4. Test preparation strategy
 The creation of tests is application-based. Two main use cases can be identified, service can be made discoverable via dns-sd or via the mqtt-broker. The interface allows this via both ways. If a device is looking for a service this can be done via dns-sd or via mqtt. It must be tested to find the service via both ways and to search for the services via both ways as well. This testing can be done via the test application, which also works on both principles.There, the search and finding of services can be manually checked and tested in both ways. These are output in TXT records or in the specifications of the OI4 measurement bus.
 
 
 
 <a name="exe"></a>
-# 6. Test execution strategy
+# 5. Test execution strategy
 Since this is a further development of an already existing software, a complete test is not required, but still useful. The test should be divided into the following phases:
 1. locating or registering a service via DNS-SD.
 2. locating/registering a service via OI4 message bus (Mqtt broker).
@@ -63,7 +58,7 @@ These test cases are performed via the test application.
 
 
 <a name="sched"></a>
-# 7. Test schedule and budget
+# 6. Test schedule and budget
 | Testsuit | Beginn | End |
 | --------- | ------------- | --------------- |
 | Running in Docker | | |
@@ -74,7 +69,7 @@ These test cases are performed via the test application.
 No budget is required for testing.
 
 <a name="plan"></a>
-# 8. Test planning
+# 7. Test planning
 | Testsuit | Testplan creator | Testplan Reviewer | Tester |
 | --------- | ------------- | --------------- | ------- |
 | Testsuit-1 | Serdar Ilhan | Serdar Ilhan | Serdar Ilhan |
@@ -84,14 +79,14 @@ No budget is required for testing.
 
 
 <a name="ref"></a>
-# 9. References
+# 8. References
 [SRS TINF19C Service Registry](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/Software-Requirements-Specification)
 
 <a name="app"></a>
-# 10. Appendix
+# 9. Appendix
 
 <a name="first"></a>
-## 10.1 Adding services found using DNS-SD to the OI4-Registry
+## 9.1 Adding services found using DNS-SD to the OI4-Registry
 
 | Testcase ID: | TC-001-001 |
 |--------------|--------|
@@ -117,7 +112,7 @@ Test data:
 
 
 <a name="second"></a>
-## 10.2 Ignoring services found using DNS-SD without 'oi4=true'-TXTRecords
+## 9.2 Ignoring services found using DNS-SD without 'oi4=true'-TXTRecords
 | Testcase ID: | TC-001-002 |
 |--------------|--------|
 |Testcase Name:|Ignoring services found using DNS-SD without 'oi4=true'-TXTRecords|
@@ -142,7 +137,7 @@ Test data:
 
 
 <a name="third"></a>
-## 10.3 Announce services found on the OI4-Message-Bus using DNS-SD
+## 9.3 Announce services found on the OI4-Message-Bus using DNS-SD
 | Testcase ID: | TC-003-001 |
 |--------------|--------|
 |Testcase Name:|Announce services found on the OI4-Message-Bus using DNS-SD|
@@ -161,7 +156,7 @@ Test data: _No Test data_
 
 
 <a name="fourth"></a>
-## 10.4 Configure interface application using environment variables
+## 9.4 Configure interface application using environment variables
 
 | Testcase ID: | TC-004-001 |
 |--------------|--------|
@@ -184,7 +179,7 @@ Test data: _No Test data_
 
 
 <a name="fifth"></a>
-## 10.5 Configure test application using environment variables
+## 9.5 Configure test application using environment variables
 
 | Testcase ID: | TC-004-002 |
 |--------------|--------|
