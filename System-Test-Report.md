@@ -5,7 +5,7 @@
 - [5. Results of Testsiute ](#app)
   - [5.1 Results of Testsiute Testsuit-Adding services found using DNS-SD to the OI4-Registry](#app1)
   - [5.2 Results of Testsuit Testsuit-Ignoring services found using DNS-SD without 'oi4=true'-](#app2)
-  -[5.3 Results of Testsuit Testsuit-Announce services found on the OI4-Message-Bus using DNS-SD](#app3)
+  - [5.3 Results of Testsuit Testsuit-Announce services found on the OI4-Message-Bus using DNS-SD](#app3)
   - [5.4 Results of Testsuit Testsuit-Configure interface application using environment variables](#app4)
   - [5.4 Results of Testsuit Testsuit-Configure test application using environment variables](#app5)
 
