@@ -17,7 +17,7 @@ Table of Contents
 
 <a name="scope"></a>
 # 1. Scope
-The STP (System Test Plan) specifies the test strategy and test planning. It references tests to be performed to verify the accordance of the demanded features given by the SRS (System Requirements Specification) to the implemented features. The document derived from the STP is the STR (System Test Report) where additionally the results are given.
+The STP (System Test Plan) specifies the test strategy and test planning. It references tests to be performed to verify the accordance of the demanded features given by the SRS (System Requirements Specification) to the implemented features. The document derived from the STP (System Test Plan) is the STR (System Test Report) where additionally the results are given.
 
 
 <a name="prod"></a>
