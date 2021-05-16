@@ -75,6 +75,7 @@ The following equipment must be available for testing:
 | Testcase ID: | Configure interface application using environment variables |
 | ----- | ---- | 
 | Req.-ID: | LF30/Registering Services at the OI4-Registry , LF40/Listening to Services registered at the OI4-Service-Registry |
+
 **Test steps:**
 
 | Step | Action | result |
@@ -85,6 +86,7 @@ The following equipment must be available for testing:
 | Testcase ID: | Configure test application using environment variables |
 | ----- | ---- | 
 | Req.-ID: | LF30/Registering Services at the OI4-Registry , LF40/Listening to Services registered at the OI4-Service-Registry |
+
 **Test steps:**
 
 | Step | Action | result |
