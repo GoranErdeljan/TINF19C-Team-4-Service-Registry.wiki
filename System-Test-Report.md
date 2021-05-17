@@ -46,8 +46,16 @@ The following equipment must be available for testing:
 **Test steps:**
 
 | Step | Action | result |
-| ----- | ---- | ---- |
-|  | |  |
+| --- | --- | --- |
+|1|Build and run the docker containers as specified in the User Manual|When using `sudo docker ps` all 4 containers are listed as running|
+|2|Use `avahi-publish` to announce a service using DNS-SD|Output established under name 'Test'|
+|3|Go to the web interface of the OI4-Registry and check the list of applications|The test application shows up in the list|
+
+Test data:
+
+|Dataset|Command|
+|-----|----|
+|1|avahi-publish -s Test _http._tcp 2201 "oi4=true" "ProductInstanceUri=\"urn:undefined.com/Test/bla/undefined\"" "Manufacturer={\"Locale\":\"de-de\",\"Text\":\"TINF19C-Team4\"}" "ManufacturerUri=\"urn:undefined.com\"" "Model={\"Locale\":\"de-de\",\"Text\":\"DNS_SD_Test_Application\"}" "ProductCode=\"DNS_SD_TEST\"" "HardwareRevision=\"\"" "SoftwareRevision=\"0.0\"" "DeviceRevision=\"\"" "DeviceManual=\"Not available\"" "DeviceClass=\"Registry\"" "RevisionCounter=1" "SerialNumber=\"undefined\"" "Description={\"Locale\":\"de-de\",\"Text\":\"DNS_SD_Test_Application\"}"|
 <a name = "app2"></a>
 # 5.2 Results of Testsuit Testsuit-Ignoring services found using DNS-SD without 'oi4=true'-TXTRecords
 | Testcase ID: | Ignoring services found using DNS-SD without 'oi4=true'-TXTRecords |
@@ -56,9 +64,17 @@ The following equipment must be available for testing:
 
 **Test steps:**
 
-| Step | Action | result |
-| ----- | ---- | ---- |
-|  | |  |
+| Step | Action |  result |
+| --- | --- | --- |
+|1|Build and run the docker containers as specified in the User Manual|When using `sudo docker ps` all 4 containers are listed as running|
+|2|Use `avahi-publish` to announce a service using DNS-SD|Output established under name 'Test'|
+|3|Go to the web interface of the OI4-Registry and check the list of applications|The test application does NOT show up in the list|
+
+Test data:
+
+|Dataset|Command|
+|-----|----|
+|1|avahi-publish -s Test _http._tcp 2201 "ProductInstanceUri=\"urn:undefined.com/Test/bla/undefined\"" "Manufacturer={\"Locale\":\"de-de\",\"Text\":\"TINF19C-Team4\"}" "ManufacturerUri=\"urn:undefined.com\"" "Model={\"Locale\":\"de-de\",\"Text\":\"DNS_SD_Test_Application\"}" "ProductCode=\"DNS_SD_TEST\"" "HardwareRevision=\"\"" "SoftwareRevision=\"0.0\"" "DeviceRevision=\"\"" "DeviceManual=\"Not available\"" "DeviceClass=\"Registry\"" "RevisionCounter=1" "SerialNumber=\"undefined\"" "Description={\"Locale\":\"de-de\",\"Text\":\"DNS_SD_Test_Application\"}"|
 <a name = "app3"></a>
 # 5.3 Results of Testsuit Testsuit-Announce services found on the OI4-Message-Bus using DNS-SD
 | Testcase ID: | Announce services found on the OI4-Message-Bus using DNS-SD |
@@ -67,9 +83,13 @@ The following equipment must be available for testing:
 
 **Test steps:**
 
-| Step | Action | result |
-| ----- | ---- | ---- |
-|  | |  |
+| Step | Action |  result |
+| --- | --- | --- |
+|1|Build and run the docker containers as specified in the User Manual|When using `sudo docker ps` all 4 containers are listed as running|
+|2|Go to the web interface of the test application|The web interface is viewable|
+|3|Check whether the OI4-Registry is shown in the list of DNS-SD entries|List contains OI4-Registry|
+
+Test data: _No Test data_
 <a name = "app4"></a>
 # 5.4 Results of Testsuit Testsuit-Configure interface application using environment variables
 | Testcase ID: | Configure interface application using environment variables |
@@ -78,9 +98,15 @@ The following equipment must be available for testing:
 
 **Test steps:**
 
-| Step | Action | result |
-| ----- | ---- | ---- |
-|  | |  |
+| Step | Action |  result |
+| --- | --- | --- |
+|1|Build the docker containers as specified in the User Manual|When using `sudo docker images` both images show up|
+|2|Run the OI4-Registry container and the eclipse-mosquitto container as specified in the User Manual|When using 'sudo docker ps' both containers show up as "running"|
+|3|Run the test application container as specified in the User Manual|When using 'sudo docker ps' the container shows up as running|
+|4|Run the interface application container with the environment variable _MDNS_HOSTIP_ set to "192.168.0.100"|When using 'sudo docker ps' the container shows up as running|
+|5|Go to the web interface of the test application|The DNS-SD entry of the OI4-Registry shows the IP-adress "192.168.0.100"|
+
+Test data: _No Test data_
 <a name = "app5"></a>
 # 5.5 Results of Testsuit Testsuit-Configure test application using environment variables
 | Testcase ID: | Configure test application using environment variables |
@@ -89,6 +115,12 @@ The following equipment must be available for testing:
 
 **Test steps:**
 
-| Step | Action | result |
-| ----- | ---- | ---- |
-|  | |  |
+| Step | Action |  result |
+| --- | --- | --- |
+|1|Build the docker containers as specified in the User Manual|When using `sudo docker images` both images show up|
+|2|Run the OI4-Registry container and the eclipse-mosquitto container as specified in the User Manual|When using 'sudo docker ps' both containers show up as "running"|
+|3|Run the interface application container as specified in the User Manual|When using 'sudo docker ps' the container shows up as running|
+|4|Run the test application container with the environment variable _MDNS_HOSTIP_ set to "192.168.0.100"|When using 'sudo docker ps' the container shows up as running|
+|5|Go to the web interface of the test application|The DNS-SD entry of the DNS-SD test application shows the IP-adress "192.168.0.100"|
+
+Test data: _No Test data_
