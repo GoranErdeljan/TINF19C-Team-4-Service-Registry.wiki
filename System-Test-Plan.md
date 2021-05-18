@@ -141,7 +141,7 @@ Test data:
 | Testcase ID: | TC-003-001 |
 |--------------|--------|
 |Testcase Name:|Announce services found on the OI4-Message-Bus using DNS-SD|
-|Req.-ID|LF40|
+|Req.-ID|[LF40](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/Software-Requirements-Specification#44-lf40-listening-to-services-registered-at-the-oi4-service-registry)|
 |Description|The test case verifies that a device on the OI4-Message-Bus is announced using DNS-SD|
 
 Test Steps:
