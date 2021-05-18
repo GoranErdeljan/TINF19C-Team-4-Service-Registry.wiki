@@ -116,7 +116,7 @@ Test data:
 | Testcase ID: | TC-001-002 |
 |--------------|--------|
 |Testcase Name:|Ignoring services found using DNS-SD without 'oi4=true'-TXTRecords|
-|Req.-ID|LF20, LF30|
+|Req.-ID|[LF20](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/Software-Requirements-Specification#42-lf20-listening-to-dns-sd-entries), [LF30](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/Software-Requirements-Specification#43-lf30-registering-services-at-the-oi4-registry)|
 |Description|The test case verifies that devices not meant for the OI4 are ignored|
 
 
