@@ -1,24 +1,19 @@
 - [1. Scope](#scope)
-- [2. Glossar](#gloss)
-- [3. Product names and attributes](#prod)
-- [4. Test Equipment](#equip)
-- [5. Results of Testsiute ](#app)
-  - [5.1 Results of Testsiute Testsuit-Adding services found using DNS-SD to the OI4-Registry](#app1)
-  - [5.2 Results of Testsuit Testsuit-Ignoring services found using DNS-SD without 'oi4=true'-](#app2)
-  - [5.3 Results of Testsuit Testsuit-Announce services found on the OI4-Message-Bus using DNS-SD](#app3)
-  - [5.4 Results of Testsuit Testsuit-Configure interface application using environment variables](#app4)
-  - [5.4 Results of Testsuit Testsuit-Configure test application using environment variables](#app5)
+- [2. Product names and attributes](#prod)
+- [3. Test Equipment](#equip)
+- [4. Results of Testsiute ](#app)
+  - [4.1 Results of Testsiute Testsuit-Adding services found using DNS-SD to the OI4-Registry](#app1)
+  - [4.2 Results of Testsuit Testsuit-Ignoring services found using DNS-SD without 'oi4=true'-](#app2)
+  - [4.3 Results of Testsuit Testsuit-Announce services found on the OI4-Message-Bus using DNS-SD](#app3)
+  - [4.4 Results of Testsuit Testsuit-Configure interface application using environment variables](#app4)
+  - [4.5 Results of Testsuit Testsuit-Configure test application using environment variables](#app5)
 
 <a name = "scope"></a>
 # 1. Scope
 The TCS / TRP (Test Case Specification / Test Report) describes the environment, the preconditions and the actions of a test performed or to be performed. If the test was performed, the results are given. Test Case Specification / Test Reports are referenced by System Integration Plans/Reports (SIP/SIR), by System Test Plans/Reports (STP/STR) and by System Validation Plans/Reports (SVP/SVR).
 
-<a name = "gloss"></a>
-# 2. Glossar
-[INSERT TEXT]
-
 <a name = "prod"></a>
-# 3. Product names and attributes
+# 2. Product names and attributes
 The following test objects must be verified:
 
 
@@ -28,16 +23,16 @@ The following test objects must be verified:
 | 2 | Build v1.0 | Test Application | The test application registers all open entries in the network via the DNS SD server |
 
 <a name = "equip"></a>
-# 4. Test Equipment
+# 3. Test Equipment
 The following equipment must be available for testing:
 + Linux Linux operating system 
 + Docker application 
 + The installed interfaces and the installed main application as described in the user manual.[User-Manual-3.Installation](#https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/User-Manual#install)
 
 <a name = "app"></a>
-# 5 Results of Testsiute 
+# 4 Results of Testsiute 
 <a name = "app1"></a>
-# 5.1 Results of Testsuit Testsuit-Adding services found using DNS-SD to the OI4-Registry
+# 4.1 Results of Testsuit Testsuit-Adding services found using DNS-SD to the OI4-Registry
 
 | Testcase ID: | Adding services found using DNS-SD to the OI4-Registry |
 | ----- | ---- | 
@@ -57,7 +52,7 @@ Test data:
 |-----|----|
 |1|avahi-publish -s Test _http._tcp 2201 "oi4=true" "ProductInstanceUri=\"urn:undefined.com/Test/bla/undefined\"" "Manufacturer={\"Locale\":\"de-de\",\"Text\":\"TINF19C-Team4\"}" "ManufacturerUri=\"urn:undefined.com\"" "Model={\"Locale\":\"de-de\",\"Text\":\"DNS_SD_Test_Application\"}" "ProductCode=\"DNS_SD_TEST\"" "HardwareRevision=\"\"" "SoftwareRevision=\"0.0\"" "DeviceRevision=\"\"" "DeviceManual=\"Not available\"" "DeviceClass=\"Registry\"" "RevisionCounter=1" "SerialNumber=\"undefined\"" "Description={\"Locale\":\"de-de\",\"Text\":\"DNS_SD_Test_Application\"}"|
 <a name = "app2"></a>
-# 5.2 Results of Testsuit Testsuit-Ignoring services found using DNS-SD without 'oi4=true'-TXTRecords
+# 4.2 Results of Testsuit Testsuit-Ignoring services found using DNS-SD without 'oi4=true'-TXTRecords
 | Testcase ID: | Ignoring services found using DNS-SD without 'oi4=true'-TXTRecords |
 | ----- | ---- | 
 | Req.-ID: | LF20/Listening to DNS-SD Entries |
@@ -76,7 +71,7 @@ Test data:
 |-----|----|
 |1|avahi-publish -s Test _http._tcp 2201 "ProductInstanceUri=\"urn:undefined.com/Test/bla/undefined\"" "Manufacturer={\"Locale\":\"de-de\",\"Text\":\"TINF19C-Team4\"}" "ManufacturerUri=\"urn:undefined.com\"" "Model={\"Locale\":\"de-de\",\"Text\":\"DNS_SD_Test_Application\"}" "ProductCode=\"DNS_SD_TEST\"" "HardwareRevision=\"\"" "SoftwareRevision=\"0.0\"" "DeviceRevision=\"\"" "DeviceManual=\"Not available\"" "DeviceClass=\"Registry\"" "RevisionCounter=1" "SerialNumber=\"undefined\"" "Description={\"Locale\":\"de-de\",\"Text\":\"DNS_SD_Test_Application\"}"|
 <a name = "app3"></a>
-# 5.3 Results of Testsuit Testsuit-Announce services found on the OI4-Message-Bus using DNS-SD
+# 4.3 Results of Testsuit Testsuit-Announce services found on the OI4-Message-Bus using DNS-SD
 | Testcase ID: | Announce services found on the OI4-Message-Bus using DNS-SD |
 | ----- | ---- | 
 | Req.-ID: | LF30/Registering Services at the OI4-Registry , LF40/Listening to Services registered at the OI4-Service-Registry |
@@ -91,7 +86,7 @@ Test data:
 
 Test data: _No Test data_
 <a name = "app4"></a>
-# 5.4 Results of Testsuit Testsuit-Configure interface application using environment variables
+# 4.4 Results of Testsuit Testsuit-Configure interface application using environment variables
 | Testcase ID: | Configure interface application using environment variables |
 | ----- | ---- | 
 | Req.-ID: | LF30/Registering Services at the OI4-Registry , LF40/Listening to Services registered at the OI4-Service-Registry |
@@ -108,7 +103,7 @@ Test data: _No Test data_
 
 Test data: _No Test data_
 <a name = "app5"></a>
-# 5.5 Results of Testsuit Testsuit-Configure test application using environment variables
+# 4.5 Results of Testsuit Testsuit-Configure test application using environment variables
 | Testcase ID: | Configure test application using environment variables |
 | ----- | ---- | 
 | Req.-ID: | LF30/Registering Services at the OI4-Registry , LF40/Listening to Services registered at the OI4-Service-Registry |
