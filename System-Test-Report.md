@@ -27,7 +27,7 @@ The following test objects must be verified:
 The following equipment must be available for testing:
 + Linux Linux operating system 
 + Docker application 
-+ The installed interfaces and the installed main application as described in the user manual.[User-Manual-3.Installation](#https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/User-Manual#install)
++ The installed interfaces and the installed main application as described in the user manual ([User-Manual-3.Installation](#https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/User-Manual#install)).
 
 <a name = "app"></a>
 # 4 Results of Testsiute 
