@@ -91,7 +91,7 @@ No budget is required for testing.
 | Testcase ID: | TC-001-001 |
 |--------------|--------|
 |Testcase Name:|Adding services found using DNS-SD to the OI4-Registry with 'oi4=true'-TXTRecords|
-|Req.-ID|[LF20](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/Software-Requirements-Specification#42-lf20-listening-to-dns-sd-entries), LF30|
+|Req.-ID|[LF20](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/Software-Requirements-Specification#42-lf20-listening-to-dns-sd-entries), [LF30](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/Software-Requirements-Specification#43-lf30-registering-services-at-the-oi4-registry)|
 |Description|The test case verifies that the application successfully adds devices needed to be added to the OI4-Message-Bus.|
 
 Test Steps:
