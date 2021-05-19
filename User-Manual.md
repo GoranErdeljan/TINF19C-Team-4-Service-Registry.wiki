@@ -4,7 +4,7 @@
   - [3.1. Software Requirements](#softReq)
   - [3.2. Installation Process](#installProc)
 	- [3.2.1 Downloading Git-Repository](#Git-Repository)
-	- [3.2.2 Starting Mosquitto](#Starting-Mosquitto)
+	- [3.2.2 Starting MQTT-Broker](#Starting-Mosquitto)
 	- [3.2.3 Starting OI4-Registry](#Starting-OI4-Registry)
 	- [3.2.4 Starting the interface](#Starting-Interface)
 	- [3.2.5 Starting the test application](#Starting-Test-Application)
@@ -51,7 +51,8 @@ First you have to download the <a href="https://github.com/GoranErdeljan/TINF19C
 <br><br>
 
 <a name = "Starting-Mosquitto"></a>
-### 3.2.2 Starting Mosquitto
+### 3.2.2 Starting MQTT-Broker
+We use mosquitto as a MQTT-Broker.
 Command: `sudo docker run --net=host --restart always -d --name mqtt eclipse-mosquitto`
 
 
