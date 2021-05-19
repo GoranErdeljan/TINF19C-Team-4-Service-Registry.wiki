@@ -36,7 +36,7 @@ The following equipment must be available for testing:
 
 | Testcase ID: | Adding services found using DNS-SD to the OI4-Registry |
 | ----- | ---- | 
-| Req.-ID: | LF30/Registering Services at the OI4-Registry , LF40/Listening to Services registered at the OI4-Service-Registry |
+| Req.-ID: | [LF30](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/Software-Requirements-Specification#43-lf30-registering-services-at-the-oi4-registry)/Registering Services at the OI4-Registry , LF40/Listening to Services registered at the OI4-Service-Registry |
 
 **Test steps:**
 
@@ -76,7 +76,7 @@ Test data:
 # 4.3 Results of Testsuit Testsuit-Announce services found on the OI4-Message-Bus using DNS-SD
 | Testcase ID: | Announce services found on the OI4-Message-Bus using DNS-SD |
 | ----- | ---- | 
-| Req.-ID: | LF30/Registering Services at the OI4-Registry , LF40/Listening to Services registered at the OI4-Service-Registry |
+| Req.-ID: | [LF30](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/Software-Requirements-Specification#43-lf30-registering-services-at-the-oi4-registry)/Registering Services at the OI4-Registry , LF40/Listening to Services registered at the OI4-Service-Registry |
 
 **Test steps:**
 
@@ -91,7 +91,7 @@ Test data: _No Test data_
 # 4.4 Results of Testsuit Testsuit-Configure interface application using environment variables
 | Testcase ID: | Configure interface application using environment variables |
 | ----- | ---- | 
-| Req.-ID: | LF30/Registering Services at the OI4-Registry , LF40/Listening to Services registered at the OI4-Service-Registry |
+| Req.-ID: | [LF30](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/Software-Requirements-Specification#43-lf30-registering-services-at-the-oi4-registry)/Registering Services at the OI4-Registry , LF40/Listening to Services registered at the OI4-Service-Registry |
 
 **Test steps:**
 
@@ -108,7 +108,7 @@ Test data: _No Test data_
 # 4.5 Results of Testsuit Testsuit-Configure test application using environment variables
 | Testcase ID: | Configure test application using environment variables |
 | ----- | ---- | 
-| Req.-ID: | LF30/Registering Services at the OI4-Registry , LF40/Listening to Services registered at the OI4-Service-Registry |
+| Req.-ID: | [LF30](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/Software-Requirements-Specification#43-lf30-registering-services-at-the-oi4-registry)/Registering Services at the OI4-Registry , LF40/Listening to Services registered at the OI4-Service-Registry |
 
 **Test steps:**
 
