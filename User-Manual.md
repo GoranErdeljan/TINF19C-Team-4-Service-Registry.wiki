@@ -40,7 +40,7 @@ The DNS-SD mechanism on the other hand is used to announce important information
 
 <a name = "softReq"></a>
 ## 3.1 Software Requirements
-The MQTT-Broker <a href="https://mosquitto.org/">Mosquitto</a> and <a href="https://openindustry4.com/">OI4-Registry</a> software must be fully functional pre-installed. Once these requirements are met, you can proceed with the rest of the installation / setup.
+A MQTT-Broker and <a href="https://openindustry4.com/">OI4-Registry</a> software must be fully functional pre-installed. We use <a href="https://mosquitto.org/">Mosquitto</a>  as a MQTT-Broker. Once these requirements are met, you can proceed with the rest of the installation / setup.
 
 <a name = "installProc"></a>
 ## 3.2. Installation Process
