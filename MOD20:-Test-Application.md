@@ -39,9 +39,9 @@ This module depends on the following sub-modules:
 
 <a name="tech"></a>
 # 5. Technical overview
-The file [main.js](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_20_Test-Application/main.js) is the entry point of the main docker application. It imports the sub-modules MOD21-MOD24 using the require operator.
+The file [main.js](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_20_Test-Application/main.js) is the entry point of the main docker application. It imports the sub-modules [MOD21](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/MOD21:-Web-Interface), [MOD22](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/MOD22:-Announce-Service-via-DNS-SD), [MOD23](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/MOD23:-Register-itself-at-the-OI4-Service-Registry) and [MOD24](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/MOD24:-DNS-SD-listener) using the require operator.
 
-This module also controls the configuration of the application. To do so, it reads environment variables and creates a configuration object, that is then passed to the sub-modules. It also registers a callback with MOD24 to add found DNS-SD entries to the Web Interface (MOD 21).
+This module also controls the configuration of the application. To do so, it reads environment variables and creates a configuration object, that is then passed to the sub-modules. It also registers a callback with [MOD24](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/MOD24:-DNS-SD-listener) to add found DNS-SD entries to the Web Interface ([MOD21](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/MOD21:-Web-Interface)).
 The sub-modules are started with their respective _start_-functions.
 
 The Dockerfile builds a docker-image, that includes this module and its sub-modules. For every sub-module 'npm install' is run to install their dependencies.
