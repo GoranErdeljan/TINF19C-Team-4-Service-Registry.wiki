@@ -9,7 +9,7 @@ Table of Contents
 
 <a name="intro"></a>
 # 1. Introduction
-This module can be used to listen to any new DNS-SD-Entries on the network. It is a sub-module of MOD20.
+This module can be used to listen to any new DNS-SD-Entries on the network. It is a sub-module of [MOD20](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/MOD20:-Test-Application).
 
 <a name="req"></a>
 # 2. Requirements
