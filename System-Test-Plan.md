@@ -61,10 +61,10 @@ These test cases are performed via the test application.
 # 6. Test schedule and budget
 | Testsuit | Beginn | End |
 | --------- | ------------- | --------------- |
-| Running in Docker | | |
-| Listening to DNS-SD Entries |||
-| Registering Services at the OI4-Registry |||
-| Listening to Services registered at the OI4-Service-Registry |||
+| Running in Docker | 05.05.2021 |05.05.2021 |
+| Listening to DNS-SD Entries | 05.05.2021 | 05.05.2021 |
+| Registering Services at the OI4-Registry | 10.05.2021 | 10.05.2021 |
+| Listening to Services registered at the OI4-Service-Registry | 10.05.2021 | 10.05.2021 |
 
 No budget is required for testing.
 
