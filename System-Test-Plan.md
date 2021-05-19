@@ -23,7 +23,7 @@ The STP (System Test Plan) specifies the test strategy and test planning. It ref
 <a name="prod"></a>
 # 2. Product names and attributes
 The following requirements must be verified. This table shows the test coverage between functionality and test suites or test cases
-| Ref.ID | Produktnummer | Produktname | Produktbeschreibung |
+| Ref.ID | Product number | Product name | Product description |
 | ----- | ---- | --------------- | ---------------- | 
 | 1 | Build v1.0 | DNS-SD (Domain Name service - Service Discovery) to OI4-Service-Registry (Open Industry 4.0) Interface | Listens to DNS SD records on the network and registers them with the OI4 service registry using an MQTT-Broker.  |
 | 2 | Build v1.0 | Test Application | The test application registers all open entries in the network via the DNS SD server |
@@ -32,7 +32,7 @@ The following requirements must be verified. This table shows the test coverage 
 <a name="feat"></a>
 # 3. Features
 The following requirements must be checked. This table shows the test coverage between functions and test suites or test cases.
-| Req.ID | Funktionalität | Testsuit |
+| Req.ID | Functionality | Testsuit |
 | --------- | ------------- | --------------- | 
 | [LF10](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/Software-Requirements-Specification#41-lf10-running-in-docker) / Running in Docker | The Application has to be able to run in the context of a Docker Container for all functions to work properly. The instructions to build and configure such a container shall be included in the User documentation | Testsuit-1 |   
 | [LF20](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/Software-Requirements-Specification#42-lf20-listening-to-dns-sd-entries) / Listening to DNS-SD Entries | The Main Docker application should listen to any upcoming DNS-SD Services. It should then decide, whether the entries are from services, which need to be published to the OI4-Service Registry | Testsuit-2 |  
@@ -59,7 +59,7 @@ These test cases are performed via the test application.
 
 <a name="sched"></a>
 # 6. Test schedule and budget
-| Testsuit | Beginn | End |
+| Testsuit | Start | End |
 | --------- | ------------- | --------------- |
 | Running in Docker | 05.05.2021 |05.05.2021 |
 | Listening to DNS-SD Entries | 05.05.2021 | 05.05.2021 |
