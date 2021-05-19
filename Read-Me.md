@@ -1,6 +1,6 @@
 # TINF19C-Team-4-Service-Registry
 
-![Logo](Assets/Pictures/Logo.png)
+![Logo](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/Assets/Pictures/Logo.png)
 
 ### Welcome!
 
