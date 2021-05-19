@@ -38,7 +38,7 @@ This module depends on the following sub-modules:
 <a name="tech"></a>
 # 5. Technical overview
 
-The file [main.js](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_10_DNS-SD-to-OI4-Service-Registry-Interface/main.js) is the entry point of the main docker application. It imports the sub-modules MOD11-MOD13 using the _require_ operator.
+The file [main.js](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/SOURCE/MOD_10_DNS-SD-to-OI4-Service-Registry-Interface/main.js) is the entry point of the main docker application. It imports the sub-modules [MOD11](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/MOD11:-DNS-SD-listener), [MOD12](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/MOD12:-OI4-Service-Registry-listener) and [MOD13](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/MOD13-OI4:-Conformity-Validator) using the _require_ operator.
 
 The module is responsible for reading the configuration from the environment variables and starts the sub-modules depending on the configuration.
 The _addCallback_-function is used to pass found DNS-SD entries from the DNS-SD-Listener to the sub-module that adds the the services to the OI4-Service-Registry. To do so, [MOD13](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/MOD13-OI4:-Conformity-Validator) is used to build the Master-Asset-Model from the TXT-Records.
