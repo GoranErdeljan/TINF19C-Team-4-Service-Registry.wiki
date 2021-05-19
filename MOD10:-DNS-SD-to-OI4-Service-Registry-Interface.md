@@ -9,7 +9,7 @@ Table of Contents
 
 <a name="intro"></a>
 # 1. Introduction
-MOD10 binds the Submodules MOD11-MOD13. It contains the main.js file, which is the entrypoint of the application and the Dockerfile, which is used to build the Docker-Image of the application.
+MOD10 binds the Submodules [MOD11](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/MOD11:-DNS-SD-listener), [MOD12](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/MOD12:-OI4-Service-Registry-listener) and [MOD13](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/MOD13-OI4:-Conformity-Validator). It contains the main.js file, which is the entrypoint of the application and the Dockerfile, which is used to build the Docker-Image of the application.
 
 <a name="req"></a>
 # 2. Requirements
