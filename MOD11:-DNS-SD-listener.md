@@ -10,7 +10,7 @@ Table of Contents
 <a name="intro"></a>
 # 1. Introduction
 The module searches for DNS-SD entries in the network and publishes their information at the MQTT-Broker so that they are registered at the OI4-Registry. To register a device at the OI4-registry, the Master-Asset-Model of the device is published on the MQTT-Broker.
-This module is a sub-module of MOD10, which is the main interface between the mDNS based service-discovery with DNS-SD and the MQTT based specifications used by the OI4.
+This module is a sub-module of [MOD10](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/MOD10:-DNS-SD-to-OI4-Service-Registry-Interface), which is the main interface between the mDNS based service-discovery with DNS-SD and the MQTT based specifications used by the OI4.
 
 <a name="req"></a>
 # 2. Requirements
