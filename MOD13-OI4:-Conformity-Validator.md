@@ -9,7 +9,7 @@ Table of Contents
 
 <a name="intro"></a>
 # 1. Introduction
-This module offers functionality to check whether TXT-Records are conform with the OI4-Specification and is a sub-module of MOD10.
+This module offers functionality to check whether TXT-Records are conform with the OI4-Specification and is a sub-module of [MOD10](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/MOD10:-DNS-SD-to-OI4-Service-Registry-Interface).
 
 <a name="req"></a>
 # 2. Requirements
