@@ -9,7 +9,7 @@ Table of Contents
 
 <a name="intro"></a>
 # 1. Introduction
-This module creates a Web-Interface the user can use to look at all DNS-SD-Entries that are found on the network. It is a sub-module of MOD20. 
+This module creates a Web-Interface the user can use to look at all DNS-SD-Entries that are found on the network. It is a sub-module of [MOD20](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/MOD20:-Test-Application). 
 
 <a name="req"></a>
 # 2. Requirements
