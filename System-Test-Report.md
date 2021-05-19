@@ -56,7 +56,7 @@ Test data:
 # 4.2 Results of Testsuit Testsuit-Ignoring services found using DNS-SD without 'oi4=true'-TXTRecords
 | Testcase ID: | Ignoring services found using DNS-SD without 'oi4=true'-TXTRecords |
 | ----- | ---- | 
-| Req.-ID: | LF20/Listening to DNS-SD Entries |
+| Req.-ID: | [LF20](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/wiki/Software-Requirements-Specification#42-lf20-listening-to-dns-sd-entries) / Listening to DNS-SD Entries |
 
 **Test steps:**
 
