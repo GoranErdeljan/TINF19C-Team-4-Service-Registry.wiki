@@ -1,4 +1,4 @@
-Table of Contents
+### Created by Benedict Wetzel
 
 - [1. Introduction](#intro)
 - [2. Requirements](#req)
