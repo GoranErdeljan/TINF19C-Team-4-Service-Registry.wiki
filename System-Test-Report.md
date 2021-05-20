@@ -1,4 +1,4 @@
-**Created by Serdar Ilhan**
+### **Created by Serdar Ilhan**
 
 - [1. Scope](#scope)
 - [2. Product names and attributes](#prod)
