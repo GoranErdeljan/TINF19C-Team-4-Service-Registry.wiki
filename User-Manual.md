@@ -88,10 +88,10 @@ You can view all Docker containers with the command: `sudo docker ps -a`.
 After a successful start of the Mosquitto Docker, the interface must be started. To do this, navigate to the folder **`MOD_10_DNS-SD-to-OI4-Service-Registry-Interface`**. This is located in the path _`[DownloadPath]/TINF19C-Team-4-Service-Registry/SOURCE/MOD_10_DNS-SD-to-OI4-Service-Registry-Interface`_ where [DownloadPath] should be replaced with the path of your download folder for the Git repository.
 
 
-Once inside this folder, check to see if the _`Dockerfile`_ file exists. To do this, use the _`dir`_ command to display the contents of the folder. If this is not the case, the git must be downloaded again!
+Once inside this folder, check to see if the _`Dockerfile`_ file exists. To do this, use the _`dir`_ command to display the contents of the folder. If this is not the case, the git need to be downloaded again!
 
 
-command to build the docker image of the interface: `sudo docker build --tag oi4-dns-sd-interface .`
+Command to build the docker image of the interface: `sudo docker build --tag oi4-dns-sd-interface .`
 
 
 After entering the command some steps will be executed. If all of them are executed and the message "_Successfully..._" is displayed at the end, the interface was started correctly.
@@ -104,10 +104,10 @@ After entering the command some steps will be executed. If all of them are execu
 After starting the interface, the test application is also started. This is located in the folder _[DownloadPath]/TINF19C-Team-4-Service-Registry/SOURCE/MOD_20_Application_ where [DownloadPath] is to be replaced by the path of your download folder for the Git repository.
 
 
-Once inside this folder, check to see if the _`Dockerfile`_ file exists. To do this, use the _`dir`_ command to display the contents of the folder. If this is not the case, the git must be downloaded again!
+Once inside this folder, check if the _`Dockerfile`_ file exists. To do this, use the _`dir`_ command to display the contents of the folder. If this is not the case, the git need to be downloaded again!
 
 
-command to build the docker image of the test application: `sudo docker build --tag oi4-dns-sd-test .`
+Command to build the docker image of the test application: `sudo docker build --tag oi4-dns-sd-test .`
 
 
 After entering the command some steps will be executed. If all of them are executed and the message "_Successfully..._" is displayed at the end, the interface was started correctly.
@@ -115,7 +115,7 @@ After entering the command some steps will be executed. If all of them are execu
 
 <a name = "Displaying-Checking-Docker-Images"></a>
 ### 3.2.6 Displaying and checking the Docker images created.
-command to display all images: `sudo docker images`
+Command to display all images: `sudo docker images`
 
 
 ![docker images](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/Assets/Pictures/User%20Manual/IMG2.PNG)
@@ -186,7 +186,7 @@ _Due to certain circumstances, in this example the OI4 registry can be reached u
 <a name = "Interface-OI4-Registry-Entry"></a>
 ## 4.3 Interface - OI4-Registy Entry
 ![overview OI4-Registry details](https://github.com/GoranErdeljan/TINF19C-Team-4-Service-Registry/blob/master/Assets/Pictures/User%20Manual/OI4-Reg-detail.PNG)
-If you open an entry in the OI4 registry, you will see a detailed display of the entry. These can also be found in the TXT field in the test application. However, there it is not so clear.
+If you open an entry in the OI4 registry, you will see a detailed display of the entry. These can also be found in the TXT field in the test application. However, there is it not so clear.
 <hr>
 
 
