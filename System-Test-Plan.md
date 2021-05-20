@@ -1,4 +1,5 @@
 Table of Contents
+Created by Serdar Ilhan
 
 - [1. Scope](#scope)
 - [2. Product names and attributes](#prodName)
