@@ -1,3 +1,4 @@
+# User Manual Created by Daniel Baumann
 - [1. Glossar](#gloss)
 - [2. Introduction](#intro)
 - [3. Installation](#install)
